@@ -293,7 +293,8 @@ def ai_summarize(items):
         LOG.info("Gemini summaries skipped: GEMINI_API_KEY is not configured")
         return
     model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    pending = [x for x in items if x.get("type") == "ctf_writeup" and not x.get("ai_summary") and x.get("summary")][:8]
+    summary_limit = max(0, int(os.getenv("GEMINI_SUMMARY_PER_RUN", "8")))
+    pending = [x for x in items if x.get("type") == "ctf_writeup" and not x.get("ai_summary") and x.get("summary")][:summary_limit]
     generated = 0
     for item in pending:
         prompt = (
