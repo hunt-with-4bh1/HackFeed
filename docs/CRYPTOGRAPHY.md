@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — BabyLCG Challenge<br><sub>The CTFtime writeup listing is for the "BabyLCG Challenge" from L3akCTF 2026, categorized under cryptography. The available feed excerpt does not provide any technical details about the challenge.</sub>](https://ctftime.org/writeup/41068) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — BabyLCG<br><sub>This CTFtime writeup listing for L3akCTF 2026 covers the "BabyLCG" challenge in the cryptography category. The provided excerpt contains only basic tags and offers no further technical details.</sub>](https://ctftime.org/writeup/41078) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — CSC265<br><sub>The L3akCTF 2026 writeup for "CSC265" is categorized under cryptography. Further technical details are limited based on the provided excerpt.</sub>](https://ctftime.org/writeup/41079) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |

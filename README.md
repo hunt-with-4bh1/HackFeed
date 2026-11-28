@@ -30,8 +30,8 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
 <tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>319</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>65</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>64</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>67</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>66</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
 <tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>55</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
 <tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>49</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>40</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
@@ -44,7 +44,7 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 470 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 469 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
@@ -65,6 +65,9 @@ New public writeup links are collected automatically. Open the original source f
 <!-- HACKFEED:START -->
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
+| 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
+| 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-26T09:33 | [ISITDTU CTF 2020 Finals RapViet team STeam<br><sub>This CTFtime writeup listing for the "ISITDTU CTF 2020 Finals RapViet team STeam" is categorized under web exploitation. The provided excerpt contains no additional technical details.</sub>](https://ctftime.org/writeup/41159) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — BabyLCG Challenge<br><sub>The CTFtime writeup listing is for the "BabyLCG Challenge" from L3akCTF 2026, categorized under cryptography. The available feed excerpt does not provide any technical details about the challenge.</sub>](https://ctftime.org/writeup/41068) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — Transcendent Renovation Challenge<br><sub>The provided excerpt for the "L3akCTF 2026 — Transcendent Renovation Challenge" writeup on CTFtime indicates that it belongs to the forensics category and is tagged with l3akctf, writeup, and forensics. Beyond these basic tags and the title</sub>](https://ctftime.org/writeup/41069) | CTFtime | DIGITAL-FORENSICS | Abdelkader | CTFtime |
@@ -162,9 +165,6 @@ New public writeup links are collected automatically. Open the original source f
 | 2026-11-07T14:45 | [HTB: Garfield<br><sub>Based on the provided excerpt, 0xdf's writeup for the HTB "Garfield" network challenge covers an assume-and-breach Active Directory box featuring a hidden read-only domain controller. The author details exploiting write permissions on logon</sub>](https://0xdf.gitlab.io/2026/11/07/htb-garfield.html) | 0xdf | NETWORK |  | 0xdf · CTF Writeups |
 | 2026-10-31T14:45 | [HTB: MakeSense<br><sub>Based on the provided title and excerpt, the article details a walkthrough for the HTB MakeSense challenge involving a WordPress site, where the author exploits an audio file containing a spoken password, uses XSS to gain admin access, and </sub>](https://0xdf.gitlab.io/2026/10/31/htb-makesense.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-10-24T14:45 | [HTB: Checkpoint<br><sub>This HTB: Checkpoint writeup outlines an assumed-breach Active Directory attack path starting with the restoration of a deleted user via AD Recycle Bin permissions. The author then details planting a malicious VS Code extension via a share,</sub>](https://0xdf.gitlab.io/2026/10/24/htb-checkpoint.html) | 0xdf | MISC |  | 0xdf · CTF Writeups |
-| 2026-10-17T14:45 | [HTB: Eloquia<br><sub>This 0xdf CTF writeup for "HTB: Eloquia" details the exploitation of a Windows machine running a Django blogging platform. The process involves leveraging AngularJS template injection to bypass a content security policy, acquiring admin acc</sub>](https://0xdf.gitlab.io/2026/10/17/htb-eloquia.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
-| 2026-10-10T13:45 | [HTB: DevHub<br><sub>This 0xdf network CTF writeup for "HTB: DevHub" explains how to exploit an unauthenticated MCPJam inspector endpoint for remote code execution, pivot using a locally bound Jupyter Lab instance, and ultimately abuse an internal MCP server to</sub>](https://0xdf.gitlab.io/2026/10/10/htb-devhub.html) | 0xdf | NETWORK |  | 0xdf · CTF Writeups |
-| 2026-10-03T13:45 | [HTB: Reactor<br><sub>This CTF writeup for the Linux box "Reactor" details exploiting a pre-authentication React Server Components flaw (React2Shell) in a NextJS dashboard to gain initial execution, cracking SQLite password hashes for lateral movement, and lever</sub>](https://0xdf.gitlab.io/2026/10/03/htb-reactor.html) | 0xdf | NETWORK |  | 0xdf · CTF Writeups |
 
 ### Other security research
 

@@ -6,9 +6,9 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 219 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 16 entries
-- [CTFtime](platforms/ctftime.md) — 91 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 218 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 17 entries
+- [CTFtime](platforms/ctftime.md) — 94 entries
 - [Cryptography](platforms/cryptography.md) — 32 entries
 - [DEV.to](platforms/dev.to.md) — 19 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 42 entries
@@ -26,6 +26,9 @@ CTFtime is the primary source. Browse public writeup links by platform.
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
+| 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
+| 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-26T09:33 | [ISITDTU CTF 2020 Finals RapViet team STeam<br><sub>This CTFtime writeup listing for the "ISITDTU CTF 2020 Finals RapViet team STeam" is categorized under web exploitation. The provided excerpt contains no additional technical details.</sub>](https://ctftime.org/writeup/41159) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — BabyLCG Challenge<br><sub>The CTFtime writeup listing is for the "BabyLCG Challenge" from L3akCTF 2026, categorized under cryptography. The available feed excerpt does not provide any technical details about the challenge.</sub>](https://ctftime.org/writeup/41068) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — Transcendent Renovation Challenge<br><sub>The provided excerpt for the "L3akCTF 2026 — Transcendent Renovation Challenge" writeup on CTFtime indicates that it belongs to the forensics category and is tagged with l3akctf, writeup, and forensics. Beyond these basic tags and the title</sub>](https://ctftime.org/writeup/41069) | CTFtime | DIGITAL-FORENSICS | Abdelkader | CTFtime |
@@ -323,6 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [TryHackMe Overheard at Breakfast: Complete OSINT Walkthrough \| Th3BlackHol3<br><sub>Continue reading on Medium »</sub>](https://th3blackhol3.medium.com/tryhackme-overheard-at-breakfast-complete-osint-walkthrough-th3blackhol3-3f02e9e601cd?source=rss------ctf-5) | Medium | OSINT | Th3BlackHol3 | Medium · CTF |
 | Sat, 28 Nov 2026 | [HTB - Intentions Writeup - no Metasploit<br><sub>Summary SQL Injection — The favorite genres input field ( /api/v1/gallery/user/feed ) was vulnerable to SQL injection, allowing a UNION-based attack that extracted the admin user's email address and bcrypt password hash. Information Disclos</sub>](https://dev.to/nekohige/htb-intentions-writeup-no-metasploit-2aj) | DEV.to | WEB-EXPLOITATION | nekohige | DEV.to · CTF |
 | Sat, 28 Nov 2026 | [Flag Hunters — picoCTF Writeup (Reverse Engineering)<br><sub>Kategori: Reverse Engineering \| Tingkat Kesulitan: Easy Continue reading on Medium »</sub>](https://medium.com/@volcanio27/flag-hunters-7d91a39dc278?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | ch40tic_d0lph1n_par4sit3 | Medium · CTF |
-| Sat, 28 Nov 2026 | [Fermat-strings(a little gap)<br><sub>Binary Exploitation, 250 points Continue reading on Medium »</sub>](https://medium.com/@volcanio27/fermat-strings-a-little-gap-d5776293c174?source=rss------ctf-5) | Medium | BINARY-EXPLOITATION | ch40tic_d0lph1n_par4sit3 | Medium · CTF |
-| Sat, 28 Nov 2026 | [INE CTF Web Application<br><sub>&#x1f310; Initial Information Continue reading on Medium »</sub>](https://medium.com/@sarahalaaeldin00/initial-information-fab59e1409ae?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Scorpion | Medium · CTF |
-| Sat, 21 Nov 2026 | [How I Solved the Indian Army Terrier Cyber Quest 2026 Web Challenges<br><sub>A techical walkthrough of three TCQ 3.0 web challenges covering SQLi, prototype pollution, auth bypass, steganography and HTTP enumeration. Continue reading on Medium »</sub>](https://medium.com/@sandeep03edu/how-i-solved-the-indian-army-terrier-cyber-quest-2026-web-challenges-9a7f360662b7?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Sandeep Mishra | Medium · CTF |
