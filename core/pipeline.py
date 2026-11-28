@@ -195,20 +195,39 @@ def _gemini_text(key, model, prompt, tokens=1800):
 
 
 def ai_classify_uncategorized(items):
-    """Classify CTF records using their title, feed excerpt and tags; keep uncertain items uncategorized."""
+    """Classify CTF records with deterministic keyword rules first, then Gemini."""
     key = os.getenv("GEMINI_API_KEY")
+    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+    valid = set(CATEGORY_RULES) | {"UNCATEGORIZED"}
+
+    # Re-evaluate older uncategorized items whenever their stored title/excerpt/tags
+    # already contain a reliable category signal. Do not depend on Gemini for these.
+    rule_assigned = 0
+    for item in items:
+        if item.get("type") != "ctf_writeup" or item.get("category") != "UNCATEGORIZED":
+            continue
+        inferred = classify(item.get("title", ""), item.get("summary", ""), item.get("tags", []))
+        if inferred != "UNCATEGORIZED":
+            item["category"] = inferred
+            item["ai_category"] = "RULE:" + inferred
+            item["ai_category_checked"] = True
+            item["ai_category_checked_at"] = datetime.now(timezone.utc).isoformat()
+            item["ai_category_model"] = "keyword-rules"
+            rule_assigned += 1
+    if rule_assigned:
+        LOG.info("Rule-based backlog classification: %d assigned", rule_assigned)
+
     if not key:
         LOG.warning("Gemini classification skipped: GEMINI_API_KEY is not configured")
         return
-    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
+
     pending = [x for x in items if x.get("type") == "ctf_writeup"
                and x.get("category") == "UNCATEGORIZED"
                and not x.get("ai_category_checked")
                and int(x.get("ai_category_attempts", 0)) < 4]
-    # New records have the latest discovered_at timestamp and are classified first.
     pending.sort(key=lambda x: x.get("discovered_at", ""), reverse=True)
     pending.sort(key=lambda x: int(x.get("ai_category_attempts", 0)))
-    selected = pending[:int(os.getenv("GEMINI_CLASSIFY_PER_RUN", "60"))]
+    selected = pending[:int(os.getenv("GEMINI_CLASSIFY_PER_RUN", "100"))]
     changed = 0
     for offset in range(0, len(selected), 20):
         batch = selected[offset:offset + 20]
@@ -216,13 +235,20 @@ def ai_classify_uncategorized(items):
                     "excerpt": x.get("summary", "")[:650], "tags": x.get("tags", [])[:20],
                     "platform": x.get("platform", "")} for x in batch]
         prompt = (
-            "Classify each cybersecurity CTF writeup. Read the TITLE carefully; use excerpt and tags "
-            "as evidence. Do not summarize. Do not guess from event/platform alone. If evidence is "
-            "insufficient, return UNCATEGORIZED. Return ONLY a JSON array of {id, category}. "
-            "Allowed categories: WEB-EXPLOITATION, CRYPTOGRAPHY, DIGITAL-FORENSICS, "
-            "BINARY-EXPLOITATION, AI-SECURITY, REVERSE-ENGINEERING, OSINT, NETWORK, CLOUD, "
-            "MOBILE, HARDWARE-IOT, MISC, UNCATEGORIZED.\n\n" + json.dumps(records, ensure_ascii=False)
+            "Classify each cybersecurity CTF writeup. Use title, excerpt and tags. "
+            "Do not guess from event/platform alone. If evidence is insufficient, return UNCATEGORIZED. "
+            "Return ONLY a JSON array of {id, category}. Allowed categories: "
+            "WEB-EXPLOITATION, CRYPTOGRAPHY, DIGITAL-FORENSICS, BINARY-EXPLOITATION, "
+            "AI-SECURITY, REVERSE-ENGINEERING, OSINT, NETWORK, CLOUD, MOBILE, HARDWARE-IOT, "
+            "MISC, UNCATEGORIZED.\n\n" + json.dumps(records, ensure_ascii=False)
         )
+        # Mark every submitted item as attempted, even if Gemini omits an ID or fails
+        # to return a complete array. This avoids a permanently stuck first batch.
+        now = datetime.now(timezone.utc).isoformat()
+        for item in batch:
+            item["ai_category_attempts"] = int(item.get("ai_category_attempts", 0)) + 1
+            item["ai_category_last_attempt_at"] = now
+            item["ai_category_model"] = model
         try:
             raw = _gemini_text(key, model, prompt)
             raw = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
@@ -230,31 +256,34 @@ def ai_classify_uncategorized(items):
             if isinstance(parsed, dict):
                 parsed = parsed.get("items", parsed.get("results", []))
             lookup = {x["id"]: x for x in batch}
+            seen = set()
             for result in parsed if isinstance(parsed, list) else []:
+                if not isinstance(result, dict):
+                    continue
                 item = lookup.get(str(result.get("id", "")))
                 category = str(result.get("category", "")).upper().replace(" ", "-")
-                if item and category in set(CATEGORY_RULES) | {"UNCATEGORIZED"}:
-                    item["ai_category_model"] = model
-                    item["ai_category_attempts"] = int(item.get("ai_category_attempts", 0)) + 1
-                    item["ai_category_last_attempt_at"] = datetime.now(timezone.utc).isoformat()
-                    if category != "UNCATEGORIZED":
-                        item["category"] = category
-                        item["ai_category"] = category
-                        item["ai_category_checked"] = True
-                        item["ai_category_checked_at"] = datetime.now(timezone.utc).isoformat()
-                        changed += 1
-                    else:
-                        # Uncertain entries remain eligible for later retry if better metadata arrives.
-                        item["ai_category_checked"] = False
-            LOG.info("Gemini category batch %d: %d/%d checked", offset // 20 + 1,
-                     sum(1 for x in batch if x.get("ai_category_checked")), len(batch))
+                if not item or category not in valid:
+                    continue
+                seen.add(item["id"])
+                if category != "UNCATEGORIZED":
+                    item["category"] = category
+                    item["ai_category"] = category
+                    item["ai_category_checked"] = True
+                    item["ai_category_checked_at"] = datetime.now(timezone.utc).isoformat()
+                    changed += 1
+                else:
+                    item["ai_category_checked"] = False
+            omitted = len(batch) - len(seen)
+            LOG.info("Gemini category batch %d: %d assigned, %d inconclusive/omitted of %d",
+                     offset // 20 + 1, sum(1 for x in batch if x.get("category") != "UNCATEGORIZED"), omitted, len(batch))
         except Exception as exc:
             LOG.error("Gemini category classification stopped: %s", str(exc)[:220])
             if "429" in str(exc) or "quota" in str(exc).lower():
-                LOG.warning("Category backlog will retry on the next scheduled run")
+                LOG.warning("Gemini quota reached; remaining entries will retry on next run")
             break
-    LOG.info("Gemini category classification: %d assigned; %d pending; API key configured: yes",
-             changed, len(pending))
+    remaining = sum(1 for x in items if x.get("type") == "ctf_writeup" and x.get("category") == "UNCATEGORIZED")
+    LOG.info("Classification summary: rule-assigned=%d; Gemini-assigned=%d; uncategorized remaining=%d; API key configured: yes",
+             rule_assigned, changed, remaining)
 
 
 def ai_summarize(items):
