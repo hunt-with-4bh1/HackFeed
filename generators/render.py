@@ -67,14 +67,15 @@ def category_cards(items):
 def esc(value):
     return str(value or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
-def table(items, limit=250):
+def table(items, limit=None):
     if not items:
         return "_No matching public writeups collected yet._\n"
     rows = [
         "| Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |",
         "|---|---|---|---|---|---|",
     ]
-    for item in items[:limit]:
+    visible_items = items if limit is None else items[:limit]
+    for item in visible_items:
         date = esc(item.get("published_at") or item.get("discovered_at", ""))[:16] or "Unknown"
         title = esc(item.get("title", "Untitled"))
         summary = esc(item.get("ai_summary") or item.get("summary", ""))
