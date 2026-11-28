@@ -1,6 +1,6 @@
 {
   "version": 3,
-  "updated_at": "2026-11-28T20:20:19.020859+00:00",
+  "updated_at": "2026-11-28T20:21:12.799901+00:00",
   "total": 1286,
   "items": [
     {
@@ -5217,7 +5217,10 @@
       ],
       "summary": "Summary Odori ships as an offline forensics box: the only live services are SSH and Samba, and an anonymously readable backup share just points to a BitLocker-encrypted VMDK handed out with the machine. Cracking the BitLocker password with bitlocker2john and rockyou unlocks the disk, but getting a usable account still means booting the VM into WinRE and swapping sethc.exe for cmd.exe to get a SYSTEM shell past the Windows logon with neither account's password known. From there, mimikatz dumps NTLM hashes (a dead end against the Linux box's Samba) and then pulls a cleartext scheduled-task password for svc_backup out of Credential Manager. That account can only SFTP into the Linux target - ForceCommand blocks an interactive shell - but /opt/restrict and svc_backup 's .ssh directory are both ",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "Odori is an offline forensics Hack The Box machine where players crack a BitLocker-encrypted VMDK found in an anonymous Samba share and use WinRE to gain a SYSTEM shell. The resulting credentials allow access to the Linux target via SFTP.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "876229ff38896cefb5f5d3069f05aca8aeffcf1834712fed440816cb73657e30",
@@ -5239,7 +5242,10 @@
       ],
       "summary": "Target : Lame OS : Linux Difficulty : Easy Overview Lame is a classic Hack The Box machine built around legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The pathway to initial access and root is straightforward once service enumeration is complete, making it an excellent introductory box for learning manual vulnerability identification and GTFOBins exploitation. Reconnaissance &amp; Enumeration: An initial port scan revealed standard services along with an outdated distributed compiler daemon (distccd) and an obsolete Samba installation. P21/tcp open ftp vsftpd 2.3.4 |_ftp-anon: Anonymous FTP login allowed (FTP code 230) | ftp-syst: | STAT: | FTP server status: | Connected to 10.10.15.67 | Logged in as ftp | TYPE: ASCII | No session bandwidth limit",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "This Hack The Box writeup covers \"Lame,\" an easy Linux machine featuring legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The reconnaissance phase reveals an outdated distccd compiler daemon and an obsolete Samba installation, alongside an FTP service allowing anonymous login.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "e0f9fb61fde715d8389302afe82bda5c907cb1e9b2814c167a461a15a8a03a3a",
@@ -5261,7 +5267,10 @@
       ],
       "summary": "1. This challenge involve&#x2019;s the two file &#x2018;vuln&#x2019; which is the binary executable and other is the &#x2018;vuln.c&#x2019; file. Continue reading on Medium »",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "The PicoCTF \"Quizploit\" binary exploitation challenge involves two files: a binary executable named \"vuln\" and a source file named \"vuln.c\".",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "ebfcba1e4a153572db9258bf98aef4295edcae71f90671dc5d090ccfe283b5f1",
@@ -5285,7 +5294,10 @@
       ],
       "summary": "1. Environment &amp; Tooling This box is unusual: the entry point is a remote Linux desktop (accessed via RDP), not a direct shell. That means every command in Phases 3–13 below is typed inside the RDP session , not on your local attacking machine. Where things run - read this before following the guide: Symbol Meaning Attacker (local) Your own Kali/Linux box, &lt;ATTACKER IP&gt; RDP Desktop (airside-ws01) The remote Ubuntu desktop you land on after RDP login - 10.13.37.182 once on Wi-Fi Portal Server The internal Craft CMS host, 10.13.37.10 - only reachable from inside the Wi-Fi network, never directly from the attacker box Tools used (all pre-installed on Kali/ParrotOS): nmap, xfreerdp3, nmcli, iw, tshark, curl, python3 ( requests ) , mysql-client, ssh, gzip /struct ( stdlib ) 2. Reconna",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "The \"Layover Machine\" web exploitation challenge on Hack The Box features an unusual entry point consisting of a remote Linux desktop accessed via RDP rather than a direct shell. The guide outlines specific environments and pre-installed tools, including an RDP desktop and an internal Craft CMS portal server reachable only from within the Wi-Fi network.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "55a4856e6fcb25be7a101d2fb4b44409c70843ccc9ffc99860f6952f4b0951a2",
@@ -5309,7 +5321,10 @@
       ],
       "summary": "Security Assessment Report: BlackField Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BlackField hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Testing Execution Standard) methodologies. 📑 1. Executive Summary Assessment Objective: Identify, validate, and exploit security vulnerabilities across the target host to assess operational impact on confidentiality, integrity, and system availability. Risk Rating: CRITICAL (Unauthenticated remote exploit vector leading to complete host compromise and administrative takeover). Initial Access Vector: Public-Facing Network Service Exploitation Privilege Escalation Vector: Local Privilege Escalation Engagement Outcome: Complete Host Compromise ( Us",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "This security assessment report details a penetration testing engagement on the Hack The Box target environment BlackField, conducted in accordance with PTES and NIST SP 800-115 methodologies. The assessment identified a critical risk rating involving an unauthenticated remote exploit vector that led to complete host compromise and administrative takeover.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "64e4b2ada3490e605670c31b537d143628b4ed59a1b49969360b6029b9168f5e",
@@ -5333,7 +5348,10 @@
       ],
       "summary": "Security Assessment Report: BitLab Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BitLab hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Testing Execution Standard) methodologies. 📑 1. Executive Summary Assessment Objective: Identify, validate, and exploit security vulnerabilities across the target host to assess operational impact on confidentiality, integrity, and system availability. Risk Rating: CRITICAL (Unauthenticated remote exploit vector leading to complete host compromise and administrative takeover). Initial Access Vector: Public-Facing Network Service Exploitation Privilege Escalation Vector: Local Privilege Escalation Engagement Outcome: Complete Host Compromise ( User Proof",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "This security assessment report details a penetration test of the BitLab target environment on Hack The Box, conducted using PTES and NIST SP 800-115 methodologies. The assessment identified a critical risk rating due to an unauthenticated remote exploit vector that led to complete host compromise and administrative takeover.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "1cbdbb8cd2cfa3513746cce4af192af4d1e1a5ee4b08d2b096c5593b5cd05bfd",
@@ -5357,7 +5375,10 @@
       ],
       "summary": "Security Assessment Report: Beep Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Beep hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Testing Execution Standard) methodologies. 📑 1. Executive Summary Assessment Objective: Identify, validate, and exploit security vulnerabilities across the target host to assess operational impact on confidentiality, integrity, and system availability. Risk Rating: CRITICAL (Unauthenticated remote exploit vector leading to complete host compromise and administrative takeover). Initial Access Vector: Public-Facing Network Service Exploitation Privilege Escalation Vector: Local Privilege Escalation Engagement Outcome: Complete Host Compromise ( User Proof and",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "This penetration testing report details a security assessment of the target environment Beep on Hack The Box, conducted using PTES and NIST SP 800-115 methodologies. The assessment identified a critical risk rating due to an unauthenticated remote exploit vector that led to complete host compromise and administrative takeover.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "80abad49f25129486f7026021b06c10fcc1a87d2a07340f15b1ebc44fd206416",
@@ -5381,7 +5402,10 @@
       ],
       "summary": "Security Assessment Report: Bastion Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Bastion hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Testing Execution Standard) methodologies. 📑 1. Executive Summary Assessment Objective: Identify, validate, and exploit security vulnerabilities across the target host to assess operational impact on confidentiality, integrity, and system availability. Risk Rating: CRITICAL (Unauthenticated remote exploit vector leading to complete host compromise and administrative takeover). Initial Access Vector: Public-Facing Network Service Exploitation Privilege Escalation Vector: Local Privilege Escalation Engagement Outcome: Complete Host Compromise ( User Pro",
       "priority": 80,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_summary": "This security assessment report details a penetration test of the Bastion target environment on Hack The Box, conducted using PTES and NIST SP 800-115 methodologies. The assessment identified a critical risk rating due to an unauthenticated remote exploit vector via a public-facing network service, leading to complete host compromise and administrative takeover.",
+      "ai_summary_model": "gemini-3.5-flash-lite",
+      "ai_provider": "Google Gemini"
     },
     {
       "id": "80f854e7b3cb171359144cb6799098a54dded3be03cf00812d0eda93266088d8",
@@ -7112,7 +7136,7 @@
       "source_id": "medium-ctf",
       "platform": "Medium",
       "type": "ctf_writeup",
-      "category": "UNCATEGORIZED",
+      "category": "NETWORK",
       "author": "The Computer Freak",
       "published_at": "Sat, 28 Nov 2026 19:01:57 GMT",
       "discovered_at": "2026-11-28T20:19:01.531841+00:00",
@@ -7122,7 +7146,13 @@
       ],
       "summary": "We are learning more about the basics of tcpdump. I have used some of these tools in the past when I was attending the College of DuPage&#x2026; Continue reading on Medium »",
       "priority": 75,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category": "NETWORK",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-11-28T20:20:55.244323+00:00"
     },
     {
       "id": "f320b8e507acbe7da1148bd6f45328d4fd67cfd5e215fcc6ea250061d77ca149",
@@ -8181,7 +8211,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "a08b1a6dc5c17050855156f61e551528ca4c15fa1f4fcc58277e55ee93758c17",
@@ -8201,7 +8235,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "6f075738eeeba51a6cd4654acc3d643629865fafcfe45d1a5e358ec6ec40ad92",
@@ -8294,7 +8332,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "575a33864d7d9437e9c7e499c151694c73dfe5fcd85ebc9de0d3f989689016fb",
@@ -8314,7 +8356,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "890f9d55a03b38f3acf5045983dc6652e23cbb4c645fea38644350c68de76ab0",
@@ -8342,6 +8388,34 @@
       "ai_category_attempts": 1
     },
     {
+      "id": "809e5c77a834e4e7ae7ecad89d77c3ae927697b1a841b140273a897f308f854e",
+      "title": "gege-circle/.github",
+      "url": "https://github.com/gege-circle/.github",
+      "source": "GitHub · AI Security",
+      "source_id": "github-search",
+      "platform": "AI Security",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "gege-circle",
+      "published_at": "2026-11-28T15:32:31Z",
+      "discovered_at": "2026-11-21T20:39:51.890420+00:00",
+      "tags": [
+        "a-soul",
+        "acfun",
+        "bilibili",
+        "china",
+        "ctf",
+        "gege-circle",
+        "github",
+        "message-board",
+        "vtuber",
+        "vup"
+      ],
+      "summary": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here. 缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识别比赛 996icu 预测结果导出 赖伟林刺杀小说家 购物商场 英语词汇量小程序 联级选择器Bitcoin区块链 技术面试必备基础知识 Leetcode 计算机操作系统 计算机网络 系统设计 Java学习 面试指南 一份涵盖大部分 Java 程序员所需要掌握的核心知识 准备 Java 面试 首选 JavaGuide Python 1 天从新手到大师刷算法全靠套路 认准 labuladong 就够了 免费的计算机编程类中文书籍 欢迎投稿用动画的形式呈现解LeetCode题目的思路 互联网 Java 工程师进阶知识完全扫盲 涵盖高并发 分布式 高可用 微服务 海量数据处理等领域知识后端架构师技术图谱mall项目是一套电商系统 包括前台商城系统及后台管理系统 基于SpringBoot MyBatis实现 采用Docker容器化部署 前台商城系统包含首页门户 商品推荐 商品搜索 商品展示 购物车 订单流程 会员中心 客户服务 帮助中心等模块 后台管理系统包含商品管理 订单管理 会员管理 促销管理 运营管理 内容管理 统计报表 财务管理 权限管理 设置等模块 微信小程序开发资源汇总 最全中华古诗",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
       "id": "769c2085e756ba6fab94233c5a50330d828f580837d989f2bf5a9ca9d8054663",
       "title": "Lispectree/HackTheBox-writeups",
       "url": "https://github.com/Lispectree/HackTheBox-writeups",
@@ -8358,6 +8432,50 @@
         "github"
       ],
       "summary": "Technical analysis and penetration testing writeups for Hack The Box machines",
+      "priority": 70,
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
+    },
+    {
+      "id": "7c036e317adbf5ea74e33c2c286208a075cca0502239c5ea0b208f920fb85250",
+      "title": "cirosantilli/china-dictatorship",
+      "url": "https://github.com/cirosantilli/china-dictatorship",
+      "source": "GitHub · AI Security",
+      "source_id": "github-search",
+      "platform": "AI Security",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "cirosantilli",
+      "published_at": "2026-11-28T13:33:48Z",
+      "discovered_at": "2026-11-21T20:39:51.865550+00:00",
+      "tags": [
+        "996",
+        "censorship",
+        "censorship-circumvention",
+        "china",
+        "china-dictatorship",
+        "chinese-communist-party",
+        "covid-19",
+        "covid-19-china",
+        "ctf",
+        "dictator",
+        "dictatorship",
+        "falun-gong",
+        "gfw",
+        "github",
+        "great-firewall",
+        "human-rights",
+        "shadowsocks",
+        "socks5",
+        "tiananmen",
+        "totalitarian",
+        "xi-jinping",
+        "xinjiang"
+      ],
+      "summary": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on account, please don't star this repo, or else the police might pay you a visit. Home to the mega-FAQ, news compilation, restaurant and music recommendations.Heil Xi 卐. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班“红色仕途翻身，所以王的本质是极左的。他是在上海底层弄堂长大的，因其本性也促成其瘪三下三滥个性，所以也都说他有易主“变色龙”哈巴狗“的天性。大陆像王沪宁这样学马列政治所谓\"法学\"专业的人，在除朝鲜古巴所有国家特别是在文明发达国家是无法找到专业对口工作必定失业，唯独在大陆却是重用的紧缺“人才”，6.4后中共信仰大危机更是最重用的救党“人才”。这也就是像王沪宁此类工农兵假“大学生”平步青云的原因，他们最熟悉毛泽东历次运动的宫庭内斗经验手段和残酷的阶级斗争等暴力恐怖的“政治学”。王沪宁能平步青云靠他这马毛伪“政治学”资本和头衔，不是什么真才实学，能干实事有点真才实学的或许在他手下的谋士及",
       "priority": 70,
       "metadata_checked": true
     },
@@ -8379,7 +8497,11 @@
       ],
       "summary": "ceteef",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "399cd75c42e3dd29c028ed373911e573e51fd5991324a00ca64302dd7fd05047",
@@ -8399,7 +8521,11 @@
       ],
       "summary": "A collection of technical CTF write-ups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "aca88bc7aba73d3de76a50bab97a3206c2be1cec2c96b18c9ff512432b4953b5",
@@ -8443,9 +8569,9 @@
       "id": "9e3f669be5e21109ef95f905433ef3c81db759c9762418916ad04f650237cee8",
       "title": "Haby04/ctf-writeups-forensics",
       "url": "https://github.com/Haby04/ctf-writeups-forensics",
-      "source": "GitHub · picoCTF",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "picoCTF",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "Haby04",
@@ -8506,46 +8632,6 @@
       "ai_category_checked": false,
       "ai_category_attempts": 1,
       "ai_category_last_attempt_at": "2026-11-28T13:02:19.991613+00:00"
-    },
-    {
-      "id": "7c036e317adbf5ea74e33c2c286208a075cca0502239c5ea0b208f920fb85250",
-      "title": "cirosantilli/china-dictatorship",
-      "url": "https://github.com/cirosantilli/china-dictatorship",
-      "source": "GitHub · AI Security",
-      "source_id": "github-search",
-      "platform": "AI Security",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "cirosantilli",
-      "published_at": "2026-11-28T11:00:56Z",
-      "discovered_at": "2026-11-21T20:39:51.865550+00:00",
-      "tags": [
-        "996",
-        "censorship",
-        "censorship-circumvention",
-        "china",
-        "china-dictatorship",
-        "chinese-communist-party",
-        "covid-19",
-        "covid-19-china",
-        "ctf",
-        "dictator",
-        "dictatorship",
-        "falun-gong",
-        "gfw",
-        "github",
-        "great-firewall",
-        "human-rights",
-        "shadowsocks",
-        "socks5",
-        "tiananmen",
-        "totalitarian",
-        "xi-jinping",
-        "xinjiang"
-      ],
-      "summary": "反中共政治宣传库。Anti Chinese government propaganda. 住在中国真名用户的网友请别给星星，不然你要被警察请喝茶。常见问答集，新闻集和饭店和音乐建议。卐习万岁卐。冠状病毒审查郝海东新疆改造中心六四事件法轮功 996.ICU709大抓捕巴拿马文件邓家贵低端人口西藏骚乱。Friends who live in China and have real name on account, please don't star this repo, or else the police might pay you a visit. Home to the mega-FAQ, news compilation, restaurant and music recommendations.Heil Xi 卐. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班“红色仕途翻身，所以王的本质是极左的。他是在上海底层弄堂长大的，因其本性也促成其瘪三下三滥个性，所以也都说他有易主“变色龙”哈巴狗“的天性。大陆像王沪宁这样学马列政治所谓\"法学\"专业的人，在除朝鲜古巴所有国家特别是在文明发达国家是无法找到专业对口工作必定失业，唯独在大陆却是重用的紧缺“人才”，6.4后中共信仰大危机更是最重用的救党“人才”。这也就是像王沪宁此类工农兵假“大学生”平步青云的原因，他们最熟悉毛泽东历次运动的宫庭内斗经验手段和残酷的阶级斗争等暴力恐怖的“政治学”。王沪宁能平步青云靠他这马毛伪“政治学”资本和头衔，不是什么真才实学，能干实事有点真才实学的或许在他手下的谋士及",
-      "priority": 70,
-      "metadata_checked": true
     },
     {
       "id": "157c4b56ec57348fbd25453dace2e215c6c3182156d46868a5cab34c4098fffe",
@@ -8688,40 +8774,12 @@
       "ai_category_last_attempt_at": "2026-11-28T13:02:19.991618+00:00"
     },
     {
-      "id": "809e5c77a834e4e7ae7ecad89d77c3ae927697b1a841b140273a897f308f854e",
-      "title": "gege-circle/.github",
-      "url": "https://github.com/gege-circle/.github",
-      "source": "GitHub · AI Security",
-      "source_id": "github-search",
-      "platform": "AI Security",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "gege-circle",
-      "published_at": "2026-11-28T01:57:13Z",
-      "discovered_at": "2026-11-21T20:39:51.890420+00:00",
-      "tags": [
-        "a-soul",
-        "acfun",
-        "bilibili",
-        "china",
-        "ctf",
-        "gege-circle",
-        "github",
-        "message-board",
-        "vtuber",
-        "vup"
-      ],
-      "summary": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here. 缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识别比赛 996icu 预测结果导出 赖伟林刺杀小说家 购物商场 英语词汇量小程序 联级选择器Bitcoin区块链 技术面试必备基础知识 Leetcode 计算机操作系统 计算机网络 系统设计 Java学习 面试指南 一份涵盖大部分 Java 程序员所需要掌握的核心知识 准备 Java 面试 首选 JavaGuide Python 1 天从新手到大师刷算法全靠套路 认准 labuladong 就够了 免费的计算机编程类中文书籍 欢迎投稿用动画的形式呈现解LeetCode题目的思路 互联网 Java 工程师进阶知识完全扫盲 涵盖高并发 分布式 高可用 微服务 海量数据处理等领域知识后端架构师技术图谱mall项目是一套电商系统 包括前台商城系统及后台管理系统 基于SpringBoot MyBatis实现 采用Docker容器化部署 前台商城系统包含首页门户 商品推荐 商品搜索 商品展示 购物车 订单流程 会员中心 客户服务 帮助中心等模块 后台管理系统包含商品管理 订单管理 会员管理 促销管理 运营管理 内容管理 统计报表 财务管理 权限管理 设置等模块 微信小程序开发资源汇总 最全中华古诗",
-      "priority": 70,
-      "metadata_checked": true
-    },
-    {
       "id": "6a1f5ba5539b810ed9cdfe1d2956c93b701b052169d2d03fefb5c340002c1ad1",
       "title": "Trubl1on/CTF-Inter-Ecole-2026",
       "url": "https://github.com/Trubl1on/CTF-Inter-Ecole-2026",
-      "source": "GitHub · CTF writeup",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "CTF writeup",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Trubl1on",
@@ -9776,9 +9834,9 @@
       "id": "afa0be0bc64bd0b28d69070a26fb047f66325d5dd37bf0cbc29b248af819af9b",
       "title": "udaytammali-prog/CYLAB-CTF-Writeups",
       "url": "https://github.com/udaytammali-prog/CYLAB-CTF-Writeups",
-      "source": "GitHub · picoCTF",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "picoCTF",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "udaytammali-prog",
@@ -9930,9 +9988,9 @@
       "id": "fae234da4ca45161be0c74b3e81c559b9ee5b9e95437fd7d2e53acd429be1d96",
       "title": "sudoparasite/security-writeups",
       "url": "https://github.com/sudoparasite/security-writeups",
-      "source": "GitHub · Hack The Box",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Hack The Box",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "sudoparasite",
@@ -10461,9 +10519,9 @@
       "id": "be61cf305f25491e0162f351928d76af9f25b59eec381ebd3832284a7e5889fe",
       "title": "RIAO124/CTF-writeups",
       "url": "https://github.com/RIAO124/CTF-writeups",
-      "source": "GitHub · picoCTF",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "picoCTF",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "RIAO124",
@@ -11803,9 +11861,9 @@
       "id": "09f35bbec8c9cdd43fc8e9a81b6239b2c8a5dc0f3ecc8cdc9f6912e9b49a31bb",
       "title": "f4zzie/MyNotes",
       "url": "https://github.com/f4zzie/MyNotes",
-      "source": "GitHub · picoCTF",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "picoCTF",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "f4zzie",
@@ -12050,9 +12108,9 @@
       "id": "3004cb4d7e105da26576f15f23fb8dc898607161c7221fbca0fe453051f76145",
       "title": "Gantosay/CTF-Writeups",
       "url": "https://github.com/Gantosay/CTF-Writeups",
-      "source": "GitHub · Binary Exploitation",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Binary Exploitation",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "Gantosay",
@@ -13624,15 +13682,19 @@
       ],
       "summary": "CTF Writeup Studio & Intelligence Workspace - Automated Documentation & Proof Verification",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b002c397e1bbdc4e2d59b390ed69ebf4e52e524158f74c318279ece6a782724a",
       "title": "maapik/cybersec-writeups",
       "url": "https://github.com/maapik/cybersec-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "maapik",
@@ -13816,7 +13878,11 @@
       ],
       "summary": "My journey into pentesting: TryHackMe notes and write-ups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "fc3282b587668d9f9be2d8da97030b599fa1dd25f16be3be930dd356ab8f7b55",
@@ -13836,7 +13902,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "4ff2bb44d9c87d4eb27105a1b7d07370f2eb48aa36812ef2abc61a6741e79c96",
@@ -13951,7 +14021,11 @@
       ],
       "summary": "More than 275 writeups for TryHackMe rooms, networks and challenges",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "a56f7076166548e674baddfff72aa72f065bb6a1993cfff6a9e5d0412b9023c5",
@@ -14047,7 +14121,11 @@
       ],
       "summary": "a collection of my hackthebox writeups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "64e74275c5455c09bdc04d9db4d0aa98468e897c8b4f60a3ecafeb4e75e5b2eb",
@@ -14134,7 +14212,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "28237a11a77ffd4161c9bb319c0d373c24124293b724477a2ec7827ada03a1e7",
@@ -14154,7 +14236,11 @@
       ],
       "summary": "Notes,Methodology,learning takeaways from Tryhackme rooms",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "ee00e6d86c818463beb72973fbefc86973be57095592b7a76bdc979d4b54c648",
@@ -14261,7 +14347,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "1a45d7b68901ff891b04f49ec5ca7c17ac27fc8d818643f6b216f686b83dbe0c",
@@ -14281,7 +14371,11 @@
       ],
       "summary": "My personal notes and writeups from TryHackMe security labs",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "03652336c266e2aa1fe520e1421b79f661cd674cb7f85848a21167caaa23303f",
@@ -14301,15 +14395,19 @@
       ],
       "summary": "TryHackMe room walkthroughs",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "399a367d88231d876be659c24ad67250c1d5731e60e41fd29b3265317022e009",
       "title": "RameenMughal/TryHackMeWriteups",
       "url": "https://github.com/RameenMughal/TryHackMeWriteups",
-      "source": "GitHub · TryHackMe",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "TryHackMe",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "RameenMughal",
@@ -14340,9 +14438,9 @@
       "id": "7ca2fb3f3ba3c089fea7e779818229073929cf322318b2f59aea0f6b5a0b37c2",
       "title": "DarthWakamiya/ctf-writeup",
       "url": "https://github.com/DarthWakamiya/ctf-writeup",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "DarthWakamiya",
@@ -14436,9 +14534,9 @@
       "id": "1ead37f994076bc44f73aae4d7dea40d7517b506ac869acc3cdf06fcbe8adefe",
       "title": "princeg80900-sys/InIt-CTF-Writeups",
       "url": "https://github.com/princeg80900-sys/InIt-CTF-Writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "princeg80900-sys",
@@ -14523,7 +14621,11 @@
       ],
       "summary": "Write-ups and notes from retired HackTheBox machines and Sherlocks",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "23df780bc11a821f283721e77969eb9e92729dc1b7270009bdc0446bb3dd3e76",
@@ -14543,7 +14645,11 @@
       ],
       "summary": "A repo of my writeups for HackTheBox machines I've completed.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "a55c7b11175f335a2036261602a895e9f3c7ae450297fc8e1030252f5152d162",
@@ -14652,9 +14758,9 @@
       "id": "56b995bfbbaf6611fd765428776149cf8f68053fbffb10bfdcc33acdf0d23945",
       "title": "White0xdi3/NullOrigin-CTF-2026-Writeups",
       "url": "https://github.com/White0xdi3/NullOrigin-CTF-2026-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "White0xdi3",
@@ -14786,15 +14892,19 @@
       ],
       "summary": "Writeups for HackTheBox machines and challenges.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "8d4dd411eea1cbf255b93df3b1410a50fe8950ebfecba38589a255418eef63b6",
       "title": "TALELMN/csaw-2026-finals-writeups",
       "url": "https://github.com/TALELMN/csaw-2026-finals-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "TALELMN",
@@ -14830,7 +14940,11 @@
       ],
       "summary": "a collection of writeups of challenges that i've solved",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "7c37f37285e17bb7cddbff696d8defd4f6c8cda485237c524d6fcc041d1f8a96",
@@ -14963,9 +15077,9 @@
       "id": "fb200e37aa483f7d187a23167e66800e9788e4589c49dc1b4d70fb72b57a1a72",
       "title": "MoriartyPuth/ctf-writeups",
       "url": "https://github.com/MoriartyPuth/ctf-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "MoriartyPuth",
@@ -15041,9 +15155,9 @@
       "id": "42abdca6cdc93d96a720ba5c7ebedb933d24748e9204ca4c4009ce4f08c4cd96",
       "title": "sh4shir/HackersInIndia-CTF-Writeups",
       "url": "https://github.com/sh4shir/HackersInIndia-CTF-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "sh4shir",
@@ -15292,7 +15406,11 @@
       ],
       "summary": "Penetration test reports on retired HackTheBox machines — Easy to Hard",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "afe889f76ff8c10b87ad67bf4b0aa6696354a3a3b55b39314f6ae4d8e95b34b3",
@@ -15365,7 +15483,11 @@
       ],
       "summary": "write ups for some of the challenging rooms I have worked through on tryHackMe",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "ccf6903dd91182fe9f5c75963966ada2d4d20df495f4d203abd2d15890ed6c4b",
@@ -15455,7 +15577,11 @@
       ],
       "summary": "Writeups and notes from CTFs and vulnerable machines across TryHackMe, HackTheBox, VulnHub, CyLab Security Academy, and other platforms.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "6abbcf886344a67a44db94d596ba036c293c599ff4c2ec6e94d2db5de5555411",
@@ -15548,7 +15674,11 @@
       ],
       "summary": "Writeups de salas y laboratorios de TryHackMe.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "901f035859bf3539729d278d44cf03b98c229390e7232f1895c42cfa7d01b419",
@@ -15796,7 +15926,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "3952db15b2293937533855371e7088a95f5b3d14b7ed05799096f50862fb7c88",
@@ -15934,7 +16068,11 @@
       ],
       "summary": "My TryHackMe learning journey, including cybersecurity labs, notes, commands, and write-ups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "0a7d7e790b74d465881637f2505f0d4e903aff29ca79305d7bd86d7ecc181eb2",
@@ -16008,7 +16146,11 @@
       ],
       "summary": "TryHackMe Personal Writeups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "8e158fe27ec91bd611131d1aa4fe62ef80dd836521b65327bbdc9ea0e97ff34f",
@@ -16048,7 +16190,11 @@
       ],
       "summary": "My Hack The Box writeups, notes, and screenshots.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "c74131dd9df2601d568e0da5388dbaecfed9d9393326ae82c14f934421f7c343",
@@ -16092,7 +16238,11 @@
       ],
       "summary": "Je documente mon parcours en cybersécurité sur TryHackMe | Writeups : Pre-Security, Jr Penetration Tester et SOC Analyst Level 1.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "79259a7d89faa06dc4a0782c0baee8d75a9723dba1f90bc75afcd07ee7cff20e",
@@ -16180,7 +16330,11 @@
       ],
       "summary": "HackTheBox Machines Writeup and Pentest Techniques",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "ce106a2372325935d4ecb8e1099363feba85cc1119358498ed65958a02665a2d",
@@ -16249,7 +16403,11 @@
       ],
       "summary": "Documentación técnica de máquinas resueltas en HackTheBox. Cada write-up incluye reconocimiento, análisis de vulnerabilidades, explotación y escalada de privilegios.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "96144acb3ac5661bde3af4e0055e2782eee317f6546889a37eb8aac30809606b",
@@ -16344,7 +16502,11 @@
       ],
       "summary": "My Portfolio",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b5deb9a578ebe77bd4656b22d08e2c47ef9b71c8a545c8bbfe20522247832736",
@@ -16440,9 +16602,9 @@
       "id": "1d50e7512e19bfdcacb8ef0f27d92c6933342256b83e0db1afc501ed520400c1",
       "title": "BagaskaraAP-Dev/Writeup-hiCTF-2026-Bagaskara-Amukti-Palapa",
       "url": "https://github.com/BagaskaraAP-Dev/Writeup-hiCTF-2026-Bagaskara-Amukti-Palapa",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "BagaskaraAP-Dev",
@@ -16480,9 +16642,9 @@
       "id": "567928f512dfac9ce27a76ef85c8e30f93502a867fc415d7ec91bed9867b8713",
       "title": "BagaskaraAP-Dev/cyber-frontier-2026-beyond-the-attack",
       "url": "https://github.com/BagaskaraAP-Dev/cyber-frontier-2026-beyond-the-attack",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "BagaskaraAP-Dev",
@@ -16618,7 +16780,11 @@
       ],
       "summary": "Documenting my hands-on CTF journey, starting with OverTheWire Bandit. This repository contains technical notes, Linux command practice, challenge solutions, lessons learned, and reflections as I develop my cybersecurity skills.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "0b343ab5ecd5a3a94e5c9ea5351beb2c9978242d8bc07c7ad34814772b9bde7c",
@@ -16707,7 +16873,11 @@
       ],
       "summary": "Personal notes and writeups from TryHackMe rooms and other cybersecurity learning for my own reference, messy, ongoing, and mostly for future-me.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "9c5f2388b38eabe3fdf86fa2bda17083ecb1c541ab12df11fe96c5d05f4cdf78",
@@ -16936,7 +17106,11 @@
       ],
       "summary": "Write-ups de salas do TryHackMe com visão de Blue Team: detecção, mitigação e MITRE ATT&CK",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b2ff4cc8a8537cb3c81030d64348c34efdc8bc07f8a8a8aa78c4deb1cee416e8",
@@ -16982,9 +17156,9 @@
       "id": "3234585e432752ad32bc9cddf7f119e886dbab5a6e56d7fd60aa506dd767042b",
       "title": "SanayKrishna/spookyctf-2026-writeups",
       "url": "https://github.com/SanayKrishna/spookyctf-2026-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "SanayKrishna",
@@ -17016,7 +17190,11 @@
       ],
       "summary": "CTF writeups from TryHackMe, HackTheBox and other platforms",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "a302918643fd209c53bd2ee2b12f2b0db35fe61f9985d3864c3029a1b83260d7",
@@ -17146,7 +17324,11 @@
       ],
       "summary": "TryHackMe room writeups and CTF walkthroughs",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "48c24ad312bafb90c9dd8bbf40506b99832dfc4b2e06d0d21eb08a5b90d88773",
@@ -17166,7 +17348,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f33621c5b55b1c367f276c61fba4c8d142172f66bb30ba919efccdc2a62374cf",
@@ -17297,7 +17483,11 @@
       ],
       "summary": "Este repositorio contiene writeups detallados de retos CTF defensivos completados en CyberDefenders, BTLO, TryHackMe y HackTheBox. Documenta mis metodologías de análisis en operaciones SOC, análisis de red y respuesta a incidentes.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "7b0c2c0f9b735c1a50a2be911eb82d784426eaf5108ee9dff39d8a4d19c6dde8",
@@ -17317,7 +17507,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "11c9919c75fc45e444d8f459714de24ca49161cfebc52f7089201745064b2d8e",
@@ -17477,9 +17671,9 @@
       "id": "6ce2c6bdb76d8abe9c4399cf845870f5b3981930c29c2383484bc158707ee3b6",
       "title": "ushoxa/HI-Cyber-Con-2026-CTF",
       "url": "https://github.com/ushoxa/HI-Cyber-Con-2026-CTF",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "ushoxa",
@@ -17574,7 +17768,11 @@
       ],
       "summary": "Short-form CTF writeups — TryHackMe boxes and exploitation technique summaries.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "a7ed30a4f56a5f200662b3b65105f14f97628a6a0ce54f71bdc19fa48088779a",
@@ -17625,9 +17823,9 @@
       "id": "362d9a00863caace7ff02bbb4bd2219857db3157b531a8f46ebd0203e0e66042",
       "title": "dianac00680/HUCTF-2026-Writeups",
       "url": "https://github.com/dianac00680/HUCTF-2026-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "dianac00680",
@@ -17665,9 +17863,9 @@
       "id": "6a442627baa212064a36cc27f405eb3775e17d703feb6d4e5d15e6c72353e39e",
       "title": "TraceHanami/writeups",
       "url": "https://github.com/TraceHanami/writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "TraceHanami",
@@ -17809,9 +18007,9 @@
       "id": "a60e244c9fc61a9441b63196673748246bd79cd399ad0ff738c1ac0aa072f164",
       "title": "hax1ng/csaw-ctf-quals-2026",
       "url": "https://github.com/hax1ng/csaw-ctf-quals-2026",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -17843,7 +18041,11 @@
       ],
       "summary": "This repository contains a collection of writeups from CTFs I've done.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "c62eaf31565e381061d305b3e0f75c9a1f58027db5278fbe8e49e0b316752003",
@@ -18087,15 +18289,19 @@
       ],
       "summary": "Writeups for every CTF challenge I manage to solve. Could be anything from picoCTF to competitions I've joined.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "edcb543d4dda2f938b9568e1c86574b4141b68b1031de1c90fd48fd98c5060d8",
       "title": "agurzil-kutama/Cybersecurity",
       "url": "https://github.com/agurzil-kutama/Cybersecurity",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "agurzil-kutama",
@@ -18212,7 +18418,11 @@
       ],
       "summary": "My TryHackMe, Hack The Box, and PortSwigger Writeups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f2876267e9a1d40702acef784c78a6ac28a8225b63cab1888f5b9e276e82b883",
@@ -18232,7 +18442,11 @@
       ],
       "summary": "The Writeup Files - my investigation reports",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "cf3296f9f619f17dc602c28bf180d4ebee86af4015797f26f90fa1863212c744",
@@ -18256,7 +18470,11 @@
       ],
       "summary": "X_Insights - HackTheBox Writeups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "d2c4ca7d9a74ae03866eaf236b736cbef004903c79dae9c5f2a15fb1ad905d6c",
@@ -18276,7 +18494,11 @@
       ],
       "summary": "My picoCTF challenge writeups and cybersecurity learning notes.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "18c96e89399110acf609f449a0680815ce1821cdd1cc5809577e7ed935b60c71",
@@ -18340,7 +18562,11 @@
       ],
       "summary": "Documentation and walkthroughs of PicoCTF Labs for reference and practice.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "9fea8776f0701a7cf353d9c404400f1239b3a3cb95ec826690265dc1bedad7d4",
@@ -18502,7 +18728,11 @@
       ],
       "summary": "My CTF writeups",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "ab6adf03b72cbe00aef8fb32f062e5e5caa6252c713b624a118733273de2a2ea",
@@ -18570,7 +18800,11 @@
       ],
       "summary": "Notas e write-ups de plataformas práticas (TryHackMe, LetsDefend, CyberDefenders)",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "cb9d00059d0663547ab3e8e5cb5cdb365e60276412e829a6342757151318659f",
@@ -18625,7 +18859,11 @@
       ],
       "summary": "Repositorio de hacking ético con writeups (HTB, Dockerlabs, PicoCTF), cheatsheets y entornos. HTB activo cifrado, retirado público.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "782c91fe2d763fde19221948ab6ba25f02787203452f806ac80f3dee0f76cd26",
@@ -18645,15 +18883,19 @@
       ],
       "summary": "Approach notes for picoCTF challenges, with flags left out",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f01eec98aa9edd86c1aa3c5e064efc57022b34b7328c5db33305313285d7245d",
       "title": "eperdieu/ctf-writeups",
       "url": "https://github.com/eperdieu/ctf-writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "eperdieu",
@@ -18886,7 +19128,11 @@
       ],
       "summary": "Writeups for CyLab Academy (formerly picoCTF) CTF challenges, organized by category, explaining why each step works, not just what to run.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "d49639aee83f7712880f48867660c2d45b52fb6343e098cf65f71c3811077f1f",
@@ -18959,15 +19205,19 @@
       ],
       "summary": "Resoluciones paso a paso · En español · Para principiantes",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "7b2456f9c8ed4ac11afeda18bc8c9c10eff37f5c2cb09494ce33264c2a9a707f",
       "title": "Oualidelaz/Offensive-CTF-Writeups",
       "url": "https://github.com/Oualidelaz/Offensive-CTF-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Oualidelaz",
@@ -19099,9 +19349,9 @@
       "id": "e1cd3ea015965d76ae5eb848b85152569c697fb4c07eca35bcdb2663858a4874",
       "title": "nishenmadawa15-collab/ctf-writeups",
       "url": "https://github.com/nishenmadawa15-collab/ctf-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "nishenmadawa15-collab",
@@ -19253,7 +19503,11 @@
       ],
       "summary": "CTF learning path from picoCTF to HTB Starting Point to TryHackMe, with a methodology writeup per challenge (flags redacted).",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "d5ba59535cdb549c31056eee8fbd313da3a70bed31ad1987a5a77998e135d536",
@@ -19352,9 +19606,9 @@
       "id": "8aedfccf86462059dbb5b2ee7bb44631c99a8a674c4271257bba9aa883025e5d",
       "title": "DHRUV-MULANI/zero-trace-ctf-writeups",
       "url": "https://github.com/DHRUV-MULANI/zero-trace-ctf-writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "DHRUV-MULANI",
@@ -19397,7 +19651,11 @@
       ],
       "summary": "This repository is about writeups PicoCTF challenges that I solved",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "85193736416d88a76e3de5f7c020bd78e452435c524022b7b0031d857be7e0c0",
@@ -19437,15 +19695,19 @@
       ],
       "summary": "CTF challenge writeups, original files, and recovered artifacts from NYUSEC competitions.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "2cfcbe3810ff4823adc90d54fe9c8ea2d7e8c525a75e8c8124f51a739cda6826",
       "title": "Ask99Ayush/The-Sudo-Shebang-Void-CTF-2026-Writeups",
       "url": "https://github.com/Ask99Ayush/The-Sudo-Shebang-Void-CTF-2026-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "Ask99Ayush",
@@ -19688,7 +19950,11 @@
       ],
       "summary": "Following HTB guidelines I will only post retired machine writeups.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "97e0cc2aa3a2baf7c9c90380c70c9ddfbe6c0add3dce93e45913d822f45ab560",
@@ -19766,9 +20032,9 @@
       "id": "40dc9631a6284c0fdf222f442d89743bd17d38c367dbe970e275dc4cb509a892",
       "title": "srioo10/cs-week-ctf",
       "url": "https://github.com/srioo10/cs-week-ctf",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "srioo10",
@@ -19834,9 +20100,9 @@
       "id": "96ba4256ddf21b9a6aee53448aa642a51eccfc2de9882597b215dc9c1fe6aaf0",
       "title": "Aymwvn/CTF-Writeups",
       "url": "https://github.com/Aymwvn/CTF-Writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Aymwvn",
@@ -19868,7 +20134,11 @@
       ],
       "summary": "My CTF write-ups (picoCTF, CyberSeed, retired boxes) - methodology and defensive takeaways",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "fceede8344c83e4079d13cdc07c8f474b0f8d65989b21fe74a31683611d639a3",
@@ -19889,7 +20159,11 @@
       ],
       "summary": "This is a repo for the writeup on challenges in the picoGym.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "092ed04969dff5e62a6d4d4674c7f5d8069473ed5f774a8bab31d3405037dd2e",
@@ -19909,7 +20183,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b095dbd62b317353302202f71cc30066ecf0124e3c12f868b768c02837a52e16",
@@ -19973,7 +20251,11 @@
       ],
       "summary": "CTF challenges from picoCTF 2026 w/ actual recordings :D",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "95788716260b61c1342b16f59e0cb0943054b8a80dc1c3422bc7b498d8b93066",
@@ -19993,7 +20275,11 @@
       ],
       "summary": "CTF challenges from picoCTF 2022 w/ actual recordings :D",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "fe0603c6eff2da2235788d90918b3448701b8f677bf27e058f47027e726c1aed",
@@ -20109,9 +20395,9 @@
       "id": "c86ad3f9be51751a3defd3017c0fb33509fb6ac95b5167b5578d4acc3b1543f6",
       "title": "frqXoXo/CyLab-Security-Writeups",
       "url": "https://github.com/frqXoXo/CyLab-Security-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "frqXoXo",
@@ -20163,15 +20449,19 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "05a6f9581abce4219bc6397bc56b7fd2507345becdd548428e64d32342625506",
       "title": "shabareesh-art/cypher-ctf-writeups",
       "url": "https://github.com/shabareesh-art/cypher-ctf-writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "shabareesh-art",
@@ -20203,7 +20493,11 @@
       ],
       "summary": "PicoCTF challenge writeups and solve scripts",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b9de87d41d1f1ca10d102eb1ad0aac32c8cb613ef73ef396b05f51168f5595bb",
@@ -20223,7 +20517,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "6fbab7a172fd685e2bfcdebdc3c2c7439e6fd04d562ff89f2833b7950c30815f",
@@ -20283,9 +20581,9 @@
       "id": "0009096522287ce49ed13cbeb2f03ec947782afdcd342dc4e8d85a1834ca54b2",
       "title": "ShahiTukda/CTF-Writeups",
       "url": "https://github.com/ShahiTukda/CTF-Writeups",
-      "source": "GitHub · Binary Exploitation",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Binary Exploitation",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "ShahiTukda",
@@ -20362,15 +20660,19 @@
       ],
       "summary": "Writeups & walkthroughs for PicoCTF 2026 challenges",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "dfbf519fa21a05a0b489fd131fd662ff6785b0ba510c56c1b7c6f6baaabdff14",
       "title": "umair-aziz025/CTF_WRITEUPS",
       "url": "https://github.com/umair-aziz025/CTF_WRITEUPS",
-      "source": "GitHub · Binary Exploitation",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Binary Exploitation",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "umair-aziz025",
@@ -20494,7 +20796,11 @@
       ],
       "summary": "Here im goin to report all my sessions >w<!!!",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "98da36d741d6cc155f4331f66a91523ebbbcdf9b6812404d198dbefc141709cd",
@@ -20580,9 +20886,9 @@
       "id": "134ca424cb1898781cd9aba6f559f0486b11aeb924406f516f90632d7178c4e6",
       "title": "hax1ng/pwnsec-ctf-2026",
       "url": "https://github.com/hax1ng/pwnsec-ctf-2026",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -20758,7 +21064,11 @@
       ],
       "summary": "My CTF write-ups (TryHackMe, picoCTF, Hack The Box,Ctf.mn)",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "0ff5ae9aa0198dc3ca1748c5f749705940563252e782973abce48cd30de5b78d",
@@ -20908,9 +21218,9 @@
       "id": "6a6500e3bd54591a698eb7f4d138ba0f54bbb34a2a26e5d10b23f1b8ae52d5e6",
       "title": "nomadrai/GoPWNIt-CTF-Writeup",
       "url": "https://github.com/nomadrai/GoPWNIt-CTF-Writeup",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "nomadrai",
@@ -20951,7 +21261,11 @@
       ],
       "summary": "Personal CTF and vulnerable-lab writeups (machines, CTF events, picoCTF) with an English index.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "0dcc8a0c12ef569daaab8730868db87fbb261433fd485e97ec532b1b71779f4a",
@@ -21019,7 +21333,11 @@
       ],
       "summary": "Writeups for every CTF this team has done",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "4a6b5073312de717e4257c9f17710dfd7b0210ab2a409ef25540f494fbfaa2be",
@@ -21109,7 +21427,11 @@
       ],
       "summary": "TryHackMe Writeups, Guides, Walktroughs. Explained in-detail. Penetration Testing, room answers and hacking tips.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "d1e7a331a14b32223645a505e975ab24d8a804111a095844a805088e0d5c89c6",
@@ -21132,7 +21454,11 @@
       ],
       "summary": "A collection of penetration testing writeups from Hack The Box, TryHackMe, and picoCTF, documenting methodology, exploitation, and privilege escalation across a range of vulnerability classes.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "953e82b804f582e01c9141024e7414459b86c088747f08ba851c83ddf6b5eedd",
@@ -21183,9 +21509,9 @@
       "id": "2b661038b4f2614c4854c57fd3add926740fb8d25f181ea27b7278f9d319a762",
       "title": "itatipaul/Safaricom-CTF-2026-Writeups",
       "url": "https://github.com/itatipaul/Safaricom-CTF-2026-Writeups",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "itatipaul",
@@ -21217,7 +21543,11 @@
       ],
       "summary": "My CTF write-ups, solutions, and notes from picoCTF and other cybersecurity challenges.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "2ab5c742e1254b9b84a783fe461d530253ceb73261c9fbc2e710efef1850f011",
@@ -21283,9 +21613,9 @@
       "id": "7dcac2af2775959e69603de3fbf6990a7d6a02f58f4b92e6f952acba680c47c6",
       "title": "Nero265/CTF-Writeups",
       "url": "https://github.com/Nero265/CTF-Writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Nero265",
@@ -21347,9 +21677,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082147+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082147+00:00"
     },
     {
       "id": "89658347d1a90f28aa6a1ec14a38ba138bc936768ab0858d0a80ea361bbb80d9",
@@ -21558,12 +21888,12 @@
       "summary": "Smart-contract security learning log: CTF writeups, contest findings, and vuln-class notes as they land.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082138+00:00",
       "ai_category": "WEB-EXPLOITATION",
+      "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": true,
-      "ai_category_checked_at": "2026-11-28T13:02:23.082140+00:00"
+      "ai_category_checked_at": "2026-11-28T13:02:23.082140+00:00",
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082138+00:00"
     },
     {
       "id": "cf292f826c24fb8b8d9ea3406aa43e848ede5613df7efd32d72a0d65fc153a17",
@@ -21737,9 +22067,9 @@
       "id": "8452d63fc399654070b0774c471ccfb19baf48064152c181958569742de72c8d",
       "title": "Nithishb03/picoCTF-writeups",
       "url": "https://github.com/Nithishb03/picoCTF-writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Nithishb03",
@@ -21866,9 +22196,9 @@
       "id": "3d44cf21dc89e13ba9af4d8991977bcbba98d7bd8bf2f83a9e7175fa3ef92a7d",
       "title": "aneepatni06-ux/ctf-writeups",
       "url": "https://github.com/aneepatni06-ux/ctf-writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "aneepatni06-ux",
@@ -21920,7 +22250,11 @@
       ],
       "summary": "This repository contains my writeups for machines from the HackTheBox platform.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:01.933086+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "00e729953fe2cb2dce04d5c3bcf9ae455db47d38e4f334ce08ee9c93439a54cb",
@@ -22105,9 +22439,9 @@
       "id": "7151bf58d177faff9cedfd160e4e293b086ed6626073c4d11ffd0438d23462ac",
       "title": "prithakdas/writeups",
       "url": "https://github.com/prithakdas/writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Digital Forensics",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Digital Forensics",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "prithakdas",
@@ -22433,9 +22767,9 @@
       "id": "83365453a15bfead0547257ce4de8d19ca03c0efa544f0e139245df5f833e345",
       "title": "malpinw/writeups",
       "url": "https://github.com/malpinw/writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Reverse Engineering",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Reverse Engineering",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "malpinw",
@@ -22516,9 +22850,9 @@
       "id": "c5d6e234e629dffe74557a665ffa3021757ecfc7e0b3a55c0446c783fb9c339e",
       "title": "hax1ng/z0d1ak-ctf-qualifiers-2026",
       "url": "https://github.com/hax1ng/z0d1ak-ctf-qualifiers-2026",
-      "source": "GitHub · OSINT",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "OSINT",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -22579,7 +22913,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:21:04.969270+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f47cf624dbd07aeac421d73a8f476c84dfe93d1d7d482d2c7b4f5d1699fdb9f3",
@@ -22703,15 +23041,19 @@
       ],
       "summary": "This repository contains my personal writeups for rooms and machines from the TryHackMe platform.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f816c9a8167ff86f49565c756eef15133dee4dde1ab0d0f67d07896c2a21240d",
       "title": "ia0lo/writeups",
       "url": "https://github.com/ia0lo/writeups",
-      "source": "GitHub · Cryptography",
+      "source": "GitHub · Web Exploitation",
       "source_id": "github-search",
-      "platform": "Cryptography",
+      "platform": "Web Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "ia0lo",
@@ -22770,7 +23112,11 @@
       ],
       "summary": "RootMe Writeups for my journey",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "9e4bfdc0926c7e9c11e84eed0cf536a328c71721bc604eaf8141e7b9c1460957",
@@ -23315,7 +23661,11 @@
       ],
       "summary": "This repo is meant for collecting my raw notes while I play CTFs so that I can make writeups for the same. This repo will contain notes about all the games I play from July 2026 onwards.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "9482f1bebe62d6a6615714643a321368c5a24bd3f16cfae19078cdb475f9f8fe",
@@ -23472,9 +23822,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082144+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082144+00:00"
     },
     {
       "id": "0da76ca97a6e6e1a9181b07a27bd86e58348c77634836901f2bbc3dff78151ca",
@@ -23686,7 +24036,11 @@
       ],
       "summary": "Root-Me CTF writeups collection - Educational purposes only",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b2edeb75826ec42f0531bb93f789a7cef48607faf9eeef175d21ce46f16ce1a8",
@@ -23849,7 +24203,11 @@
       ],
       "summary": "My collection of compleated CTF challenge and write-ups.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "53cbf30ad7ddac20fdcc11bd53e571d4ab7737373ee32e8210ee1b7a7be96cda",
@@ -23909,7 +24267,11 @@
       ],
       "summary": "root-me challenges writeups..",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "cc02570978d2cb197d035828e965abe58fac198b0e2dcf0230f58d95b1db6059",
@@ -23929,7 +24291,11 @@
       ],
       "summary": "Public CTF writeup repository",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "461c64c5c526e3991d5d61c366a55d5b2456efdb64d202ce894002529f49bedf",
@@ -24209,7 +24575,11 @@
       ],
       "summary": "Writeups from completed challenges and CTFs from various platforms: TryHackMe, HackTheBox and Root-me",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "701c6affae4612e69babaffc029f2ddec3b9c6f3cd7654edf7c2e7cd85c6e2ff",
@@ -24275,9 +24645,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082135+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082135+00:00"
     },
     {
       "id": "a29589210256ea8c028d65cf0255f49478d8782ee6c860a5fe29779a880eed48",
@@ -24580,7 +24950,11 @@
       ],
       "summary": "Personal writeups and notes from CTF challenges, CYbersecurity platforms (Root-Me, TryHackMe, HackTheBox) and lab projects.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "67b069d7be97bd36d447bb8622846373b8e0d7c766283f8118e09dca2b59bdd4",
@@ -24660,7 +25034,11 @@
       ],
       "summary": "Starting to upload write ups about diferents challenges or machines from diferents platforms HTB, Try Hack Me, Root me , portswigger",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "6a880cbfce64574acd1ff06770e4e2583b237b7b2d2db056a0c59ca37d88d064",
@@ -24680,7 +25058,11 @@
       ],
       "summary": "Write-ups de CTF y ciberseguridad — Purple Team & DFIR | TryHackMe · HackTheBox · Análisis forense",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "7ed8a37e2fe9e49f22a6fd46900d3df5c52cecdd425c8ea953467b2386dbc422",
@@ -24784,7 +25166,11 @@
       ],
       "summary": "Cybersecurity Writeups & CTF Solutions | Comprehensive walkthroughs for HackTheBox, TryHackMe, Root-Me, PicoCTF, and competitive CTF events. Categorized by platform and difficulty.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "2a8034b15955eb4df3439d4586453f79d53565f2b0f5405f8859b4953286045b",
@@ -24828,7 +25214,11 @@
       ],
       "summary": "CTF writeups and challenge breakdowns from Root-Me and beyond.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "881485a56617572666b86a4c79bef701a8bc90fa262d27c97cf54791486fb80d",
@@ -24908,7 +25298,11 @@
       ],
       "summary": "CTF writeups & pentest methodology — TryHackMe · HackTheBox · Root-Me",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "e5f85a8197e68c1e630f8de4388190b3e18ed1e25b7e82e489d91bea2f4f684e",
@@ -24928,7 +25322,11 @@
       ],
       "summary": "Dépôt centralisant mes solutions détaillées et méthodologies pour divers challenges de cybersécurité (Root-Me, HackTheBox, TryHackMe). L'objectif est de documenter mon apprentissage et de partager des approches techniques sur l'exploitation de vulnérabilités.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "b1b61d1a0390e4c54e7805fc50124a7b71cce377e075e0d6d6ead8371e07305d",
@@ -24968,7 +25366,11 @@
       ],
       "summary": "Root Me challenge writeups.",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "9b392c5ec92a0a96f77a1c834d12c8b65fde06df530e6fca5addc2d968287292",
@@ -24988,7 +25390,11 @@
       ],
       "summary": "RootMe Writeups for my journey",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f6bebd2951ac70acb55a366be525c6779a1bfa9e3ec030afe9de09a6037c4d76",
@@ -25032,7 +25438,11 @@
       ],
       "summary": "Challenges Solutions and Explanations",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "32637c561f835aa5b1d266f8b60f584cdbf69ed446f10b43c4f1751dad614736",
@@ -25072,7 +25482,11 @@
       ],
       "summary": "CTF WriteUps",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "f986a749b92f24c3666ce6442cd6e638c5df8f1628c1d2b2838360a23344a54a",
@@ -25092,7 +25506,11 @@
       ],
       "summary": "Writeup for HackTheBox Active machine",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "ac7eb96e04d3dfcbc2e9587900e5a958cfe63bab3924a66dacb291c37cbb4fa9",
@@ -25160,7 +25578,11 @@
       ],
       "summary": "Writeup for the root-me CTF challenges",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "c127b401e14007831fe1ba98493068cc7b761e39dae66fb8a3c0c1c8c66d527a",
@@ -25204,7 +25626,11 @@
       ],
       "summary": "Cybersecurity & Penetration Testing Portfolio - TryHackMe writeups, Root-me solutions, and custom security tools",
       "priority": 70,
-      "metadata_checked": true
+      "metadata_checked": true,
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false
     },
     {
       "id": "956cec5cb3435604d554bf13c9c684a7b78ec2506bcfb372a7e623bb247f9698",
@@ -25493,9 +25919,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082132+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082132+00:00"
     },
     {
       "id": "009a195bf0ae0543ea3c663c8831389943f4456e86fc408e86d433a6a9b18393",
@@ -25973,9 +26399,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082128+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082128+00:00"
     },
     {
       "id": "8ed389a31dc83f7d08ee91bc276d945f8a6c00b788a3da367dc62041c129b9ba",
@@ -29807,26 +30233,10 @@
   "last_run": {
     "ctftime_entries": 30,
     "rss_entries": 201,
-    "github_repositories": 469,
+    "github_repositories": 653,
     "social_links": 0,
     "new_entries": 0,
     "failures": [
-      {
-        "source": "GitHub · Digital Forensics",
-        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=forensics+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
-      },
-      {
-        "source": "GitHub · Reverse Engineering",
-        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=reverse+engineering+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
-      },
-      {
-        "source": "GitHub · Web Exploitation",
-        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=web+exploitation+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
-      },
-      {
-        "source": "GitHub · AI Security",
-        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=AI+security+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
-      },
       {
         "source": "X/Twitter",
         "error": "Optional: configure X_BEARER_TOKEN Actions secret"
