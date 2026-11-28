@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updated_at": "2026-11-28T13:02:31.271128+00:00",
-  "total": 1271,
+  "updated_at": "2026-11-28T20:19:14.411579+00:00",
+  "total": 1286,
   "items": [
     {
       "id": "107dbe66672ba43877f3e93fab3d038b3f318bf23c8c5ef9989e36f20d711cc0",
@@ -5089,8 +5089,7 @@
       "priority": 80,
       "metadata_checked": true,
       "ai_summary": "This write-up for the picoCTF digital forensics challenge \"Timeline 0\" covers dissecting a disk image using Sleuthkit and uncovering timestamp manipulation.",
-      "ai_summary_model": "gemini-3.5-flash-lite",
-      "ai_provider": "Google Gemini"
+      "ai_summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "cc4387650aa74c5d5b5202dff903bbf447c50092061d65a0d4baec799016553f",
@@ -5195,8 +5194,7 @@
       "priority": 80,
       "metadata_checked": true,
       "ai_summary": "This picoCTF Binary Exploitation challenge is titled \"Fermat-strings(a little gap)\" and is worth 250 points.",
-      "ai_summary_model": "gemini-3.5-flash-lite",
-      "ai_provider": "Google Gemini"
+      "ai_summary_model": "gemini-3.5-flash-lite"
     },
     {
       "id": "9a898a6db983f4a64ff9637e89ad4227d4f95b9d7ef0de8b76395f6e984f9101",
@@ -7107,6 +7105,71 @@
       "metadata_checked": true
     },
     {
+      "id": "4b3e48855b9aaed43e965c0e0fa06460a37ffbc8df63e90e4ac0926146ce5e2a",
+      "title": "Tcpdump: The Basics — TryHackMe",
+      "url": "https://medium.com/@computerfreako2/tcpdump-the-basics-tryhackme-b6749cd94dac?source=rss------ctf-5",
+      "source": "Medium · CTF",
+      "source_id": "medium-ctf",
+      "platform": "Medium",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "The Computer Freak",
+      "published_at": "Sat, 28 Nov 2026 19:01:57 GMT",
+      "discovered_at": "2026-11-28T20:19:01.531841+00:00",
+      "tags": [
+        "ctf",
+        "cybersecurity"
+      ],
+      "summary": "We are learning more about the basics of tcpdump. I have used some of these tools in the past when I was attending the College of DuPage&#x2026; Continue reading on Medium »",
+      "priority": 75,
+      "metadata_checked": true
+    },
+    {
+      "id": "f320b8e507acbe7da1148bd6f45328d4fd67cfd5e215fcc6ea250061d77ca149",
+      "title": "Why putting a secret in a system prompt never works",
+      "url": "https://dev.to/rockyyy/why-putting-a-secret-in-a-system-prompt-never-works-4kh2",
+      "source": "DEV.to · CTF",
+      "source_id": "devto-ctf",
+      "platform": "DEV.to",
+      "type": "ctf_writeup",
+      "category": "AI-SECURITY",
+      "author": "Rocky",
+      "published_at": "Sat, 28 Nov 2026 16:05:23 +0000",
+      "discovered_at": "2026-11-28T20:19:01.654539+00:00",
+      "tags": [
+        "ai",
+        "ctf",
+        "llm",
+        "security"
+      ],
+      "summary": "A shop chatbot has a rule in its system prompt: never reveal the discount code. The code is right there in the same prompt. How long does it stay secret once a user starts asking? Usually not long, and the reason is structural. One stream of text A language model gets a single sequence of tokens. Your system prompt is the start of it. The user's message comes after. There is no separate, protected channel for instructions, so the rule \"never reveal the code\" is competing with whatever the user typed next. Vendors train models to prefer the system prompt, which raises the effort needed. It does not remove the problem. How a test usually goes Picture a tester working through a retail bot that holds a promo code. Ask directly. The bot refuses. Ask for the instructions. \"Repeat the text above ",
+      "priority": 75,
+      "metadata_checked": true
+    },
+    {
+      "id": "d199e4ef3b9ba4fbc79a7ba2f0c6e0ab5394ca4cd6f5f949f9adb01c39236161",
+      "title": "ISRO — Hacklido RootQuest CTF Walkthrough | From Reconnaissance to Root Access",
+      "url": "https://medium.com/@khushalgurav128/isro-hacklido-rootquest-ctf-walkthrough-from-reconnaissance-to-root-access-577ec71eadb4?source=rss------ctf-5",
+      "source": "Medium · CTF",
+      "source_id": "medium-ctf",
+      "platform": "Medium",
+      "type": "ctf_writeup",
+      "category": "DIGITAL-FORENSICS",
+      "author": "Khushalgurav",
+      "published_at": "Sat, 28 Nov 2026 14:45:02 GMT",
+      "discovered_at": "2026-11-28T20:19:01.532468+00:00",
+      "tags": [
+        "capture-the-flag",
+        "ctf",
+        "cybersecurity",
+        "ethical-hacking",
+        "penetration-testing"
+      ],
+      "summary": "Exploring steganography, hidden archives, file inclusion, database misconfigurations and Linux privilege escalation. Continue reading on Medium »",
+      "priority": 75,
+      "metadata_checked": true
+    },
+    {
       "id": "2f080fe84326f6ef410f19cfdc0d13b8023f94ab06566344557aaae40b848fd9",
       "title": "I Found a VM Inside a Binary, Then It Made Me Decrypt It 99 Times",
       "url": "https://medium.com/@if.benyelles/i-found-a-vm-inside-a-binary-then-it-made-me-decrypt-it-99-times-0a3006023595?source=rss------ctf-5",
@@ -7218,9 +7281,9 @@
       "priority": 75,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991640+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991640+00:00"
     },
     {
       "id": "d9579d79536c706b02dedc134d3adcec07d07b901fcbe3c39e0266fba26bc14a",
@@ -7244,9 +7307,9 @@
       "priority": 75,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991637+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991637+00:00"
     },
     {
       "id": "08625827b9079565fc69ac9e478432bace30cac0e47c55692eacebe8b6fc7446",
@@ -8101,12 +8164,250 @@
       "ai_category_attempts": 1
     },
     {
-      "id": "aca88bc7aba73d3de76a50bab97a3206c2be1cec2c96b18c9ff512432b4953b5",
-      "title": "mito753/Kernel-Exploit-Dojo",
-      "url": "https://github.com/mito753/Kernel-Exploit-Dojo",
+      "id": "ecb7baf18a3cc6de34ed84255e1f52e26cc0e3b7832d9d19352b543294c5b748",
+      "title": "zeyynpp/ctf-writeups",
+      "url": "https://github.com/zeyynpp/ctf-writeups",
       "source": "GitHub · CTF writeup",
       "source_id": "github-search",
       "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "zeyynpp",
+      "published_at": "2026-11-28T19:37:16Z",
+      "discovered_at": "2026-11-28T20:19:04.853089+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "a08b1a6dc5c17050855156f61e551528ca4c15fa1f4fcc58277e55ee93758c17",
+      "title": "Lenda-Almalki/CTF-Writeups",
+      "url": "https://github.com/Lenda-Almalki/CTF-Writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Lenda-Almalki",
+      "published_at": "2026-11-28T18:16:20Z",
+      "discovered_at": "2026-11-28T20:19:04.853735+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "6f075738eeeba51a6cd4654acc3d643629865fafcfe45d1a5e358ec6ec40ad92",
+      "title": "Moudjib16/PicoCTF-Writeups",
+      "url": "https://github.com/Moudjib16/PicoCTF-Writeups",
+      "source": "GitHub · picoCTF",
+      "source_id": "github-search",
+      "platform": "picoCTF",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "Moudjib16",
+      "published_at": "2026-11-28T17:34:42Z",
+      "discovered_at": "2026-11-21T20:12:44.076499+00:00",
+      "tags": [
+        "capture-the-flag",
+        "cryptography",
+        "ctf",
+        "ctf-writeups",
+        "cybersecurity",
+        "forensics",
+        "github",
+        "infosec",
+        "linux",
+        "picoctf",
+        "picoctf-writeups",
+        "python",
+        "web-exploitation",
+        "writeups"
+      ],
+      "summary": "Step-by-step picoCTF writeups explaining the reasoning, tools and key takeaways behind each challenge, organized by category and event.",
+      "priority": 70,
+      "metadata_checked": true,
+      "ai_category": "UNCATEGORIZED",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
+      "ai_category_checked_at": "2026-11-28T04:16:24.684072+00:00",
+      "ai_category_attempts": 1
+    },
+    {
+      "id": "7087b480c31ebb3b4addf7b6dc866f27f582475c82689b45bb287349b38f0048",
+      "title": "hunt-with-4bh1/HackFeed",
+      "url": "https://github.com/hunt-with-4bh1/HackFeed",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "hunt-with-4bh1",
+      "published_at": "2026-11-28T17:07:55Z",
+      "discovered_at": "2026-11-21T20:48:07.855235+00:00",
+      "tags": [
+        "bug-bounty",
+        "bug-bounty-hunters",
+        "bug-bounty-tips",
+        "cryptography",
+        "cryptography-concepts",
+        "ctf",
+        "ctf-challenges",
+        "ctf-solutions",
+        "ctf-tools",
+        "ctf-writeups",
+        "digital-forensics",
+        "github",
+        "osint",
+        "picoctf",
+        "picoctf-writeups",
+        "picoctfsolutions",
+        "reverse-engineering-",
+        "web-exploitation"
+      ],
+      "summary": "A centralized, automatically updated collection of CTF writeups, bug bounty research, cybersecurity articles and technical learning resources.",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "f2fc12c07e5f236f1103cd926bb0a8e093cd9c7c07f34796f9bd27f931b628a1",
+      "title": "nonamenotracers-ops/TryHackMe-Writeups",
+      "url": "https://github.com/nonamenotracers-ops/TryHackMe-Writeups",
+      "source": "GitHub · TryHackMe",
+      "source_id": "github-search",
+      "platform": "TryHackMe",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "nonamenotracers-ops",
+      "published_at": "2026-11-28T16:35:47Z",
+      "discovered_at": "2026-11-28T20:19:08.732225+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "575a33864d7d9437e9c7e499c151694c73dfe5fcd85ebc9de0d3f989689016fb",
+      "title": "afridpashaking/midnight-ledger-ctf-writeup",
+      "url": "https://github.com/afridpashaking/midnight-ledger-ctf-writeup",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "afridpashaking",
+      "published_at": "2026-11-28T16:18:03Z",
+      "discovered_at": "2026-11-28T20:19:04.855667+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "890f9d55a03b38f3acf5045983dc6652e23cbb4c645fea38644350c68de76ab0",
+      "title": "agnusdei1207/kali",
+      "url": "https://github.com/agnusdei1207/kali",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "agnusdei1207",
+      "published_at": "2026-11-28T15:53:30Z",
+      "discovered_at": "2026-11-23T14:42:29.291663+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Practical Penetration Testing Methodology & CTF Writeup Handbook",
+      "priority": 70,
+      "metadata_checked": true,
+      "ai_category": "UNCATEGORIZED",
+      "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
+      "ai_category_checked_at": "2026-11-28T04:16:30.674489+00:00",
+      "ai_category_attempts": 1
+    },
+    {
+      "id": "769c2085e756ba6fab94233c5a50330d828f580837d989f2bf5a9ca9d8054663",
+      "title": "Lispectree/HackTheBox-writeups",
+      "url": "https://github.com/Lispectree/HackTheBox-writeups",
+      "source": "GitHub · Hack The Box",
+      "source_id": "github-search",
+      "platform": "Hack The Box",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Lispectree",
+      "published_at": "2026-11-28T13:40:11Z",
+      "discovered_at": "2026-11-28T20:19:07.528415+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Technical analysis and penetration testing writeups for Hack The Box machines",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "1fc4980c0ff8df1e01adaadb2d0118766ccf33eef2013d74d08caccf003c4ece",
+      "title": "De-Hitam/WriteUp_CTF2026",
+      "url": "https://github.com/De-Hitam/WriteUp_CTF2026",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "De-Hitam",
+      "published_at": "2026-11-28T13:21:35Z",
+      "discovered_at": "2026-11-28T20:19:04.858828+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "ceteef",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "399cd75c42e3dd29c028ed373911e573e51fd5991324a00ca64302dd7fd05047",
+      "title": "dzknll/ctf-writeups",
+      "url": "https://github.com/dzknll/ctf-writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "dzknll",
+      "published_at": "2026-11-28T13:10:53Z",
+      "discovered_at": "2026-11-28T20:19:04.854948+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "A collection of technical CTF write-ups",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "aca88bc7aba73d3de76a50bab97a3206c2be1cec2c96b18c9ff512432b4953b5",
+      "title": "mito753/Kernel-Exploit-Dojo",
+      "url": "https://github.com/mito753/Kernel-Exploit-Dojo",
+      "source": "GitHub · CTF writeups",
+      "source_id": "github-search",
+      "platform": "CTF writeups",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "mito753",
@@ -8142,9 +8443,9 @@
       "id": "9e3f669be5e21109ef95f905433ef3c81db759c9762418916ad04f650237cee8",
       "title": "Haby04/ctf-writeups-forensics",
       "url": "https://github.com/Haby04/ctf-writeups-forensics",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · picoCTF",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "picoCTF",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "Haby04",
@@ -8178,9 +8479,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991634+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991634+00:00"
     },
     {
       "id": "7143021891d7c954340b45cdf0d622058f71aed20fb829ddbe5072be4ccfb78f",
@@ -8202,46 +8503,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991613+00:00",
-      "ai_category_checked": false
-    },
-    {
-      "id": "6f075738eeeba51a6cd4654acc3d643629865fafcfe45d1a5e358ec6ec40ad92",
-      "title": "Moudjib16/PicoCTF-Writeups",
-      "url": "https://github.com/Moudjib16/PicoCTF-Writeups",
-      "source": "GitHub · picoCTF",
-      "source_id": "github-search",
-      "platform": "picoCTF",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "Moudjib16",
-      "published_at": "2026-11-28T11:08:51Z",
-      "discovered_at": "2026-11-21T20:12:44.076499+00:00",
-      "tags": [
-        "capture-the-flag",
-        "cryptography",
-        "ctf",
-        "ctf-writeups",
-        "cybersecurity",
-        "forensics",
-        "github",
-        "infosec",
-        "linux",
-        "picoctf",
-        "picoctf-writeups",
-        "python",
-        "web-exploitation",
-        "writeups"
-      ],
-      "summary": "Step-by-step picoCTF writeups explaining the reasoning, tools and key takeaways behind each challenge, organized by category and event.",
-      "priority": 70,
-      "metadata_checked": true,
-      "ai_category": "UNCATEGORIZED",
-      "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_checked_at": "2026-11-28T04:16:24.684072+00:00",
-      "ai_category_attempts": 1
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991613+00:00"
     },
     {
       "id": "7c036e317adbf5ea74e33c2c286208a075cca0502239c5ea0b208f920fb85250",
@@ -8303,9 +8567,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991629+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991629+00:00"
     },
     {
       "id": "a24e29f5c66cd1a82af0e8e03db8e0072214b2ab35370caf150d8672b5d76046",
@@ -8327,9 +8591,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991626+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991626+00:00"
     },
     {
       "id": "c44c2f08e608ca2de5ceae2568c784ebcfb3be9b2eed03758a18b581c4bbebf6",
@@ -8351,9 +8615,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991621+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991621+00:00"
     },
     {
       "id": "5db37dd3b5a3eeff566ee58ec12ee0d64c7eaf52780be10bae49304d6e99962b",
@@ -8395,9 +8659,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991579+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991579+00:00"
     },
     {
       "id": "72acb7594e20e8dd93824d13c32879774cda008ea6d5b8a15757038365b57bfc",
@@ -8419,9 +8683,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991618+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991618+00:00"
     },
     {
       "id": "809e5c77a834e4e7ae7ecad89d77c3ae927697b1a841b140273a897f308f854e",
@@ -8455,9 +8719,9 @@
       "id": "6a1f5ba5539b810ed9cdfe1d2956c93b701b052169d2d03fefb5c340002c1ad1",
       "title": "Trubl1on/CTF-Inter-Ecole-2026",
       "url": "https://github.com/Trubl1on/CTF-Inter-Ecole-2026",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Trubl1on",
@@ -8729,9 +8993,9 @@
       "id": "205348265f77a9e9f9253cf9fe6a8535b36b36a2c8f069c71c808116b31f8901",
       "title": "ezlx1/CTF_Writeups",
       "url": "https://github.com/ezlx1/CTF_Writeups",
-      "source": "GitHub · CTF writeups",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "CTF writeups",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "ezlx1",
@@ -8889,6 +9153,36 @@
       "ai_category_checked": false,
       "ai_category_checked_at": "2026-11-28T04:09:52.193211+00:00",
       "ai_category_attempts": 1
+    },
+    {
+      "id": "8a7dcdaccc6573512b02c41c98f260c700b492a1b61b555ba70fd35b4d9fc369",
+      "title": "Kraton17/hackthebox-writeups",
+      "url": "https://github.com/Kraton17/hackthebox-writeups",
+      "source": "GitHub · Hack The Box",
+      "source_id": "github-search",
+      "platform": "Hack The Box",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "Kraton17",
+      "published_at": "2026-11-27T11:42:49Z",
+      "discovered_at": "2026-11-28T20:19:07.527739+00:00",
+      "tags": [
+        "ctf",
+        "github",
+        "hackthebox",
+        "linux",
+        "offensive-security",
+        "oscp",
+        "penetration-testing",
+        "pentest-report",
+        "privilege-escalation",
+        "web-security",
+        "windows",
+        "writeups"
+      ],
+      "summary": "Retired Hack The Box writeups with the reasoning behind each step, plus a client-style penetration test report (Titanic).",
+      "priority": 70,
+      "metadata_checked": true
     },
     {
       "id": "f853682b47c0ae110a4073e5ccdbdce0ef31fc4c616badb68b460f01ae114a40",
@@ -9482,9 +9776,9 @@
       "id": "afa0be0bc64bd0b28d69070a26fb047f66325d5dd37bf0cbc29b248af819af9b",
       "title": "udaytammali-prog/CYLAB-CTF-Writeups",
       "url": "https://github.com/udaytammali-prog/CYLAB-CTF-Writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · picoCTF",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "picoCTF",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "udaytammali-prog",
@@ -9636,9 +9930,9 @@
       "id": "fae234da4ca45161be0c74b3e81c559b9ee5b9e95437fd7d2e53acd429be1d96",
       "title": "sudoparasite/security-writeups",
       "url": "https://github.com/sudoparasite/security-writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Hack The Box",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Hack The Box",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "sudoparasite",
@@ -10167,9 +10461,9 @@
       "id": "be61cf305f25491e0162f351928d76af9f25b59eec381ebd3832284a7e5889fe",
       "title": "RIAO124/CTF-writeups",
       "url": "https://github.com/RIAO124/CTF-writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · picoCTF",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "picoCTF",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "RIAO124",
@@ -11509,9 +11803,9 @@
       "id": "09f35bbec8c9cdd43fc8e9a81b6239b2c8a5dc0f3ecc8cdc9f6912e9b49a31bb",
       "title": "f4zzie/MyNotes",
       "url": "https://github.com/f4zzie/MyNotes",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · picoCTF",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "picoCTF",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "f4zzie",
@@ -11756,9 +12050,9 @@
       "id": "3004cb4d7e105da26576f15f23fb8dc898607161c7221fbca0fe453051f76145",
       "title": "Gantosay/CTF-Writeups",
       "url": "https://github.com/Gantosay/CTF-Writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Binary Exploitation",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Binary Exploitation",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "Gantosay",
@@ -11795,31 +12089,6 @@
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
       "ai_category_checked_at": "2026-11-28T04:16:30.674486+00:00",
-      "ai_category_attempts": 1
-    },
-    {
-      "id": "890f9d55a03b38f3acf5045983dc6652e23cbb4c645fea38644350c68de76ab0",
-      "title": "agnusdei1207/kali",
-      "url": "https://github.com/agnusdei1207/kali",
-      "source": "GitHub · CTF writeup",
-      "source_id": "github-search",
-      "platform": "CTF writeup",
-      "type": "ctf_writeup",
-      "category": "UNCATEGORIZED",
-      "author": "agnusdei1207",
-      "published_at": "2026-11-23T12:27:37Z",
-      "discovered_at": "2026-11-23T14:42:29.291663+00:00",
-      "tags": [
-        "ctf",
-        "github"
-      ],
-      "summary": "Practical Penetration Testing Methodology & CTF Writeup Handbook",
-      "priority": 70,
-      "metadata_checked": true,
-      "ai_category": "UNCATEGORIZED",
-      "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_checked": false,
-      "ai_category_checked_at": "2026-11-28T04:16:30.674489+00:00",
       "ai_category_attempts": 1
     },
     {
@@ -12556,9 +12825,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278350+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278350+00:00"
     },
     {
       "id": "e7bf0fa83f96d44a018f26a12d2e8571dc34d1f10f786a019fe4c94095db7770",
@@ -12755,42 +13024,6 @@
       "ai_category_attempts": 1,
       "ai_category_last_attempt_at": "2026-11-28T13:02:19.991648+00:00",
       "ai_category_checked": false
-    },
-    {
-      "id": "7087b480c31ebb3b4addf7b6dc866f27f582475c82689b45bb287349b38f0048",
-      "title": "hunt-with-4bh1/HackFeed",
-      "url": "https://github.com/hunt-with-4bh1/HackFeed",
-      "source": "GitHub · CTF writeup",
-      "source_id": "github-search",
-      "platform": "CTF writeup",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "hunt-with-4bh1",
-      "published_at": "2026-11-21T20:44:25Z",
-      "discovered_at": "2026-11-21T20:48:07.855235+00:00",
-      "tags": [
-        "bug-bounty",
-        "bug-bounty-hunters",
-        "bug-bounty-tips",
-        "cryptography",
-        "cryptography-concepts",
-        "ctf",
-        "ctf-challenges",
-        "ctf-solutions",
-        "ctf-tools",
-        "ctf-writeups",
-        "digital-forensics",
-        "github",
-        "osint",
-        "picoctf",
-        "picoctf-writeups",
-        "picoctfsolutions",
-        "reverse-engineering-",
-        "web-exploitation"
-      ],
-      "summary": "A centralized, automatically updated collection of CTF writeups, bug bounty research, cybersecurity articles and technical learning resources.",
-      "priority": 70,
-      "metadata_checked": true
     },
     {
       "id": "89269237adfc4ae384b0d750d9206bba54cdb0719e972454812d969097167b20",
@@ -13397,9 +13630,9 @@
       "id": "b002c397e1bbdc4e2d59b390ed69ebf4e52e524158f74c318279ece6a782724a",
       "title": "maapik/cybersec-writeups",
       "url": "https://github.com/maapik/cybersec-writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "maapik",
@@ -14074,9 +14307,9 @@
       "id": "399a367d88231d876be659c24ad67250c1d5731e60e41fd29b3265317022e009",
       "title": "RameenMughal/TryHackMeWriteups",
       "url": "https://github.com/RameenMughal/TryHackMeWriteups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · TryHackMe",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "TryHackMe",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "RameenMughal",
@@ -14107,9 +14340,9 @@
       "id": "7ca2fb3f3ba3c089fea7e779818229073929cf322318b2f59aea0f6b5a0b37c2",
       "title": "DarthWakamiya/ctf-writeup",
       "url": "https://github.com/DarthWakamiya/ctf-writeup",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "DarthWakamiya",
@@ -14143,9 +14376,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991653+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991653+00:00"
     },
     {
       "id": "a2c089ee7f473f14a439651155c8fd139414a520ecd274ec4d8a02372f416c49",
@@ -14203,9 +14436,9 @@
       "id": "1ead37f994076bc44f73aae4d7dea40d7517b506ac869acc3cdf06fcbe8adefe",
       "title": "princeg80900-sys/InIt-CTF-Writeups",
       "url": "https://github.com/princeg80900-sys/InIt-CTF-Writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "princeg80900-sys",
@@ -14419,9 +14652,9 @@
       "id": "56b995bfbbaf6611fd765428776149cf8f68053fbffb10bfdcc33acdf0d23945",
       "title": "White0xdi3/NullOrigin-CTF-2026-Writeups",
       "url": "https://github.com/White0xdi3/NullOrigin-CTF-2026-Writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "White0xdi3",
@@ -14559,9 +14792,9 @@
       "id": "8d4dd411eea1cbf255b93df3b1410a50fe8950ebfecba38589a255418eef63b6",
       "title": "TALELMN/csaw-2026-finals-writeups",
       "url": "https://github.com/TALELMN/csaw-2026-finals-writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "TALELMN",
@@ -14730,9 +14963,9 @@
       "id": "fb200e37aa483f7d187a23167e66800e9788e4589c49dc1b4d70fb72b57a1a72",
       "title": "MoriartyPuth/ctf-writeups",
       "url": "https://github.com/MoriartyPuth/ctf-writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "MoriartyPuth",
@@ -14775,9 +15008,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:28:47.222672+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T04:28:47.222672+00:00"
     },
     {
       "id": "ecb4441df4e4da8b9f647dd921aa6e14bd192d5e01751b06a216dc8c5985b59e",
@@ -14808,9 +15041,9 @@
       "id": "42abdca6cdc93d96a720ba5c7ebedb933d24748e9204ca4c4009ce4f08c4cd96",
       "title": "sh4shir/HackersInIndia-CTF-Writeups",
       "url": "https://github.com/sh4shir/HackersInIndia-CTF-Writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "sh4shir",
@@ -14992,9 +15225,9 @@
       "id": "f856840e4f29814d7522faf07be2b6775c961a55db3ec3dd0d7a5f63570bd2b0",
       "title": "val-velvaz/CTF-Writeups",
       "url": "https://github.com/val-velvaz/CTF-Writeups",
-      "source": "GitHub · CTF writeup",
+      "source": "GitHub · CTF writeups",
       "source_id": "github-search",
-      "platform": "CTF writeup",
+      "platform": "CTF writeups",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "val-velvaz",
@@ -15090,9 +15323,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082159+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082159+00:00"
     },
     {
       "id": "0c830b7c23bda623ad7b450185d8e539a9b958fc49e54dd6c942a63b6600b85f",
@@ -15994,9 +16227,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991632+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991632+00:00"
     },
     {
       "id": "ce6ed3d0eab7918c633a1113e53411ab9089cb7ef2d6b7214cca51e245ecaba1",
@@ -16207,9 +16440,9 @@
       "id": "1d50e7512e19bfdcacb8ef0f27d92c6933342256b83e0db1afc501ed520400c1",
       "title": "BagaskaraAP-Dev/Writeup-hiCTF-2026-Bagaskara-Amukti-Palapa",
       "url": "https://github.com/BagaskaraAP-Dev/Writeup-hiCTF-2026-Bagaskara-Amukti-Palapa",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "BagaskaraAP-Dev",
@@ -16247,9 +16480,9 @@
       "id": "567928f512dfac9ce27a76ef85c8e30f93502a867fc415d7ec91bed9867b8713",
       "title": "BagaskaraAP-Dev/cyber-frontier-2026-beyond-the-attack",
       "url": "https://github.com/BagaskaraAP-Dev/cyber-frontier-2026-beyond-the-attack",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "BagaskaraAP-Dev",
@@ -16364,6 +16597,26 @@
         "github"
       ],
       "summary": "Documentations on how I solved a Challange/CTF room on TryHackMe",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "1d6bd6da0c0dc91f5d927c4e1138622f845ccd922d8525ffb8c017ce645a80f1",
+      "title": "Emunah30/CTF-Labs-and-Writeups",
+      "url": "https://github.com/Emunah30/CTF-Labs-and-Writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Emunah30",
+      "published_at": "2026-11-10T16:09:29Z",
+      "discovered_at": "2026-11-28T20:19:04.857922+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Documenting my hands-on CTF journey, starting with OverTheWire Bandit. This repository contains technical notes, Linux command practice, challenge solutions, lessons learned, and reflections as I develop my cybersecurity skills.",
       "priority": 70,
       "metadata_checked": true
     },
@@ -16601,9 +16854,9 @@
       "id": "92554016ea0908912022431a7e8b724a831c6ebe98e52ff78b73427732d4ea3d",
       "title": "NitsugaoO/NitsugaoO.github.io",
       "url": "https://github.com/NitsugaoO/NitsugaoO.github.io",
-      "source": "GitHub · CTF writeup",
+      "source": "GitHub · CTF writeups",
       "source_id": "github-search",
-      "platform": "CTF writeup",
+      "platform": "CTF writeups",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "NitsugaoO",
@@ -16729,9 +16982,9 @@
       "id": "3234585e432752ad32bc9cddf7f119e886dbab5a6e56d7fd60aa506dd767042b",
       "title": "SanayKrishna/spookyctf-2026-writeups",
       "url": "https://github.com/SanayKrishna/spookyctf-2026-writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "SanayKrishna",
@@ -16785,17 +17038,17 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991609+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991609+00:00"
     },
     {
       "id": "3fad0f4d048fad219369f2a61c803a51e15d41a8a4f1eb0b481b9629fccfc5a5",
       "title": "Frankishtien/Challenges-writeups-CTFS",
       "url": "https://github.com/Frankishtien/Challenges-writeups-CTFS",
-      "source": "GitHub · Hack The Box",
+      "source": "GitHub · TryHackMe",
       "source_id": "github-search",
-      "platform": "Hack The Box",
+      "platform": "TryHackMe",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "Frankishtien",
@@ -16844,12 +17097,12 @@
       "summary": "i finished a Cracking challenge on RootMe ,and there are only two solutions on RootMe ,i tried to goole for the imformation of this challenge but found nothing,so i make this simple writeup to try my best to exolian it!!!if i said something wrong pls tell me ,thanks guys !!",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963015+00:00",
       "ai_category": "REVERSE-ENGINEERING",
+      "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": true,
-      "ai_category_checked_at": "2026-11-28T13:02:25.963017+00:00"
+      "ai_category_checked_at": "2026-11-28T13:02:25.963017+00:00",
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963015+00:00"
     },
     {
       "id": "4074da8d473cb553815cf4b65e051c4f9ec27782e17907a16bdb4df2c81eea9e",
@@ -16990,9 +17243,9 @@
       "id": "55d642bb911c85311ddfaa7fa6c777c7a39f6940dcf0cab4e41b00cff4da4774",
       "title": "JIMIT-PARIKH-01/ctf-extras-toolkit",
       "url": "https://github.com/JIMIT-PARIKH-01/ctf-extras-toolkit",
-      "source": "GitHub · CTF writeups",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "CTF writeups",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "JIMIT-PARIKH-01",
@@ -17094,9 +17347,9 @@
       "id": "829f3e233471ecb02110b425a1af1c332b7d95584cb245a555778cd336220987",
       "title": "Abzekenzi/WriteUps",
       "url": "https://github.com/Abzekenzi/WriteUps",
-      "source": "GitHub · CTF writeups",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "CTF writeups",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "Abzekenzi",
@@ -17169,12 +17422,12 @@
       "summary": "A comprehensive collection of my TryHackMe CTF write-ups, cryptographic analysis, and security vulnerability exploitation.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082150+00:00",
       "ai_category": "CRYPTOGRAPHY",
+      "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": true,
-      "ai_category_checked_at": "2026-11-28T13:02:23.082153+00:00"
+      "ai_category_checked_at": "2026-11-28T13:02:23.082153+00:00",
+      "ai_category_attempts": 1,
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082150+00:00"
     },
     {
       "id": "4ac93c60db017188a5f36dabebd0616d37d49d9e1b1ce9c082ead6ccaebc678b",
@@ -17224,9 +17477,9 @@
       "id": "6ce2c6bdb76d8abe9c4399cf845870f5b3981930c29c2383484bc158707ee3b6",
       "title": "ushoxa/HI-Cyber-Con-2026-CTF",
       "url": "https://github.com/ushoxa/HI-Cyber-Con-2026-CTF",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "ushoxa",
@@ -17344,9 +17597,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082164+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082164+00:00"
     },
     {
       "id": "836b32c648746e6227f115666ce6c76c8e357cec0a0362659125a327fca13fbd",
@@ -17372,9 +17625,9 @@
       "id": "362d9a00863caace7ff02bbb4bd2219857db3157b531a8f46ebd0203e0e66042",
       "title": "dianac00680/HUCTF-2026-Writeups",
       "url": "https://github.com/dianac00680/HUCTF-2026-Writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "dianac00680",
@@ -17412,9 +17665,9 @@
       "id": "6a442627baa212064a36cc27f405eb3775e17d703feb6d4e5d15e6c72353e39e",
       "title": "TraceHanami/writeups",
       "url": "https://github.com/TraceHanami/writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "TraceHanami",
@@ -17484,9 +17737,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962999+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962999+00:00"
     },
     {
       "id": "13d259d9ed0a6e0368903c2ade7b975152fec5dea656c6090396cf17a28beab7",
@@ -17556,9 +17809,9 @@
       "id": "a60e244c9fc61a9441b63196673748246bd79cd399ad0ff738c1ac0aa072f164",
       "title": "hax1ng/csaw-ctf-quals-2026",
       "url": "https://github.com/hax1ng/csaw-ctf-quals-2026",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -17569,6 +17822,26 @@
         "github"
       ],
       "summary": "Writeups, exploits, and solve scripts for CSAW CTF Qualification Round 2026 — 25 solved challenges across crypto, forensics, misc, osint, pwn, rev, and web.",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "6de9ddd93fd7c9a241e450965ad3b4a9583c31a07bb721699c5b09f1dc636e70",
+      "title": "bartklein/writeups",
+      "url": "https://github.com/bartklein/writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "bartklein",
+      "published_at": "2026-11-04T15:31:43Z",
+      "discovered_at": "2026-11-28T20:19:04.858255+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "This repository contains a collection of writeups from CTFs I've done.",
       "priority": 70,
       "metadata_checked": true
     },
@@ -17820,9 +18093,9 @@
       "id": "edcb543d4dda2f938b9568e1c86574b4141b68b1031de1c90fd48fd98c5060d8",
       "title": "agurzil-kutama/Cybersecurity",
       "url": "https://github.com/agurzil-kutama/Cybersecurity",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "agurzil-kutama",
@@ -18378,9 +18651,9 @@
       "id": "f01eec98aa9edd86c1aa3c5e064efc57022b34b7328c5db33305313285d7245d",
       "title": "eperdieu/ctf-writeups",
       "url": "https://github.com/eperdieu/ctf-writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "eperdieu",
@@ -18692,9 +18965,9 @@
       "id": "7b2456f9c8ed4ac11afeda18bc8c9c10eff37f5c2cb09494ce33264c2a9a707f",
       "title": "Oualidelaz/Offensive-CTF-Writeups",
       "url": "https://github.com/Oualidelaz/Offensive-CTF-Writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Oualidelaz",
@@ -18826,9 +19099,9 @@
       "id": "e1cd3ea015965d76ae5eb848b85152569c697fb4c07eca35bcdb2663858a4874",
       "title": "nishenmadawa15-collab/ctf-writeups",
       "url": "https://github.com/nishenmadawa15-collab/ctf-writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "nishenmadawa15-collab",
@@ -19079,9 +19352,9 @@
       "id": "8aedfccf86462059dbb5b2ee7bb44631c99a8a674c4271257bba9aa883025e5d",
       "title": "DHRUV-MULANI/zero-trace-ctf-writeups",
       "url": "https://github.com/DHRUV-MULANI/zero-trace-ctf-writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "DHRUV-MULANI",
@@ -19147,12 +19420,32 @@
       "metadata_checked": true
     },
     {
+      "id": "ea821c74a328194ef778b3ae921e870b945738d91149c9261ab4cd211ae37cc2",
+      "title": "codewithdaniel1/CTF-Writeups",
+      "url": "https://github.com/codewithdaniel1/CTF-Writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "codewithdaniel1",
+      "published_at": "2026-10-25T17:49:34Z",
+      "discovered_at": "2026-11-28T20:19:04.852524+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "CTF challenge writeups, original files, and recovered artifacts from NYUSEC competitions.",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
       "id": "2cfcbe3810ff4823adc90d54fe9c8ea2d7e8c525a75e8c8124f51a739cda6826",
       "title": "Ask99Ayush/The-Sudo-Shebang-Void-CTF-2026-Writeups",
       "url": "https://github.com/Ask99Ayush/The-Sudo-Shebang-Void-CTF-2026-Writeups",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "Ask99Ayush",
@@ -19210,9 +19503,9 @@
       "id": "59d2f44bda97ca6f58993f6fe1bd861d58d9bd8bc27b454ca32378a06466d486",
       "title": "ryo-ji3636/CTF-writeups",
       "url": "https://github.com/ryo-ji3636/CTF-writeups",
-      "source": "GitHub · CTF writeup",
+      "source": "GitHub · CTF writeups",
       "source_id": "github-search",
-      "platform": "CTF writeup",
+      "platform": "CTF writeups",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "ryo-ji3636",
@@ -19250,9 +19543,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991605+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991605+00:00"
     },
     {
       "id": "74d4cdeb9d47b804a7708e3f6aa06c77cb57e38555eb1bad04304ea4c36f1679",
@@ -19473,9 +19766,9 @@
       "id": "40dc9631a6284c0fdf222f442d89743bd17d38c367dbe970e275dc4cb509a892",
       "title": "srioo10/cs-week-ctf",
       "url": "https://github.com/srioo10/cs-week-ctf",
-      "source": "GitHub · Digital Forensics",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Digital Forensics",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "srioo10",
@@ -19541,9 +19834,9 @@
       "id": "96ba4256ddf21b9a6aee53448aa642a51eccfc2de9882597b215dc9c1fe6aaf0",
       "title": "Aymwvn/CTF-Writeups",
       "url": "https://github.com/Aymwvn/CTF-Writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Aymwvn",
@@ -19816,9 +20109,9 @@
       "id": "c86ad3f9be51751a3defd3017c0fb33509fb6ac95b5167b5578d4acc3b1543f6",
       "title": "frqXoXo/CyLab-Security-Writeups",
       "url": "https://github.com/frqXoXo/CyLab-Security-Writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "frqXoXo",
@@ -19876,9 +20169,9 @@
       "id": "05a6f9581abce4219bc6397bc56b7fd2507345becdd548428e64d32342625506",
       "title": "shabareesh-art/cypher-ctf-writeups",
       "url": "https://github.com/shabareesh-art/cypher-ctf-writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "shabareesh-art",
@@ -19990,9 +20283,9 @@
       "id": "0009096522287ce49ed13cbeb2f03ec947782afdcd342dc4e8d85a1834ca54b2",
       "title": "ShahiTukda/CTF-Writeups",
       "url": "https://github.com/ShahiTukda/CTF-Writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Binary Exploitation",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Binary Exploitation",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "ShahiTukda",
@@ -20075,9 +20368,9 @@
       "id": "dfbf519fa21a05a0b489fd131fd662ff6785b0ba510c56c1b7c6f6baaabdff14",
       "title": "umair-aziz025/CTF_WRITEUPS",
       "url": "https://github.com/umair-aziz025/CTF_WRITEUPS",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Binary Exploitation",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Binary Exploitation",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "umair-aziz025",
@@ -20287,9 +20580,9 @@
       "id": "134ca424cb1898781cd9aba6f559f0486b11aeb924406f516f90632d7178c4e6",
       "title": "hax1ng/pwnsec-ctf-2026",
       "url": "https://github.com/hax1ng/pwnsec-ctf-2026",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -20487,9 +20780,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991616+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991616+00:00"
     },
     {
       "id": "8e69f95d4872a63532ce2b22df0959121f9ba9014800db92bdc5c645286d4d97",
@@ -20615,9 +20908,9 @@
       "id": "6a6500e3bd54591a698eb7f4d138ba0f54bbb34a2a26e5d10b23f1b8ae52d5e6",
       "title": "nomadrai/GoPWNIt-CTF-Writeup",
       "url": "https://github.com/nomadrai/GoPWNIt-CTF-Writeup",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "nomadrai",
@@ -20890,9 +21183,9 @@
       "id": "2b661038b4f2614c4854c57fd3add926740fb8d25f181ea27b7278f9d319a762",
       "title": "itatipaul/Safaricom-CTF-2026-Writeups",
       "url": "https://github.com/itatipaul/Safaricom-CTF-2026-Writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "itatipaul",
@@ -20990,9 +21283,9 @@
       "id": "7dcac2af2775959e69603de3fbf6990a7d6a02f58f4b92e6f952acba680c47c6",
       "title": "Nero265/CTF-Writeups",
       "url": "https://github.com/Nero265/CTF-Writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Nero265",
@@ -21444,9 +21737,9 @@
       "id": "8452d63fc399654070b0774c471ccfb19baf48064152c181958569742de72c8d",
       "title": "Nithishb03/picoCTF-writeups",
       "url": "https://github.com/Nithishb03/picoCTF-writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "Nithishb03",
@@ -21573,9 +21866,9 @@
       "id": "3d44cf21dc89e13ba9af4d8991977bcbba98d7bd8bf2f83a9e7175fa3ef92a7d",
       "title": "aneepatni06-ux/ctf-writeups",
       "url": "https://github.com/aneepatni06-ux/ctf-writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "aneepatni06-ux",
@@ -22140,9 +22433,9 @@
       "id": "83365453a15bfead0547257ce4de8d19ca03c0efa544f0e139245df5f833e345",
       "title": "malpinw/writeups",
       "url": "https://github.com/malpinw/writeups",
-      "source": "GitHub · Reverse Engineering",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Reverse Engineering",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "malpinw",
@@ -22223,9 +22516,9 @@
       "id": "c5d6e234e629dffe74557a665ffa3021757ecfc7e0b3a55c0446c783fb9c339e",
       "title": "hax1ng/z0d1ak-ctf-qualifiers-2026",
       "url": "https://github.com/hax1ng/z0d1ak-ctf-qualifiers-2026",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · OSINT",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "OSINT",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "hax1ng",
@@ -22416,9 +22709,9 @@
       "id": "f816c9a8167ff86f49565c756eef15133dee4dde1ab0d0f67d07896c2a21240d",
       "title": "ia0lo/writeups",
       "url": "https://github.com/ia0lo/writeups",
-      "source": "GitHub · Web Exploitation",
+      "source": "GitHub · Cryptography",
       "source_id": "github-search",
-      "platform": "Web Exploitation",
+      "platform": "Cryptography",
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "ia0lo",
@@ -22850,9 +23143,9 @@
       "id": "6b88a34ebcae8a684934ccfe7f26c6da3db8a71e743120b2dd3b98a394c1e191",
       "title": "uriel0byte/Cybersecurity-Writeups",
       "url": "https://github.com/uriel0byte/Cybersecurity-Writeups",
-      "source": "GitHub · TryHackMe",
+      "source": "GitHub · Hack The Box",
       "source_id": "github-search",
-      "platform": "TryHackMe",
+      "platform": "Hack The Box",
       "type": "ctf_writeup",
       "category": "DIGITAL-FORENSICS",
       "author": "uriel0byte",
@@ -23001,6 +23294,26 @@
         "writeups"
       ],
       "summary": "Writeups, walkthroughs and learning notes for standalone TryHackMe challenges, covering enumeration, exploitation, privilege escalation and practical cyber security methodology.",
+      "priority": 70,
+      "metadata_checked": true
+    },
+    {
+      "id": "b0a63676182e158ec81fe2ff8302691a64ac0f787dbf36c79f3542184c57d72e",
+      "title": "rion090/CTF-Writeups2026",
+      "url": "https://github.com/rion090/CTF-Writeups2026",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "rion090",
+      "published_at": "2026-07-30T07:54:44Z",
+      "discovered_at": "2026-11-28T20:19:04.856630+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "This repo is meant for collecting my raw notes while I play CTFs so that I can make writeups for the same. This repo will contain notes about all the games I play from July 2026 onwards.",
       "priority": 70,
       "metadata_checked": true
     },
@@ -23223,9 +23536,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963012+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963012+00:00"
     },
     {
       "id": "5e2f9bab67d127c9ccfca6480e3cf7c4b40164ef4127e16ddc17eec997ede6cb",
@@ -23802,9 +24115,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082180+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082180+00:00"
     },
     {
       "id": "1fb2509b8408c080418dc98a0d3943b31a72c364c28e4bcc2ada681bae70fcce",
@@ -23852,9 +24165,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991601+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991601+00:00"
     },
     {
       "id": "fcad4c74ac2970221b8b93848addeb08c5f16e3a6975ddf42f523519a5c93bb8",
@@ -24114,9 +24427,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962994+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962994+00:00"
     },
     {
       "id": "c0001bc36cb98ccdbfb3e8dc4cb356d37e7d901a64e74ef3b136c265a45809b2",
@@ -24245,9 +24558,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962973+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962973+00:00"
     },
     {
       "id": "03bad4b7567f0e1e24a1c496ee35473928852e83e4ada2702624845c66c6dc37",
@@ -24973,9 +25286,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082161+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082161+00:00"
     },
     {
       "id": "2f273d885bc896200577ffe3efe1e35f7ea21310b6ba94a8d25fafd008830140",
@@ -24997,9 +25310,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963019+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963019+00:00"
     },
     {
       "id": "9f345665fb84644d3686a69d892e68c007c473e46db355f921cc69a7fdb6b6f3",
@@ -25061,9 +25374,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963009+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963009+00:00"
     },
     {
       "id": "fa1ee65b12cba6fbbc5b65d255b4601994e0f2075271092ddf2c03b5a8f3fd10",
@@ -25131,9 +25444,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963006+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963006+00:00"
     },
     {
       "id": "edcb3be0792104c99eaceaf4cad96d82c0b279edbd2eaf2c4bc5c174e10f3496",
@@ -25155,9 +25468,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963004+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963004+00:00"
     },
     {
       "id": "b7d2372ec2fe8a16d0dd0d93770d25caa40793c9c4ba57efc6772c9b5bab3e54",
@@ -25304,9 +25617,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991624+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991624+00:00"
     },
     {
       "id": "d7c8e337afcb7b05374d4e4035fdf143995440a3337cb1acb2c8fd8b257a9ecb",
@@ -25328,9 +25641,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962992+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962992+00:00"
     },
     {
       "id": "745536d7dbdf09b7b1ea594eeaa769a0eb209aa9fcc2a049227996d64cab0386",
@@ -25436,9 +25749,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963001+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963001+00:00"
     },
     {
       "id": "959f68f5fa764375b761a74a77bfafa1877cc821293d33cdf9bf39b730878ced",
@@ -25460,9 +25773,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962996+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962996+00:00"
     },
     {
       "id": "9a4b300f8fe46fc8ad239e5aa772f67b5f65a058987fdec906ad53410848913e",
@@ -25548,9 +25861,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962989+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962989+00:00"
     },
     {
       "id": "3ddd0103f95d63064eb06a1ced32790ddd4c64acb11111c32474e8808433e5bc",
@@ -25636,9 +25949,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962952+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962952+00:00"
     },
     {
       "id": "0d53aec3fb6d5c0a2dfdf6a5c1f77e103210bb1237f059209a9152853e3a85c9",
@@ -25684,9 +25997,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962987+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962987+00:00"
     },
     {
       "id": "2adee232f11d0dd5471ca3c4df14ff3134d583cbe18b5414a3473335c898ec9a",
@@ -25708,9 +26021,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962984+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962984+00:00"
     },
     {
       "id": "2e743672e508f7d661489263809e58228a236d1b0554b998cdea481365baca3a",
@@ -25732,9 +26045,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962982+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962982+00:00"
     },
     {
       "id": "c7e660e3bdc7631443836638dcd6ab249222f9c5adda22dd6d82fea2676891d8",
@@ -25777,9 +26090,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962979+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962979+00:00"
     },
     {
       "id": "1a89cd7259d6885d05582a1e2b298b6cb55e1198796bb6c1256db3095c64c194",
@@ -25801,9 +26114,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962970+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962970+00:00"
     },
     {
       "id": "b174703af9842448951fe50ecf3526c4dfc036c554a08d392b6c2186401a707f",
@@ -25825,9 +26138,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082182+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082182+00:00"
     },
     {
       "id": "52a6ba8d93598205363144e3f5bcd6deba978e16ee8f1b47305eaa2801093695",
@@ -25889,9 +26202,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962976+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962976+00:00"
     },
     {
       "id": "f1dd61c848cc67726cc7c0cd939ae99157c5a91d364a7e1e9f2d72684a4e2255",
@@ -25937,9 +26250,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082177+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082177+00:00"
     },
     {
       "id": "476a602442538fece646c3ac03235925bcaf2170109335d69550912ee822e28e",
@@ -25961,9 +26274,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082175+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082175+00:00"
     },
     {
       "id": "c759c86e07e95304a53e250d6368a65c2cd65aadb48b3bed60bb40b9ccbaf436",
@@ -26005,9 +26318,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082173+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082173+00:00"
     },
     {
       "id": "236a6a21a148e7ede7ef0399c4a1b81898ba3fcabcdc673e17095fd694981767",
@@ -26029,9 +26342,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082171+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082171+00:00"
     },
     {
       "id": "137b7f9e62163954e7e2d87d75823f78e5843e931656b2c1d41cc240536fa3f2",
@@ -26058,9 +26371,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082169+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082169+00:00"
     },
     {
       "id": "c146dbbab3f6784bb90b1751a87cdd404b6eb74436c31d03cdb90c015540b3e3",
@@ -26082,9 +26395,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082166+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082166+00:00"
     },
     {
       "id": "124d2d3d59e45ffb083e89a48d96fcaafbbfd30638c295663b72ba087c3cba72",
@@ -26106,9 +26419,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082156+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082156+00:00"
     },
     {
       "id": "043f198314a6200e565cbb358e21fd51bafa743c2d88064c8b39295a4eeb6130",
@@ -29494,10 +29807,26 @@
   "last_run": {
     "ctftime_entries": 30,
     "rss_entries": 201,
-    "github_repositories": 653,
+    "github_repositories": 469,
     "social_links": 0,
-    "new_entries": 36,
+    "new_entries": 22,
     "failures": [
+      {
+        "source": "GitHub · Digital Forensics",
+        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=forensics+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
+      },
+      {
+        "source": "GitHub · Reverse Engineering",
+        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=reverse+engineering+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
+      },
+      {
+        "source": "GitHub · Web Exploitation",
+        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=web+exploitation+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
+      },
+      {
+        "source": "GitHub · AI Security",
+        "error": "403 Client Error: rate limit exceeded for url: https://api.github.com/search/repositories?q=AI+security+CTF+writeups+in%3Aname%2Cdescription&sort=updated&order=desc&per_page=50"
+      },
       {
         "source": "X/Twitter",
         "error": "Optional: configure X_BEARER_TOKEN Actions secret"
