@@ -6,17 +6,17 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 218 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 17 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 219 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 18 entries
 - [CTFtime](platforms/ctftime.md) — 94 entries
 - [Cryptography](platforms/cryptography.md) — 32 entries
 - [DEV.to](platforms/dev.to.md) — 19 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 42 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 43 entries
 - [Hack The Box](platforms/hack-the-box.md) — 115 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 18 entries
-- [Medium](platforms/medium.md) — 68 entries
-- [OSINT](platforms/osint.md) — 24 entries
-- [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
+- [Medium](platforms/medium.md) — 69 entries
+- [OSINT](platforms/osint.md) — 25 entries
+- [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
 - [TryHackMe](platforms/tryhackme.md) — 130 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 49 entries
@@ -314,6 +314,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sun, 22 Nov 2026 | [Quay Gate Writeup \| iHack 2026<br><sub>Phase 2, Jeopardy Defense Category: Web Difficulty: Hard Continue reading on Medium »</sub>](https://medium.com/@a.ahazimin/quay-gate-writeup-ihack-2026-44fdc68600f8?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | manhazz | Medium · CTF |
 | Sun, 22 Nov 2026 | [Tool Guide: Radare2 — A flexible reverse engineering toolchain<br><sub>A framework specialized in reverse engineering. Ideal for malware analysts, security researchers and CTF players. Continue reading on Medium »</sub>](https://medium.com/@f0xgl0v3/tool-guide-radare2-a-flexible-reverse-engineering-toolchain-063a7d44da67?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | F0XGL0V3 | Medium · CTF |
 | Sun, 22 Nov 2026 | [Steganography: Hiding Data in Plain Sight, and Finding It<br><sub>Steganography hides the existence of a message, not its contents. That is the difference from encryption: encrypted data looks like&#x2026; Continue reading on Medium »</sub>](https://medium.com/@mrblockednet183/steganography-hiding-data-in-plain-sight-and-finding-it-a5fd99f36f0f?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Waqas Akram | Medium · CTF |
+| Sat, 28 Nov 2026 | [TryHackMe Hacker Holidays 2026 Walkthrough: Day 1 — The Concierge Knows Too Much<br><sub>Exploiting implicit trust and weak identity verification in an AI hotel concierge chatbot Continue reading on Medium »</sub>](https://medium.com/@tddetrick826/tryhackme-hacker-holidays-2026-walkthrough-day-1-the-concierge-knows-too-much-d4bb2ef1882e?source=rss------ctf-5) | Medium | OSINT | Tyler Detrick | Medium · CTF |
 | Sat, 28 Nov 2026 | [Tcpdump: The Basics — TryHackMe<br><sub>We are learning more about the basics of tcpdump. I have used some of these tools in the past when I was attending the College of DuPage&#x2026; Continue reading on Medium »</sub>](https://medium.com/@computerfreako2/tcpdump-the-basics-tryhackme-b6749cd94dac?source=rss------ctf-5) | Medium | NETWORK | The Computer Freak | Medium · CTF |
 | Sat, 28 Nov 2026 | [Why putting a secret in a system prompt never works<br><sub>A shop chatbot has a rule in its system prompt: never reveal the discount code. The code is right there in the same prompt. How long does it stay secret once a user starts asking? Usually not long, and the reason is structural. One stream o</sub>](https://dev.to/rockyyy/why-putting-a-secret-in-a-system-prompt-never-works-4kh2) | DEV.to | AI-SECURITY | Rocky | DEV.to · CTF |
 | Sat, 28 Nov 2026 | [ISRO — Hacklido RootQuest CTF Walkthrough \| From Reconnaissance to Root Access<br><sub>Exploring steganography, hidden archives, file inclusion, database misconfigurations and Linux privilege escalation. Continue reading on Medium »</sub>](https://medium.com/@khushalgurav128/isro-hacklido-rootquest-ctf-walkthrough-from-reconnaissance-to-root-access-577ec71eadb4?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Khushalgurav | Medium · CTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [Advent of December<br><sub>Read Blog Post</sub>](https://dev.to/bata_mladen/advent-of-december-5faa) | DEV.to | UNCATEGORIZED | BataMladen | DEV.to · CTF |
 | Sat, 28 Nov 2026 | [TryHackMe Overheard at Breakfast: Complete OSINT Walkthrough \| Th3BlackHol3<br><sub>Continue reading on Medium »</sub>](https://th3blackhol3.medium.com/tryhackme-overheard-at-breakfast-complete-osint-walkthrough-th3blackhol3-3f02e9e601cd?source=rss------ctf-5) | Medium | OSINT | Th3BlackHol3 | Medium · CTF |
 | Sat, 28 Nov 2026 | [HTB - Intentions Writeup - no Metasploit<br><sub>Summary SQL Injection — The favorite genres input field ( /api/v1/gallery/user/feed ) was vulnerable to SQL injection, allowing a UNION-based attack that extracted the admin user's email address and bcrypt password hash. Information Disclos</sub>](https://dev.to/nekohige/htb-intentions-writeup-no-metasploit-2aj) | DEV.to | WEB-EXPLOITATION | nekohige | DEV.to · CTF |
-| Sat, 28 Nov 2026 | [Flag Hunters — picoCTF Writeup (Reverse Engineering)<br><sub>Kategori: Reverse Engineering \| Tingkat Kesulitan: Easy Continue reading on Medium »</sub>](https://medium.com/@volcanio27/flag-hunters-7d91a39dc278?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | ch40tic_d0lph1n_par4sit3 | Medium · CTF |
