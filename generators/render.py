@@ -60,6 +60,32 @@ def category_cards(items):
         'The classifier retries records with sufficient available evidence.'
     )
     lines.append('')
+    # Multi-category collections: primary counts above are honest single
+    # categories and are NOT double-counted. Collections are listed on
+    # each related category page too -- this line says how many.
+    related_counts = {}
+    collection_count = 0
+    for item in items:
+        if item.get("type") != "ctf_writeup":
+            continue
+        related = [r.get("category") for r in (item.get("related_categories") or [])]
+        if item.get("collection"):
+            collection_count += 1
+        for cat in set(related):
+            if cat != item.get("category"):
+                related_counts[cat] = related_counts.get(cat, 0) + 1
+    if collection_count:
+        bits = []
+        for cat in sorted(related_counts, key=lambda c: -related_counts[c]):
+            label = CATEGORY_LABELS.get(cat, ("", cat))[1]
+            bits.append(f"{label} ({related_counts[cat]:,})")
+        lines.append(
+            f'📚 **{collection_count:,} multi-category collections** also cover: '
+            + ", ".join(bits) + ". They stay UNCATEGORIZED as a primary "
+            "category (no single category fits) but are listed on each "
+            "related category page with their tags, so they are discoverable."
+        )
+        lines.append('')
     lines.append('📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**')
     return "\n".join(lines) + "\n"
 
@@ -67,7 +93,36 @@ def category_cards(items):
 def esc(value):
     return str(value or "").replace("|", "\\|").replace("\r", " ").replace("\n", " ").strip()
 
-def table(items, limit=None):
+def _covers_line(item):
+    """Reader-facing line for multi-label data, or '' when there is none.
+
+    Shows what a collection/single record covers and on what basis
+    (evidence terms), e.g.:
+    "📚 Collection · Covers: Web Exploitation (sqli, xss), Cryptography
+    (rsa) · Tags: sqli, xss, rsa"
+    """
+    related = item.get("related_categories") or []
+    primary = item.get("category")
+    covers = [r for r in related if r.get("category") != primary]
+    tags = item.get("challenge_tags") or []
+    if not covers and not tags:
+        return ""
+    parts = []
+    if item.get("collection"):
+        parts.append("📚 Collection")
+    if covers:
+        bits = []
+        for r in covers:
+            label = CATEGORY_LABELS.get(r["category"], ("", r["category"]))[1]
+            terms = ", ".join((r.get("evidence") or [])[:3])
+            bits.append(f"{label} ({terms})" if terms else label)
+        parts.append("Covers: " + ", ".join(bits))
+    if tags:
+        parts.append("Tags: " + ", ".join(tags[:10]))
+    return " · ".join(parts)
+
+
+def table(items, limit=None, collection_category=None):
     if not items:
         return "_No matching public writeups collected yet._\n"
     rows = [
@@ -78,12 +133,23 @@ def table(items, limit=None):
     for item in visible_items:
         date = esc(item.get("published_at") or item.get("discovered_at", ""))[:16] or "Unknown"
         title = esc(item.get("title", "Untitled"))
-        summary = esc(item.get("ai_summary") or item.get("summary", ""))
+        # Prefer the source excerpt; historical ai_summary values can
+        # contradict the current category, so they are not displayed.
+        summary = esc(item.get("summary", ""))
         if summary:
             title += "<br><sub>" + summary[:240] + "</sub>"
+        covers = _covers_line(item)
+        if covers:
+            title += "<br><sub>" + esc(covers)[:400] + "</sub>"
+        # On a category page, rows listed only via related_categories are
+        # marked as collections instead of showing their UNCATEGORIZED
+        # primary category.
+        category = esc(item.get("category"))
+        if collection_category and item.get("category") != collection_category:
+            category = "📚 Collection"
         rows.append(
             f"| {date} | [{title}]({item.get('url', '')}) | "
-            f"{esc(item.get('platform'))} | {esc(item.get('category'))} | "
+            f"{esc(item.get('platform'))} | {category} | "
             f"{esc(item.get('author'))} | {esc(item.get('source'))} |"
         )
     return "\n".join(rows) + "\n"
@@ -95,10 +161,16 @@ def render(data):
     ctf_items = [x for x in items if x.get("type") == "ctf_writeup"]
 
     for category, filename in CATEGORY_FILES.items():
-        selected = [x for x in ctf_items if x.get("category") == category]
+        # Primary members, PLUS multi-category collections whose
+        # related_categories include this category (marked "📚 Collection"
+        # in the table -- primary counts stay honest, no double-count).
+        selected = [x for x in ctf_items
+                    if x.get("category") == category
+                    or category in [r.get("category")
+                                    for r in (x.get("related_categories") or [])]]
         heading = category.replace("-", " ").title()
         (DOCS / filename).write_text(
-            f"# {heading} CTF Writeups\n\n{table(selected)}", encoding="utf-8"
+            f"# {heading} CTF Writeups\n\n{table(selected, collection_category=category)}", encoding="utf-8"
         )
 
     platforms = sorted({x.get("platform", "Other") for x in ctf_items})

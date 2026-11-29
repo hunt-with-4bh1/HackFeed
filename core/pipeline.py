@@ -1,4 +1,4 @@
-"""CTF-first collectors, topic classification, deduplication and optional AI summaries."""
+"""CTF-first collectors, topic classification, deduplication and Gemini-only classification."""
 from __future__ import annotations
 import hashlib, html, json, logging, os, re
 from datetime import datetime, timezone
@@ -7,6 +7,24 @@ from pathlib import Path
 from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
 import feedparser, requests
 
+try:
+    from core.enrich import enrich_uncategorized, evidence_fingerprint
+except ImportError:  # running as a bare script / tests with a different root
+    from enrich import enrich_uncategorized, evidence_fingerprint  # type: ignore
+
+try:
+    from core.categories import (
+        CANONICAL_CATEGORIES, CATEGORY_FILES, CATEGORY_RULES,
+        apply_related_labels, related_categories_for_evidence,
+        challenge_tags_for_indicators, score_categories, _topics_text,
+    )
+except ImportError:  # bare-script / different-root fallback
+    from categories import (  # type: ignore
+        CANONICAL_CATEGORIES, CATEGORY_FILES, CATEGORY_RULES,
+        apply_related_labels, related_categories_for_evidence,
+        challenge_tags_for_indicators, score_categories, _topics_text,
+    )
+
 ROOT = Path(__file__).resolve().parents[1]
 SOURCES = ROOT / "config" / "sources.json"
 DATABASE = ROOT / "database" / "writeups.json"
@@ -14,23 +32,66 @@ LOG = logging.getLogger("hackfeed")
 UA = "HackFeed/2.1 (+https://github.com/hunt-with-4bh1/HackFeed)"
 TRACKING = {"fbclid", "gclid", "mc_cid", "mc_eid"}
 
-# Ordered from specific CTF challenge families to broad topics.
-CATEGORY_RULES = {
- "WEB-EXPLOITATION": ["web exploitation","web exploit","web challenge","web security","web","sql injection","sqli","cross-site scripting","xss","ssrf","idor","ssti","csrf","xxe","request smuggling","path traversal","file upload","command injection","lfi","rfi","deserialization","prototype pollution","jwt"],
- "CRYPTOGRAPHY": ["cryptography","cryptanalysis","crypto","rsa","aes","elliptic curve","ecc","lattice","padding oracle","xor","lcg","hash length extension"],
- "DIGITAL-FORENSICS": ["digital forensics","forensics","forensic","memory dump","memory forensics","disk image","pcap","wireshark","volatility","steganography","file carving","metadata","evtx","registry hive"],
- "BINARY-EXPLOITATION": ["binary exploitation","binary exploit","pwn","pwning","buffer overflow","rop chain","ret2libc","heap exploitation","format string","stack canary","shellcode","use after free","uaf"],
- "AI-SECURITY": ["ai security","artificial intelligence","machine learning","llm","large language model","prompt injection","jailbreak","model extraction","adversarial","poisoning","rag","agentic","ai ctf"],
- "REVERSE-ENGINEERING": ["reverse engineering","reverse-engineering","reverse","reversing","ghidra","ida pro","radare2","angr","decompilation","disassembly","malware analysis"],
- "OSINT": ["osint","open source intelligence","geolocation","geoint","reconnaissance"],
- "NETWORK": ["network forensics","network exploitation","packet analysis","dns","protocol","snmp","network","rf","radio frequency"],
- "CLOUD": ["cloud security","aws","azure","gcp","iam","kubernetes","docker","container escape"],
- "MOBILE": ["android","ios","mobile app","apk","ipa"],
- "HARDWARE-IOT": ["hardware","iot","firmware","embedded","uart","jtag","rfid"],
- "MISC": ["miscellaneous","misc","programming","warmup","general skills","esoteric"],
-}
-CATEGORY_FILES = {k:k+".md" for k in CATEGORY_RULES}
-CATEGORY_FILES["UNCATEGORIZED"] = "UNCATEGORIZED.md"
+# --- Tiered deterministic classification (v2) ---
+# Tier tables + scoring live in core/categories.py (shared with the
+# enricher, so primary and related labels use identical evidence rules).
+# Re-exported here for backwards compatibility.
+
+def classify_with_evidence(title, summary="", tags=None, enrichment=None):
+    """Score every category; return (category, scores, evidence_terms).
+
+    Evidence text = title + summary + enrichment excerpt + indicators.
+    Tier 3 broad words only count from tags + the Topics: line, never from
+    free text. Highest score wins; tie or best < 2 -> UNCATEGORIZED.
+    """
+    tags = tags or []
+    enrichment = enrichment or {}
+    if isinstance(enrichment, str):
+        enrichment = {"excerpt": enrichment}
+    evidence = " ".join([
+        title or "", summary or "",
+        str(enrichment.get("excerpt", "")),
+        " ".join(enrichment.get("technical_indicators", []) or []),
+    ])
+    topics = _topics_text(summary)
+    trusted = " ".join([str(t) for t in tags] + [topics])
+    folders = " ".join(enrichment.get("file_names", []) or [])
+    scores, evidence_terms = score_categories(evidence, trusted, folders)
+    best = max(scores.values())
+    if best < 2:
+        return "UNCATEGORIZED", scores, {}
+    winners = [c for c, s in scores.items() if s == best]
+    if len(winners) != 1:
+        return "UNCATEGORIZED", scores, {}
+    cat = winners[0]
+    return cat, scores, {cat: evidence_terms[cat]}
+
+
+def related_categories(title, summary="", tags=None, enrichment=None):
+    """Multi-label extraction for one record.
+
+    Returns the list of {"category", "score", "evidence"} for every
+    category reaching the threshold -- including ties that keep the
+    primary category UNCATEGORIZED. Never changes the primary category.
+    """
+    tags = tags or []
+    enrichment = enrichment or {}
+    if isinstance(enrichment, str):
+        enrichment = {"excerpt": enrichment}
+    evidence = " ".join([
+        title or "", summary or "",
+        str(enrichment.get("excerpt", "")),
+        " ".join(enrichment.get("technical_indicators", []) or []),
+    ])
+    topics = _topics_text(summary)
+    trusted = " ".join([str(t) for t in tags] + [topics])
+    folders = " ".join(enrichment.get("file_names", []) or [])
+    return related_categories_for_evidence(evidence, trusted, folders)
+
+def classify(title, summary="", tags=None, enrichment=None):
+    cat, _, _ = classify_with_evidence(title, summary, tags, enrichment)
+    return cat
+
 
 def canonical_url(value):
     try:
@@ -40,24 +101,21 @@ def canonical_url(value):
         return urlunsplit((p.scheme.lower(),p.netloc.lower(),p.path.rstrip("/") or "/",urlencode(q),""))
     except Exception: return value.strip()
 
-def classify(title, summary="", tags=None):
-    text=(title+" "+summary+" "+" ".join(tags or [])).lower()
-    for category, words in CATEGORY_RULES.items():
-        for word in words:
-            if re.search(r"(?<![a-z0-9])"+re.escape(word)+r"(?![a-z0-9])",text):
-                return category
-    return "UNCATEGORIZED"
-
 def make_item(url,title,source,source_id,platform,summary="",tags=None,published="",author="",priority=50,item_type="ctf_writeup"):
     url=canonical_url(url)
     if not url.startswith(("http://","https://")): return None
     tags=tags or []
+    # Validate type against the schema enum; legacy "writeup" maps to ctf_writeup.
+    if item_type not in ("ctf_writeup", "research"):
+        item_type = "ctf_writeup"
     category=classify(title,summary,tags)
+    if category not in CANONICAL_CATEGORIES + ["UNCATEGORIZED"]:
+        category = "UNCATEGORIZED"
     return {"id":hashlib.sha256(url.encode()).hexdigest(),"title":html.unescape(re.sub(r"\s+"," ",title or "Untitled")).strip()[:300],
       "url":url,"source":source,"source_id":source_id,"platform":platform,"type":item_type,
       "category":category,"author":author[:120],"published_at":published,"discovered_at":datetime.now(timezone.utc).isoformat(),
       "tags":sorted(set(str(x).lower() for x in tags if x))[:30],"summary":re.sub(r"\s+"," ",re.sub(r"<[^>]+>"," ",summary or "")).strip()[:800],
-      "priority":priority,"metadata_checked":True}
+      "priority":priority,"metadata_checked":True,"content_mode":"link_only"}
 
 class CTFtimeParser(HTMLParser):
     def __init__(self):
@@ -194,127 +252,209 @@ def _gemini_text(key, model, prompt, tokens=1800):
     return " ".join(p.get("text", "") for p in parts).strip()
 
 
+def parse_gemini_classification(raw, valid_ids, valid_categories):
+    """Validate a Gemini classification reply.
+
+    Returns (assignments, inconclusive_ids, errors) where assignments maps
+    record id -> canonical category (excluding UNCATEGORIZED verdicts, which
+    go in inconclusive_ids). Rejects unknown/duplicate/missing IDs, invalid
+    categories, non-list and malformed JSON. Pure function -- unit-testable.
+    """
+    errors = []
+    if raw is None or not str(raw).strip():
+        return {}, [], ["empty response"]
+    text = str(raw).strip()
+    # Strip a single markdown fence (```json ... ``` or ``` ... ```).
+    if text.startswith("```"):
+        text = re.sub(r"^```(?:json)?\s*", "", text, flags=re.I)
+        text = re.sub(r"\s*```$", "", text)
+        text = text.strip()
+    try:
+        parsed = json.loads(text)
+    except Exception as exc:
+        return {}, [], [f"malformed JSON: {exc}"]
+    if isinstance(parsed, dict):
+        if "items" not in parsed and "results" not in parsed:
+            return {}, [], ["response dict has no items/results list"]
+        parsed = parsed.get("items", parsed.get("results", []))
+    if not isinstance(parsed, list):
+        return {}, [], ["response is not a JSON list"]
+    assignments = {}
+    inconclusive = []
+    seen = set()
+    for result in parsed:
+        if not isinstance(result, dict):
+            errors.append("non-dict result ignored")
+            continue
+        rid = str(result.get("id", "") or "")
+        if not rid:
+            errors.append("result missing id")
+            continue
+        if rid in seen:
+            errors.append(f"duplicate id {rid}")
+            continue
+        seen.add(rid)
+        if rid not in valid_ids:
+            errors.append(f"unknown id {rid}")
+            continue
+        category = str(result.get("category", "") or "").upper().replace(" ", "-").strip()
+        if category not in valid_categories:
+            errors.append(f"invalid category {category!r} for {rid}")
+            continue
+        if category == "UNCATEGORIZED":
+            inconclusive.append(rid)
+        else:
+            assignments[rid] = category
+    return assignments, inconclusive, errors
+
+
+def _is_gemini_eligible(item):
+    """Eligible if attempts < 4, OR its evidence fingerprint changed since
+    the last classified verdict (new evidence re-opens the record)."""
+    if int(item.get("ai_category_attempts", 0)) < 4:
+        return True
+    current = evidence_fingerprint(item)
+    last = item.get("last_classified_fingerprint")
+    return bool(last) and current != last
+
+
 def ai_classify_uncategorized(items):
-    """Classify CTF records with deterministic keyword rules first, then Gemini."""
+    """Classify CTF records: deterministic rules first, then Gemini.
+
+    Attempt accounting (fixed): attempts are incremented ONLY when Gemini
+    returns a verdict for that specific record id. API errors, omitted ids
+    and malformed replies burn no attempts.
+    Returns a stats dict for logging / reconciliation.
+    """
     key = os.getenv("GEMINI_API_KEY")
     model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    valid = set(CATEGORY_RULES) | {"UNCATEGORIZED"}
+    valid = set(CANONICAL_CATEGORIES) | {"UNCATEGORIZED"}
+    stats = {"rule_assigned": 0, "gemini_assigned": 0, "inconclusive": 0,
+             "fetch_failed": 0, "remaining": 0, "enriched": 0}
+    stats["enriched"] = sum(1 for x in items if (x.get("enrichment") or {}).get("excerpt"))
 
-    # Re-evaluate older uncategorized items whenever their stored title/excerpt/tags
-    # already contain a reliable category signal. Do not depend on Gemini for these.
-    rule_assigned = 0
+    # Rule pass over the backlog, using enriched evidence when present.
+    now = datetime.now(timezone.utc).isoformat()
     for item in items:
         if item.get("type") != "ctf_writeup" or item.get("category") != "UNCATEGORIZED":
             continue
-        inferred = classify(item.get("title", ""), item.get("summary", ""), item.get("tags", []))
+        inferred, _, evidence = classify_with_evidence(
+            item.get("title", ""), item.get("summary", ""), item.get("tags", []),
+            item.get("enrichment") or {})
         if inferred != "UNCATEGORIZED":
             item["category"] = inferred
-            item["ai_category"] = "RULE:" + inferred
+            item["ai_category"] = inferred
+            item["classification_method"] = "RULE"
+            item["classified_at"] = now
+            item["classification_evidence"] = evidence.get(inferred, [])
+            item["evidence_fingerprint"] = evidence_fingerprint(item)
             item["ai_category_checked"] = True
-            item["ai_category_checked_at"] = datetime.now(timezone.utc).isoformat()
+            item["ai_category_checked_at"] = now
             item["ai_category_model"] = "keyword-rules"
-            rule_assigned += 1
-    if rule_assigned:
-        LOG.info("Rule-based backlog classification: %d assigned", rule_assigned)
+            stats["rule_assigned"] += 1
+        else:
+            # Still no single category (tie, or too little evidence) -- but
+            # the record may still cover several categories. Attach the
+            # multi-label data so a reader can see what it contains; this
+            # NEVER changes the primary category.
+            enrichment = item.get("enrichment") or {}
+            related = related_categories(
+                item.get("title", ""), item.get("summary", ""),
+                item.get("tags", []), enrichment)
+            # Enrichment may already carry related labels computed from the
+            # full README text at fetch time -- prefer those (full text),
+            # they are identical in method, just richer evidence.
+            if enrichment.get("related_categories"):
+                related = enrichment["related_categories"]
+            tags = challenge_tags_for_indicators(
+                enrichment.get("technical_indicators", []) or [])
+            is_github = str(item.get("url", "")).startswith("https://github.com")
+            apply_related_labels(item, related, tags,
+                                 bool(is_github and len(related) >= 2))
+    if stats["rule_assigned"]:
+        LOG.info("Rule-based backlog classification: %d assigned", stats["rule_assigned"])
 
     if not key:
         LOG.warning("Gemini classification skipped: GEMINI_API_KEY is not configured")
-        return
+        stats["remaining"] = sum(1 for x in items if x.get("type") == "ctf_writeup" and x.get("category") == "UNCATEGORIZED")
+        LOG.info("Classification summary: rule-assigned=%d; Gemini-assigned=%d; uncategorized remaining=%d; API key configured: no",
+                 stats["rule_assigned"], 0, stats["remaining"])
+        return stats
 
     pending = [x for x in items if x.get("type") == "ctf_writeup"
                and x.get("category") == "UNCATEGORIZED"
                and not x.get("ai_category_checked")
-               and int(x.get("ai_category_attempts", 0)) < 4]
+               and _is_gemini_eligible(x)]
+    # Enriched records first (they have evidence), then fewest attempts, newest first.
     pending.sort(key=lambda x: x.get("discovered_at", ""), reverse=True)
     pending.sort(key=lambda x: int(x.get("ai_category_attempts", 0)))
+    pending.sort(key=lambda x: 0 if (x.get("enrichment") or {}).get("excerpt") else 1)
     selected = pending[:int(os.getenv("GEMINI_CLASSIFY_PER_RUN", "100"))]
-    changed = 0
     for offset in range(0, len(selected), 20):
         batch = selected[offset:offset + 20]
-        records = [{"id": x["id"], "title": x.get("title", ""),
-                    "excerpt": x.get("summary", "")[:650], "tags": x.get("tags", [])[:20],
-                    "platform": x.get("platform", "")} for x in batch]
+        records = []
+        for x in batch:
+            enrichment = x.get("enrichment") or {}
+            excerpt_parts = [x.get("summary", "")[:650]]
+            if enrichment.get("excerpt"):
+                excerpt_parts.append(enrichment["excerpt"][:650])
+            rec = {"id": x["id"], "title": x.get("title", ""),
+                   "excerpt": " ".join(p for p in excerpt_parts if p),
+                   "tags": x.get("tags", [])[:20],
+                   "platform": x.get("platform", ""),
+                   "source": x.get("source", "")}
+            if enrichment.get("technical_indicators"):
+                rec["technical_indicators"] = enrichment["technical_indicators"][:20]
+            records.append(rec)
         prompt = (
-            "Classify each cybersecurity CTF writeup. Use title, excerpt and tags. "
-            "Do not guess from event/platform alone. If evidence is insufficient, return UNCATEGORIZED. "
-            "Return ONLY a JSON array of {id, category}. Allowed categories: "
+            "Classify each cybersecurity CTF writeup. Use title, excerpt, tags and "
+            "technical indicators. Do not guess from event/platform alone. If evidence "
+            "is insufficient, return UNCATEGORIZED. Return ONLY a JSON array of "
+            "{id, category}. Allowed categories: "
             "WEB-EXPLOITATION, CRYPTOGRAPHY, DIGITAL-FORENSICS, BINARY-EXPLOITATION, "
             "AI-SECURITY, REVERSE-ENGINEERING, OSINT, NETWORK, CLOUD, MOBILE, HARDWARE-IOT, "
             "MISC, UNCATEGORIZED.\n\n" + json.dumps(records, ensure_ascii=False)
         )
-        # Mark every submitted item as attempted, even if Gemini omits an ID or fails
-        # to return a complete array. This avoids a permanently stuck first batch.
-        now = datetime.now(timezone.utc).isoformat()
-        for item in batch:
-            item["ai_category_attempts"] = int(item.get("ai_category_attempts", 0)) + 1
-            item["ai_category_last_attempt_at"] = now
-            item["ai_category_model"] = model
         try:
             raw = _gemini_text(key, model, prompt)
-            raw = raw.strip().removeprefix("```json").removeprefix("```").removesuffix("```").strip()
-            parsed = json.loads(raw)
-            if isinstance(parsed, dict):
-                parsed = parsed.get("items", parsed.get("results", []))
-            lookup = {x["id"]: x for x in batch}
-            seen = set()
-            for result in parsed if isinstance(parsed, list) else []:
-                if not isinstance(result, dict):
-                    continue
-                item = lookup.get(str(result.get("id", "")))
-                category = str(result.get("category", "")).upper().replace(" ", "-")
-                if not item or category not in valid:
-                    continue
-                seen.add(item["id"])
-                if category != "UNCATEGORIZED":
-                    item["category"] = category
-                    item["ai_category"] = category
-                    item["ai_category_checked"] = True
-                    item["ai_category_checked_at"] = datetime.now(timezone.utc).isoformat()
-                    changed += 1
-                else:
-                    item["ai_category_checked"] = False
-            omitted = len(batch) - len(seen)
-            LOG.info("Gemini category batch %d: %d assigned, %d inconclusive/omitted of %d",
-                     offset // 20 + 1, sum(1 for x in batch if x.get("category") != "UNCATEGORIZED"), omitted, len(batch))
         except Exception as exc:
             LOG.error("Gemini category classification stopped: %s", str(exc)[:220])
             if "429" in str(exc) or "quota" in str(exc).lower():
                 LOG.warning("Gemini quota reached; remaining entries will retry on next run")
             break
-    remaining = sum(1 for x in items if x.get("type") == "ctf_writeup" and x.get("category") == "UNCATEGORIZED")
-    LOG.info("Classification summary: rule-assigned=%d; Gemini-assigned=%d; uncategorized remaining=%d; API key configured: yes",
-             rule_assigned, changed, remaining)
+        assignments, inconclusive, errors = parse_gemini_classification(
+            raw, {x["id"] for x in batch}, valid)
+        if errors:
+            LOG.warning("Gemini batch %d validation: %s", offset // 20 + 1, "; ".join(errors)[:400])
+        lookup = {x["id"]: x for x in batch}
+        now = datetime.now(timezone.utc).isoformat()
+        verdict_ids = set(assignments) | set(inconclusive)
+        for rid in verdict_ids:
+            item = lookup[rid]
+            # Only a returned verdict burns an attempt.
+            item["ai_category_attempts"] = int(item.get("ai_category_attempts", 0)) + 1
+            item["ai_category_last_attempt_at"] = now
+            item["ai_category_model"] = model
+            item["last_classified_fingerprint"] = evidence_fingerprint(item)
+        for rid, category in assignments.items():
+            item = lookup[rid]
+            item["category"] = category
+            item["ai_category"] = category
+            item["classification_method"] = "GEMINI"
+            item["classified_at"] = now
+            item["ai_category_checked"] = True
+            item["ai_category_checked_at"] = now
+            stats["gemini_assigned"] += 1
+        for rid in inconclusive:
+            lookup[rid]["ai_category_checked"] = False
+        stats["inconclusive"] += len(inconclusive)
+        LOG.info("Gemini category batch %d: %d assigned, %d inconclusive/omitted of %d",
+                 offset // 20 + 1, len(assignments), len(batch) - len(verdict_ids), len(batch))
+    stats["remaining"] = sum(1 for x in items if x.get("type") == "ctf_writeup" and x.get("category") == "UNCATEGORIZED")
+    LOG.info("Classification summary: rule-assigned=%d; Gemini-assigned=%d; inconclusive=%d; uncategorized remaining=%d; API key configured: yes",
+             stats["rule_assigned"], stats["gemini_assigned"], stats["inconclusive"], stats["remaining"])
+    return stats
 
-
-def ai_summarize(items):
-    """Generate concise summaries with Gemini; the API key is read only from Actions secrets."""
-    key = os.getenv("GEMINI_API_KEY")
-    if not key:
-        LOG.info("Gemini summaries skipped: GEMINI_API_KEY is not configured")
-        return
-    model = os.getenv("GEMINI_MODEL", "gemini-3.5-flash-lite")
-    summary_limit = max(0, int(os.getenv("GEMINI_SUMMARY_PER_RUN", "8")))
-    pending = [x for x in items if x.get("type") == "ctf_writeup" and not x.get("ai_summary") and x.get("summary")][:summary_limit]
-    generated = 0
-    for item in pending:
-        prompt = (
-            "Write a factual 1-2 sentence summary using only the title and supplied feed excerpt. "
-            "Do not invent details or imply you read the full article.\n\n"
-            f"Title: {item['title']}\nPlatform: {item['platform']}\n"
-            f"Category: {item['category']}\nExcerpt: {item['summary'][:700]}"
-        )
-        try:
-            summary = _gemini_text(key, model, prompt, 180)
-            if summary:
-                item["ai_summary"] = summary[:600]
-                item["ai_summary_model"] = model
-                item["ai_provider"] = "Google Gemini"
-                generated += 1
-        except Exception as exc:
-            LOG.warning("Gemini summary failed for %s: %s", item.get("url", ""), str(exc)[:200])
-            if "429" in str(exc) or "quota" in str(exc).lower():
-                break
-    LOG.info("Gemini summaries generated this run: %d; API key configured: yes", generated)
 
 def run_pipeline():
     DATABASE.parent.mkdir(parents=True,exist_ok=True)
@@ -329,7 +469,6 @@ def run_pipeline():
     rss,rf=collect_rss(session,sources)
     gh,gf=collect_github(session)
     social,sf=optional_social(session)
-    session.close()
     incoming=ctf+rss+gh+social
     added=0; by_id=dict(old)
     for item in incoming:
@@ -339,14 +478,32 @@ def run_pipeline():
             if previous.get("ai_summary"): item["ai_summary"]=previous["ai_summary"]; item["ai_summary_model"]=previous.get("ai_summary_model","")
             for field in ("ai_category","ai_category_model","ai_category_checked",
                           "ai_category_checked_at","ai_category_attempts",
-                          "ai_category_last_attempt_at"):
+                          "ai_category_last_attempt_at","enrichment","enriched_at",
+                          "classification_method","classified_at","classification_evidence",
+                          "evidence_fingerprint","last_classified_fingerprint","content_mode",
+                          "related_categories","challenge_tags","collection",
+                          "collection_summary","related_needs_folders"):
                 if field in previous:
                     item[field] = previous[field]
+            # Normalise the legacy "RULE:<cat>" pollution into a canonical
+            # category + provenance field; never lose a correct category.
+            prev_cat = previous.get("ai_category", "")
+            if isinstance(prev_cat, str) and prev_cat.startswith("RULE:"):
+                item["ai_category"] = prev_cat[5:]
+                item["classification_method"] = "RULE"
             if previous.get("ai_category_checked"):
                 item["category"] = previous.get("category", item.get("category", "UNCATEGORIZED"))
+            elif previous.get("category") not in (None, "UNCATEGORIZED"):
+                item["category"] = previous["category"]
+            if not item.get("content_mode"):
+                item["content_mode"] = "excerpt" if item.get("enrichment") else "link_only"
         else: added+=1
         by_id[item["id"]]=item
     items=list(by_id.values())
+    # Backfill content_mode for old records that never had it set.
+    for item in items:
+        if not item.get("content_mode"):
+            item["content_mode"] = "excerpt" if item.get("enrichment") else "link_only"
     # Migrate records from the first classifier version: it incorrectly marked
     # UNCATEGORIZED as permanently checked. Re-open them for classification.
     for item in items:
@@ -356,12 +513,26 @@ def run_pipeline():
                 and item.get("ai_category") == "UNCATEGORIZED"):
             item["ai_category_checked"] = False
             item["ai_category_attempts"] = max(1, int(item.get("ai_category_attempts", 0)))
-    ai_classify_uncategorized(items)
+    # Enrich first (bounded budgets), then rules, then Gemini -- same path
+    # for new records and for the historical backlog.
+    try:
+        enrich_stats = enrich_uncategorized(
+            items, session,
+            max_github=int(os.getenv("ENRICH_GITHUB_PER_RUN", "60")),
+            max_articles=int(os.getenv("ENRICH_ARTICLES_PER_RUN", "20")))
+    except Exception as exc:
+        LOG.warning("Enrichment stage failed (continuing to classification): %s", exc)
+        enrich_stats = {"enriched": 0, "fetch_failed": 0, "skipped_cached": 0}
+    session.close()
+    class_stats = ai_classify_uncategorized(items) or {}
     items.sort(key=lambda x:(x.get("type")=="ctf_writeup",x.get("priority",0),x.get("published_at") or x.get("discovered_at","")),reverse=True)
     failures=cf+rf+gf+sf
     data={"version":3,"updated_at":datetime.now(timezone.utc).isoformat(),"total":len(items),"items":items[:10000],
       "last_run":{"ctftime_entries":len(ctf),"rss_entries":len(rss),"github_repositories":len(gh),"social_links":len(social),
-      "new_entries":added,"failures":failures}}
+      "new_entries":added,"failures":failures,
+      "enriched":enrich_stats.get("enriched", 0),"enrich_failed":enrich_stats.get("fetch_failed", 0),
+      "rule_assigned":class_stats.get("rule_assigned", 0),"gemini_assigned":class_stats.get("gemini_assigned", 0),
+      "uncategorized_remaining":class_stats.get("remaining", 0)}}
     DATABASE.write_text(json.dumps(data,ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
     LOG.info("HackFeed: %d records (%d new), CTFtime=%d, RSS=%d, GitHub=%d",len(data["items"]),added,len(ctf),len(rss),len(gh))
     return data
