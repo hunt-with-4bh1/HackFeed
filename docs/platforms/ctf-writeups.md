@@ -3,6 +3,7 @@
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
 | 2026-11-28T12:51 | [mito753/Kernel-Exploit-Dojo<br><sub>CTF kernel exploitation notes, PoCs, exploits, and writeups.</sub>](https://github.com/mito753/Kernel-Exploit-Dojo) | CTF writeups | BINARY-EXPLOITATION | mito753 | GitHub · CTF writeups |
+| 2026-11-28T09:18 | [pTn1ne/ptn1ne.github.io<br><sub>Hex Notes — security field notes and CTF writeups.</sub>](https://github.com/pTn1ne/ptn1ne.github.io) | CTF writeups | UNCATEGORIZED | pTn1ne | GitHub · CTF writeups |
 | 2026-11-28T08:00 | [karinangelica/N0v4CTF-Writeups<br><sub>Public CTF writeup repository</sub>](https://github.com/karinangelica/N0v4CTF-Writeups) | CTF writeups | UNCATEGORIZED | karinangelica | GitHub · CTF writeups |
 | 2026-11-27T17:16 | [Arsalanamin404/ethical-hacking-writeups<br><sub>Hands-on ethical hacking & pentesting write-ups: methodology, findings, and remediation for intentionally vulnerable machines, CTFs, and authorized labs. #ethical-hacking #penetration-testing #writeups #ctf #cybersecurity #network-security </sub>](https://github.com/Arsalanamin404/ethical-hacking-writeups) | CTF writeups | NETWORK | Arsalanamin404 | GitHub · CTF writeups |
 | 2026-11-26T09:37 | [natenapaS/ctf-writeups<br><sub>A collection of my CTF writeups from various platforms and competitions.</sub>](https://github.com/natenapaS/ctf-writeups) | CTF writeups | UNCATEGORIZED | natenapaS | GitHub · CTF writeups |
@@ -21,3 +22,4 @@
 | 2026-11-06T01:41 | [H13ap-pwn/PWN<br><sub>Pwnable cheat sheets, notes, and CTF writeups/solutions</sub>](https://github.com/H13ap-pwn/PWN) | CTF writeups | BINARY-EXPLOITATION | H13ap-pwn | GitHub · CTF writeups |
 | 2026-05-28T09:37 | [cyber-adi15/ctf-writeups<br><sub>here i will upload all the labs writeup to show what i learned</sub>](https://github.com/cyber-adi15/ctf-writeups) | CTF writeups | UNCATEGORIZED | cyber-adi15 | GitHub · CTF writeups |
 | 2026-04-13T07:42 | [aq358237-alt/cybersecurity-portfolio<br><sub>My hands-on cybersecurity learning journey including web security labs, CTF writeups, and security tools.</sub>](https://github.com/aq358237-alt/cybersecurity-portfolio) | CTF writeups | WEB-EXPLOITATION | aq358237-alt | GitHub · CTF writeups |
+| 2024-07-12T13:40 | [ShudarsanRegmi/ctf-writeups<br><sub>This is a short writeup of ctf challenges that I encouter</sub>](https://github.com/ShudarsanRegmi/ctf-writeups) | CTF writeups | UNCATEGORIZED | ShudarsanRegmi | GitHub · CTF writeups |
