@@ -161,7 +161,6 @@
 | 2026-11-08T05:09 | [axk8/ctf-writeups<br><sub>Public CTF writeup repository</sub>](https://github.com/axk8/ctf-writeups) | CTF writeup | UNCATEGORIZED | axk8 | GitHub · CTF writeup |
 | 2026-11-07T21:36 | [ItzEfob/ctf-writeups<br><sub>Public CTF writeup repository</sub>](https://github.com/ItzEfob/ctf-writeups) | CTF writeup | UNCATEGORIZED | ItzEfob | GitHub · CTF writeup |
 | 2026-11-07T17:40 | [Abzekenzi/WriteUps<br><sub>Here I post some writeups for CTF challanges</sub>](https://github.com/Abzekenzi/WriteUps) | CTF writeup | UNCATEGORIZED | Abzekenzi | GitHub · CTF writeup |
-| 2026-11-06T01:41 | [H13ap-pwn/PWN<br><sub>Pwnable cheat sheets, notes, and CTF writeups/solutions</sub>](https://github.com/H13ap-pwn/PWN) | CTF writeup | BINARY-EXPLOITATION | H13ap-pwn | GitHub · CTF writeup |
 | 2026-11-06T01:37 | [kokoromiruu/ctf-writeups<br><sub>Public CTF writeup repository</sub>](https://github.com/kokoromiruu/ctf-writeups) | CTF writeup | UNCATEGORIZED | kokoromiruu | GitHub · CTF writeup |
 | 2026-11-04T17:50 | [Shreyas993/ctf-writeups<br><sub>My CTF and cybersecurity lab writeups</sub>](https://github.com/Shreyas993/ctf-writeups) | CTF writeup | UNCATEGORIZED | Shreyas993 | GitHub · CTF writeup |
 | 2026-11-04T15:31 | [bartklein/writeups<br><sub>This repository contains a collection of writeups from CTFs I've done.</sub>](https://github.com/bartklein/writeups) | CTF writeup | UNCATEGORIZED | bartklein | GitHub · CTF writeup |

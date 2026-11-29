@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updated_at": "2026-11-29T02:07:11.410817+00:00",
-  "total": 1295,
+  "updated_at": "2026-11-29T03:46:06.357394+00:00",
+  "total": 1296,
   "items": [
     {
       "id": "193a1c14357bf6db614606388376dc22d0ce0fa71746fd5192023967adcbf2e3",
@@ -6990,6 +6990,29 @@
       "ai_category_checked_at": "2026-11-28T04:09:49.105937+00:00"
     },
     {
+      "id": "390fcb0f70e0b8c2991143c14bc859495776d58079f722291cd269f72b3784f6",
+      "title": "“DoYouEven%sCTF” crackme",
+      "url": "https://medium.com/@tddetrick826/doyoueven-sctf-crackme-e9c33e78f4ad?source=rss------ctf-5",
+      "source": "Medium · CTF",
+      "source_id": "medium-ctf",
+      "platform": "Medium",
+      "type": "ctf_writeup",
+      "category": "REVERSE-ENGINEERING",
+      "author": "Tyler Detrick",
+      "published_at": "Sun, 29 Nov 2026 02:18:47 GMT",
+      "discovered_at": "2026-11-29T03:45:31.412771+00:00",
+      "tags": [
+        "ctf",
+        "cybersecurity",
+        "linux",
+        "reverse-engineering",
+        "tryhackme"
+      ],
+      "summary": "TryHackMe | Compiled Continue reading on Medium »",
+      "priority": 75,
+      "metadata_checked": true
+    },
+    {
       "id": "27707a63e10994120a7a30d579fcfb89aace64ac2f252ea4bb21efa25b3d222e",
       "title": "GateKeeper Reverse engineering challenge on Picoctf",
       "url": "https://kerowael.medium.com/gatekeeper-reverse-engineering-challenge-on-picoctf-4f4041e3e905?source=rss------ctf-5",
@@ -8276,7 +8299,7 @@
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "cirosantilli",
-      "published_at": "2026-11-29T00:52:18Z",
+      "published_at": "2026-11-29T02:50:37Z",
       "discovered_at": "2026-11-21T20:39:51.865550+00:00",
       "tags": [
         "996",
@@ -8316,7 +8339,7 @@
       "type": "ctf_writeup",
       "category": "WEB-EXPLOITATION",
       "author": "gege-circle",
-      "published_at": "2026-11-28T23:48:17Z",
+      "published_at": "2026-11-29T02:19:38Z",
       "discovered_at": "2026-11-21T20:39:51.890420+00:00",
       "tags": [
         "a-soul",
@@ -8353,10 +8376,10 @@
       "summary": "writeup for https://github.com/MrFo2sh/SW-SEC-section-11/tree/main",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-29T02:06:48.451330+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_checked": false
+      "ai_category_checked": false,
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "067872cea01a7554d6331a97613dbaa02ed47ddf7383163e7cd4d9ce13a9bec9",
@@ -9213,7 +9236,8 @@
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
       "ai_category_checked_at": "2026-11-28T04:09:52.193199+00:00",
-      "ai_category_attempts": 1
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "7a227e72011e16bc5ab8b8a43ba8e959aac7eabe646438ee46c3e50d52f361ec",
@@ -9421,7 +9445,8 @@
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
       "ai_category_checked_at": "2026-11-28T04:09:52.193213+00:00",
-      "ai_category_attempts": 1
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "d8c62152268b11aa8f1445625dc38a724fa09289f13aa002e6ace86c0121156d",
@@ -12385,7 +12410,8 @@
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
       "ai_category_checked_at": "2026-11-28T04:16:30.674486+00:00",
-      "ai_category_attempts": 1
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "baa2b831c6bf2274dfd647498d5026e953eebc729a5d194b27d028978e89181a",
@@ -12961,8 +12987,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278375+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -12985,8 +13011,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278370+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13032,8 +13058,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278367+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13080,8 +13106,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278358+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13104,8 +13130,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278354+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13129,8 +13155,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278350+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "e7bf0fa83f96d44a018f26a12d2e8571dc34d1f10f786a019fe4c94095db7770",
@@ -13203,8 +13229,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278399+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -13227,8 +13253,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278395+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13251,8 +13277,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278381+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13275,8 +13301,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278386+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -13324,8 +13350,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991648+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -14363,8 +14389,8 @@
       "summary": "More than 275 writeups for TryHackMe rooms, networks and challenges",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -14421,8 +14447,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278392+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "de213ab865150a5db00db5d9f401ee3ab371e94985e658b2fbe99b219148cfae",
@@ -14582,8 +14608,8 @@
       "summary": "Notes,Methodology,learning takeaways from Tryhackme rooms",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -14674,8 +14700,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991642+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -14721,8 +14747,8 @@
       "summary": "My personal notes and writeups from TryHackMe security labs",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -14745,8 +14771,8 @@
       "summary": "TryHackMe room walkthroughs",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -14824,8 +14850,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991653+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "a2c089ee7f473f14a439651155c8fd139414a520ecd274ec4d8a02372f416c49",
@@ -15100,8 +15126,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278389+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "56b995bfbbaf6611fd765428776149cf8f68053fbffb10bfdcc33acdf0d23945",
@@ -15569,9 +15595,9 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
+      "ai_category_checked": false,
       "ai_category_attempts": 2,
-      "ai_category_last_attempt_at": "2026-11-29T02:06:52.768617+00:00",
-      "ai_category_checked": false
+      "ai_category_last_attempt_at": "2026-11-29T02:06:52.768617+00:00"
     },
     {
       "id": "6d53b7bbbf8e73dbe7e3409ef6ce1dbf81f577b23e62447e58c0e71de35caf10",
@@ -15594,8 +15620,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278402+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "5fc0ee0e648ab5a508f1ad94f5f3098d8f2347f141c0bd350f39c397e01f8ea9",
@@ -15688,8 +15714,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082111+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -15799,8 +15825,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082159+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "0c830b7c23bda623ad7b450185d8e539a9b958fc49e54dd6c942a63b6600b85f",
@@ -15841,8 +15867,8 @@
       "summary": "write ups for some of the challenging rooms I have worked through on tryHackMe",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -16070,8 +16096,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278378+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "58ba0a1a08ca4e53833cdb3ce62237ca22ffd9e4a942417b133e2fe270620d3c",
@@ -16380,8 +16406,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278372+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "bfb5a40063a0bf917eb73da4b03ff2556b52264654cb6c7b4dabd9ab91f22fea",
@@ -16448,8 +16474,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "0a7d7e790b74d465881637f2505f0d4e903aff29ca79305d7bd86d7ecc181eb2",
@@ -16626,8 +16652,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "79259a7d89faa06dc4a0782c0baee8d75a9723dba1f90bc75afcd07ee7cff20e",
@@ -16827,8 +16853,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278405+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -17295,8 +17321,8 @@
       "summary": "Personal notes and writeups from TryHackMe rooms and other cybersecurity learning for my own reference, messy, ongoing, and mostly for future-me.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -17494,8 +17520,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278334+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "e9e2a64ea2f54a3071291950f0eaca6b778a2fea2c442c74f9429ae21a2b317d",
@@ -17538,8 +17564,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "b2ff4cc8a8537cb3c81030d64348c34efdc8bc07f8a8a8aa78c4deb1cee416e8",
@@ -17766,8 +17792,8 @@
       "summary": "TryHackMe room writeups and CTF walkthroughs",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -17839,8 +17865,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278361+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -18159,9 +18185,9 @@
       "id": "53d5cebc9facb728e67b021f79c037b9bfa5973aa12b9845c800da6b937b2efc",
       "title": "H13ap-pwn/PWN",
       "url": "https://github.com/H13ap-pwn/PWN",
-      "source": "GitHub · CTF writeup",
+      "source": "GitHub · CTF writeups",
       "source_id": "github-search",
-      "platform": "CTF writeup",
+      "platform": "CTF writeups",
       "type": "ctf_writeup",
       "category": "BINARY-EXPLOITATION",
       "author": "H13ap-pwn",
@@ -18195,8 +18221,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278364+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -18218,8 +18244,8 @@
       "summary": "Short-form CTF writeups — TryHackMe boxes and exploitation technique summaries.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -18245,8 +18271,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082164+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "836b32c648746e6227f115666ce6c76c8e357cec0a0362659125a327fca13fbd",
@@ -18385,8 +18411,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962999+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "13d259d9ed0a6e0368903c2ade7b975152fec5dea656c6090396cf17a28beab7",
@@ -18888,8 +18914,8 @@
       "summary": "My TryHackMe, Hack The Box, and PortSwigger Writeups",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -18912,8 +18938,8 @@
       "summary": "The Writeup Files - my investigation reports",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -19081,8 +19107,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991650+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -19274,8 +19300,8 @@
       "summary": "Notas e write-ups de plataformas práticas (TryHackMe, LetsDefend, CyberDefenders)",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -19421,10 +19447,10 @@
       "summary": "Public CTF writeup repository",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-29T02:06:48.451330+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_checked": false
+      "ai_category_checked": false,
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00"
     },
     {
       "id": "f55fe98b9f196eb2c6dba7f0f1b8b25ef59d07a3bedf8ead44efbc32839496f1",
@@ -20846,8 +20872,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:19.991645+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
       "ai_category_checked": false
     },
     {
@@ -21965,8 +21991,8 @@
       "summary": "TryHackMe Writeups, Guides, Walktroughs. Explained in-detail. Penetration Testing, room answers and hacking tips.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:58.494213+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -22215,8 +22241,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082147+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "89658347d1a90f28aa6a1ec14a38ba138bc936768ab0858d0a80ea361bbb80d9",
@@ -23595,8 +23621,8 @@
       "summary": "This repository contains my personal writeups for rooms and machines from the TryHackMe platform.",
       "priority": 70,
       "metadata_checked": true,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00",
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false
     },
@@ -23668,8 +23694,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "9e4bfdc0926c7e9c11e84eed0cf536a328c71721bc604eaf8141e7b9c1460957",
@@ -24170,8 +24196,8 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T04:34:14.278384+00:00",
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:51.211850+00:00",
       "ai_category_checked": false
     },
     {
@@ -24375,7 +24401,7 @@
       "source_id": "github-search",
       "platform": "AI Security",
       "type": "ctf_writeup",
-      "category": "UNCATEGORIZED",
+      "category": "AI-SECURITY",
       "author": "yashodhamadushi03",
       "published_at": "2026-07-24T20:59:49Z",
       "discovered_at": "2026-11-21T20:39:51.856518+00:00",
@@ -24387,9 +24413,11 @@
       "priority": 70,
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
-      "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082144+00:00"
+      "ai_category_checked": true,
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00",
+      "ai_category": "AI-SECURITY",
+      "ai_category_checked_at": "2026-11-29T03:45:57.351872+00:00"
     },
     {
       "id": "0da76ca97a6e6e1a9181b07a27bd86e58348c77634836901f2bbc3dff78151ca",
@@ -24456,8 +24484,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963012+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "5e2f9bab67d127c9ccfca6480e3cf7c4b40164ef4127e16ddc17eec997ede6cb",
@@ -24612,8 +24640,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "b2edeb75826ec42f0531bb93f789a7cef48607faf9eeef175d21ce46f16ce1a8",
@@ -24787,8 +24815,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "53cbf30ad7ddac20fdcc11bd53e571d4ab7737373ee32e8210ee1b7a7be96cda",
@@ -24851,8 +24879,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "cc02570978d2cb197d035828e965abe58fac198b0e2dcf0230f58d95b1db6059",
@@ -25067,8 +25095,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082180+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "1fb2509b8408c080418dc98a0d3943b31a72c364c28e4bcc2ada681bae70fcce",
@@ -25165,8 +25193,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:03.296747+00:00"
     },
     {
       "id": "701c6affae4612e69babaffc029f2ddec3b9c6f3cd7654edf7c2e7cd85c6e2ff",
@@ -25233,8 +25261,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082135+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "a29589210256ea8c028d65cf0255f49478d8782ee6c860a5fe29779a880eed48",
@@ -25389,8 +25417,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962994+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "c0001bc36cb98ccdbfb3e8dc4cb356d37e7d901a64e74ef3b136c265a45809b2",
@@ -25524,8 +25552,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962973+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "03bad4b7567f0e1e24a1c496ee35473928852e83e4ada2702624845c66c6dc37",
@@ -25548,8 +25576,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "67b069d7be97bd36d447bb8622846373b8e0d7c766283f8118e09dca2b59bdd4",
@@ -25632,8 +25660,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "6a880cbfce64574acd1ff06770e4e2583b237b7b2d2db056a0c59ca37d88d064",
@@ -25764,8 +25792,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "2a8034b15955eb4df3439d4586453f79d53565f2b0f5405f8859b4953286045b",
@@ -25812,8 +25840,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "881485a56617572666b86a4c79bef701a8bc90fa262d27c97cf54791486fb80d",
@@ -25896,8 +25924,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:55.244573+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "e5f85a8197e68c1e630f8de4388190b3e18ed1e25b7e82e489d91bea2f4f684e",
@@ -25920,8 +25948,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "b1b61d1a0390e4c54e7805fc50124a7b71cce377e075e0d6d6ead8371e07305d",
@@ -25964,8 +25992,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "9b392c5ec92a0a96f77a1c834d12c8b65fde06df530e6fca5addc2d968287292",
@@ -25988,8 +26016,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "f6bebd2951ac70acb55a366be525c6779a1bfa9e3ec030afe9de09a6037c4d76",
@@ -26036,8 +26064,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "32637c561f835aa5b1d266f8b60f584cdbf69ed446f10b43c4f1751dad614736",
@@ -26084,8 +26112,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "f986a749b92f24c3666ce6442cd6e638c5df8f1628c1d2b2838360a23344a54a",
@@ -26180,8 +26208,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "c127b401e14007831fe1ba98493068cc7b761e39dae66fb8a3c0c1c8c66d527a",
@@ -26228,8 +26256,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T20:20:51.825706+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "956cec5cb3435604d554bf13c9c684a7b78ec2506bcfb372a7e623bb247f9698",
@@ -26316,8 +26344,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082161+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "2f273d885bc896200577ffe3efe1e35f7ea21310b6ba94a8d25fafd008830140",
@@ -26340,8 +26368,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963019+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "9f345665fb84644d3686a69d892e68c007c473e46db355f921cc69a7fdb6b6f3",
@@ -26408,8 +26436,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963009+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "fa1ee65b12cba6fbbc5b65d255b4601994e0f2075271092ddf2c03b5a8f3fd10",
@@ -26478,8 +26506,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963006+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "edcb3be0792104c99eaceaf4cad96d82c0b279edbd2eaf2c4bc5c174e10f3496",
@@ -26502,8 +26530,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963004+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:46:00.433062+00:00"
     },
     {
       "id": "b7d2372ec2fe8a16d0dd0d93770d25caa40793c9c4ba57efc6772c9b5bab3e54",
@@ -26527,8 +26555,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082132+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "009a195bf0ae0543ea3c663c8831389943f4456e86fc408e86d433a6a9b18393",
@@ -26695,8 +26723,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962992+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "745536d7dbdf09b7b1ea594eeaa769a0eb209aa9fcc2a049227996d64cab0386",
@@ -26815,8 +26843,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.963001+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "959f68f5fa764375b761a74a77bfafa1877cc821293d33cdf9bf39b730878ced",
@@ -26839,8 +26867,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962996+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "9a4b300f8fe46fc8ad239e5aa772f67b5f65a058987fdec906ad53410848913e",
@@ -26931,8 +26959,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962989+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "3ddd0103f95d63064eb06a1ced32790ddd4c64acb11111c32474e8808433e5bc",
@@ -27019,8 +27047,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962952+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "0d53aec3fb6d5c0a2dfdf6a5c1f77e103210bb1237f059209a9152853e3a85c9",
@@ -27043,8 +27071,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082128+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "8ed389a31dc83f7d08ee91bc276d945f8a6c00b788a3da367dc62041c129b9ba",
@@ -27067,8 +27095,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962987+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "2adee232f11d0dd5471ca3c4df14ff3134d583cbe18b5414a3473335c898ec9a",
@@ -27091,8 +27119,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962984+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "2e743672e508f7d661489263809e58228a236d1b0554b998cdea481365baca3a",
@@ -27115,8 +27143,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962982+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "c7e660e3bdc7631443836638dcd6ab249222f9c5adda22dd6d82fea2676891d8",
@@ -27160,8 +27188,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962979+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "1a89cd7259d6885d05582a1e2b298b6cb55e1198796bb6c1256db3095c64c194",
@@ -27184,8 +27212,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962970+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "b174703af9842448951fe50ecf3526c4dfc036c554a08d392b6c2186401a707f",
@@ -27208,8 +27236,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082182+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "52a6ba8d93598205363144e3f5bcd6deba978e16ee8f1b47305eaa2801093695",
@@ -27272,8 +27300,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:25.962976+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "f1dd61c848cc67726cc7c0cd939ae99157c5a91d364a7e1e9f2d72684a4e2255",
@@ -27320,8 +27348,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082177+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "476a602442538fece646c3ac03235925bcaf2170109335d69550912ee822e28e",
@@ -27344,8 +27372,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082175+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "c759c86e07e95304a53e250d6368a65c2cd65aadb48b3bed60bb40b9ccbaf436",
@@ -27388,8 +27416,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082173+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "236a6a21a148e7ede7ef0399c4a1b81898ba3fcabcdc673e17095fd694981767",
@@ -27412,8 +27440,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082171+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:57.352107+00:00"
     },
     {
       "id": "137b7f9e62163954e7e2d87d75823f78e5843e931656b2c1d41cc240536fa3f2",
@@ -27441,8 +27469,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082169+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "c146dbbab3f6784bb90b1751a87cdd404b6eb74436c31d03cdb90c015540b3e3",
@@ -27465,8 +27493,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082166+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "124d2d3d59e45ffb083e89a48d96fcaafbbfd30638c295663b72ba087c3cba72",
@@ -27489,8 +27517,8 @@
       "metadata_checked": true,
       "ai_category_model": "gemini-3.5-flash-lite",
       "ai_category_checked": false,
-      "ai_category_attempts": 1,
-      "ai_category_last_attempt_at": "2026-11-28T13:02:23.082156+00:00"
+      "ai_category_attempts": 2,
+      "ai_category_last_attempt_at": "2026-11-29T03:45:54.128303+00:00"
     },
     {
       "id": "043f198314a6200e565cbb358e21fd51bafa743c2d88064c8b39295a4eeb6130",
@@ -30878,7 +30906,7 @@
     "rss_entries": 201,
     "github_repositories": 653,
     "social_links": 0,
-    "new_entries": 12,
+    "new_entries": 1,
     "failures": [
       {
         "source": "X/Twitter",
