@@ -3,7 +3,7 @@
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
 | 2026-11-21T01:50 | [zakyzaa-dev/ctf-writeups<br><sub>My personal CTF write-ups, notes, and exploit scripts from picoCTF and CTFLearn.</sub>](https://github.com/zakyzaa-dev/ctf-writeups) | CTF Learn | UNCATEGORIZED | zakyzaa-dev | GitHub · CTF Learn |
-| 2026-11-13T16:42 | [r1th1k/CTFlearn<br><sub>CTFlearn (Capture The Flag) writeups, code snippets, notes, scripts</sub>](https://github.com/r1th1k/CTFlearn) | CTF Learn | UNCATEGORIZED | r1th1k | GitHub · CTF Learn |
+| 2026-11-13T16:42 | [r1th1k/CTFlearn<br><sub>CTFlearn (Capture The Flag) writeups, code snippets, notes, scripts</sub><br><sub>Tags: rsa</sub>](https://github.com/r1th1k/CTFlearn) | CTF Learn | CRYPTOGRAPHY | r1th1k | GitHub · CTF Learn |
 | 2026-11-06T00:31 | [cerc-undip/CTF-Learn-Writeup<br><sub>Writeup of security — CTFLearn Challenges.</sub>](https://github.com/cerc-undip/CTF-Learn-Writeup) | CTF Learn | UNCATEGORIZED | cerc-undip | GitHub · CTF Learn |
 | 2026-11-05T06:20 | [SanketBaraiya/CTFlearn-Solutions<br><sub>Writeups Of CTFlearn Challenges</sub>](https://github.com/SanketBaraiya/CTFlearn-Solutions) | CTF Learn | UNCATEGORIZED | SanketBaraiya | GitHub · CTF Learn |
 | 2026-10-18T15:24 | [EladBeber/CTFlearn-Writeups<br><sub>Writeups of CTFLearn Challenges , by EdbR - EladBeber</sub>](https://github.com/EladBeber/CTFlearn-Writeups) | CTF Learn | DIGITAL-FORENSICS | EladBeber | GitHub · CTF Learn |

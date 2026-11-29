@@ -29,24 +29,24 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <table>
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
-<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>349</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>352</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>77</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
-<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>71</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
-<tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>62</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
+<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>74</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
+<tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>64</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
 <tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>53</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>53</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
-<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>35</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
-<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>30</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
-<tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>19</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
-<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>8</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
+<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>37</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
+<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>31</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
+<tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>20</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
+<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>10</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
 <tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>6</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
 <tr><td>📱 <strong>Mobile</strong></td><td align="right"><strong>1</strong></td><td><a href="docs/MOBILE.md">View writeups →</a></td></tr>
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 395 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 392 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **37 multi-category collections** also cover: OSINT (17), Digital Forensics (15), Reverse Engineering (13), Binary Exploitation / Pwn (12), Cryptography (12), Web Exploitation (11), Miscellaneous (10), Cloud (4), Network (4), Hardware / IoT (1). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **46 multi-category collections** also cover: OSINT (19), Reverse Engineering (17), Cryptography (16), Web Exploitation (16), Digital Forensics (16), Miscellaneous (13), Binary Exploitation / Pwn (13), Network (6), Cloud (5), Hardware / IoT (2), Mobile (1). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
