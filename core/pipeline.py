@@ -357,7 +357,6 @@ def run_pipeline():
             item["ai_category_checked"] = False
             item["ai_category_attempts"] = max(1, int(item.get("ai_category_attempts", 0)))
     ai_classify_uncategorized(items)
-    ai_summarize(items)
     items.sort(key=lambda x:(x.get("type")=="ctf_writeup",x.get("priority",0),x.get("published_at") or x.get("discovered_at","")),reverse=True)
     failures=cf+rf+gf+sf
     data={"version":3,"updated_at":datetime.now(timezone.utc).isoformat(),"total":len(items),"items":items[:10000],
