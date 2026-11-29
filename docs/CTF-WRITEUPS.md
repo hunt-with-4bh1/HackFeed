@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 218 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 21 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 221 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 20 entries
 - [CTFtime](platforms/ctftime.md) — 94 entries
 - [Cryptography](platforms/cryptography.md) — 32 entries
 - [DEV.to](platforms/dev.to.md) — 19 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 43 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 44 entries
 - [Hack The Box](platforms/hack-the-box.md) — 115 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 18 entries
-- [Medium](platforms/medium.md) — 70 entries
+- [Medium](platforms/medium.md) — 71 entries
 - [OSINT](platforms/osint.md) — 25 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 130 entries
+- [TryHackMe](platforms/tryhackme.md) — 133 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 49 entries
 - [picoCTF](platforms/picoctf.md) — 62 entries
 
@@ -306,6 +306,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Thu, 19 Nov 2026 | [Pwning “under the web”<br><sub>Hi everyone, and welcome to my first blog post! I&#x2019;ve been wanting to start sharing my writeups for a while now, and today is finally the&#x2026; Continue reading on Medium »</sub>](https://medium.com/@isl.aoudia/pwning-under-the-web-f1131eac17f9?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Islam Aoudia | Medium · CTF |
 | Thu, 19 Nov 2026 | [Dina: 1.1 – Walkthrough<br><sub>Tags: CTF, Penetration Testing, Cybersecurity, Vulnhub, Linux Continue reading on Medium »</sub>](https://medium.com/@jamilulx01/dina-1-1-walkthrough-8447c0f4a7e1?source=rss------ctf-5) | Medium | MISC | Jamilulx | Medium · CTF |
 | Thu, 19 Nov 2026 | [Javascript — Obfuscation 3<br><sub>Platform: root-me.org Continue reading on Medium »</sub>](https://medium.com/@mohitrelekar8j/javascript-obfuscation-3-59bbfd4e6c1b?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohitrelekar | Medium · CTF |
+| Sun, 29 Nov 2026 | [TryHackMe RootMe Walkthrough: File Upload Vulnerability, Reverse Shell and SUID Privilege…<br><sub>Introduction Continue reading on Medium »</sub>](https://medium.com/@deepabelvat/tryhackme-rootme-walkthrough-file-upload-vulnerability-reverse-shell-and-suid-privilege-dea878ef0d4e?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | sai_prasad_belvat | Medium · CTF |
 | Sun, 29 Nov 2026 | [“DoYouEven%sCTF” crackme<br><sub>TryHackMe \| Compiled Continue reading on Medium »</sub>](https://medium.com/@tddetrick826/doyoueven-sctf-crackme-e9c33e78f4ad?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | Tyler Detrick | Medium · CTF |
 | Sun, 22 Nov 2026 | [GateKeeper Reverse engineering challenge on Picoctf<br><sub>hello wizards i&apos;m back and today we are going to solve gatekeeper picoctf RE medium challenge. Continue reading on Medium »</sub>](https://kerowael.medium.com/gatekeeper-reverse-engineering-challenge-on-picoctf-4f4041e3e905?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | kero_wael | Medium · CTF |
 | Sun, 22 Nov 2026 | [MemLabs Lab 0 Walkthrough: Windows Memory Forensics with Volatility 3<br><sub>Solving &#x201c;Never Too Late Mister&#x201d; on Kali Linux: carving UTF-16LE console buffers, XOR decoding, and NTLM cracking Continue reading on Medium »</sub>](https://medium.com/@aishikmitra356/memlabs-lab-0-walkthrough-windows-memory-forensics-with-volatility-3-213e3739eddb?source=rss------ctf-5) | Medium | CRYPTOGRAPHY | Aishikmitra | Medium · CTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [I Got Gaslit by a Fake Linux Capability for an Hour and Then Escaped a Docker Container Anyway<br><sub>IngeHack MiniCTF: From a Decoy Linux Capability to Docker Container Escape Continue reading on Medium »</sub>](https://medium.com/@if.benyelles/i-got-gaslit-by-a-fake-linux-capability-for-an-hour-and-then-escaped-a-docker-container-anyway-7ec201dc9ff2?source=rss------ctf-5) | Medium | CLOUD | If Benyelles | Medium · CTF |
 | Sat, 28 Nov 2026 | [Advent of December<br><sub>Yo, December&#x2019;s here, the cold&#x2019;s on the block, Advent of Code ticking like a clock. Continue reading on Medium »</sub>](https://medium.com/@8batamladen8/advent-of-december-8e140b250672?source=rss------ctf-5) | Medium | UNCATEGORIZED | Batamladen | Medium · CTF |
 | Sat, 28 Nov 2026 | [Advent of December<br><sub>Read Blog Post</sub>](https://dev.to/bata_mladen/advent-of-december-5faa) | DEV.to | AI-SECURITY | BataMladen | DEV.to · CTF |
-| Sat, 28 Nov 2026 | [TryHackMe Overheard at Breakfast: Complete OSINT Walkthrough \| Th3BlackHol3<br><sub>Continue reading on Medium »</sub>](https://th3blackhol3.medium.com/tryhackme-overheard-at-breakfast-complete-osint-walkthrough-th3blackhol3-3f02e9e601cd?source=rss------ctf-5) | Medium | OSINT | Th3BlackHol3 | Medium · CTF |
