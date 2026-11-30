@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 229 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 22 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 239 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 20 entries
 - [CTFtime](platforms/ctftime.md) — 94 entries
-- [Cryptography](platforms/cryptography.md) — 33 entries
-- [DEV.to](platforms/dev.to.md) — 20 entries
+- [Cryptography](platforms/cryptography.md) — 34 entries
+- [DEV.to](platforms/dev.to.md) — 22 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 44 entries
-- [Hack The Box](platforms/hack-the-box.md) — 115 entries
-- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 18 entries
-- [Medium](platforms/medium.md) — 75 entries
+- [Hack The Box](platforms/hack-the-box.md) — 114 entries
+- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 27 entries
+- [Medium](platforms/medium.md) — 79 entries
 - [OSINT](platforms/osint.md) — 27 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 135 entries
+- [TryHackMe](platforms/tryhackme.md) — 137 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
-- [picoCTF](platforms/picoctf.md) — 62 entries
+- [picoCTF](platforms/picoctf.md) — 63 entries
 
 ## Latest CTF writeups
 
@@ -236,6 +236,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 17 Oct 2026 | [HackTheBox: Odori Writeup<br><sub>Summary Odori ships as an offline forensics box: the only live services are SSH and Samba, and an anonymously readable backup share just points to a BitLocker-encrypted VMDK handed out with the machine. Cracking the BitLocker password with </sub>](https://dev.to/exploitnotes/hackthebox-odori-writeup-4jei) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
 | Sat, 08 Aug 2026 | [HTB: Lame — Writeup<br><sub>Target : Lame OS : Linux Difficulty : Easy Overview Lame is a classic Hack The Box machine built around legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The pathway to initial access and root is str</sub>](https://dev.to/r4ybr/htb-lame-writeup-2m7) | Hack The Box | CRYPTOGRAPHY | 0xAp0ll0 | DEV.to · Hack The Box |
 | Sat, 07 Nov 2026 | [PicoCTF — Quizploit (Binary Exploitation) Challenge<br><sub>1. This challenge involve&#x2019;s the two file &#x2018;vuln&#x2019; which is the binary executable and other is the &#x2018;vuln.c&#x2019; file. Continue reading on Medium »</sub>](https://medium.com/@bhondavenilesh95/picoctf-quizploit-binary-exploitation-challenge-b967a62f01c0?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | ni0x | Medium · picoCTF |
+| Mon, 30 Nov 2026 | [CyLab Writeup: ASCII FTW<br><sub>Welcome back, hackers! This is another gentle reverse engineering challenge. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ascii-ftw-256ab364cb6e?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 28 Sep 2026 | [Layover Machine \| HackTheBox<br><sub>1. Environment &amp; Tooling This box is unusual: the entry point is a remote Linux desktop (accessed via RDP), not a direct shell. That means every command in Phases 3–13 below is typed inside the RDP session , not on your local attacking </sub>](https://dev.to/andres__/layover-machine-hackthebox-fpk) | Hack The Box | WEB-EXPLOITATION | Andrés | DEV.to · Hack The Box |
 | Mon, 23 Nov 2026 | [Security Assessment: BlackField (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: BlackField Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BlackField hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Pen</sub>](https://dev.to/araizcorp/security-assessment-blackfield-hack-the-box-penetration-testing-report-4o89) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Mon, 23 Nov 2026 | [Security Assessment: BitLab (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: BitLab Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BitLab hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-bitlab-hack-the-box-penetration-testing-report-5aja) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
@@ -306,6 +307,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Thu, 19 Nov 2026 | [Pwning “under the web”<br><sub>Hi everyone, and welcome to my first blog post! I&#x2019;ve been wanting to start sharing my writeups for a while now, and today is finally the&#x2026; Continue reading on Medium »</sub>](https://medium.com/@isl.aoudia/pwning-under-the-web-f1131eac17f9?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Islam Aoudia | Medium · CTF |
 | Thu, 19 Nov 2026 | [Dina: 1.1 – Walkthrough<br><sub>Tags: CTF, Penetration Testing, Cybersecurity, Vulnhub, Linux Continue reading on Medium »</sub>](https://medium.com/@jamilulx01/dina-1-1-walkthrough-8447c0f4a7e1?source=rss------ctf-5) | Medium | MISC | Jamilulx | Medium · CTF |
 | Thu, 19 Nov 2026 | [Javascript — Obfuscation 3<br><sub>Platform: root-me.org Continue reading on Medium »</sub>](https://medium.com/@mohitrelekar8j/javascript-obfuscation-3-59bbfd4e6c1b?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohitrelekar | Medium · CTF |
+| Sun, 29 Nov 2026 | [[OSINT] Overheard at Breakfast<br><sub>Qu&#x2019;est-ce qu&#x2019;on va apprendre dans ce challenge&#xa0;? Continue reading on Medium »</sub>](https://medium.com/@demilsonmontilva/osint-overheard-at-breakfast-91bdf39fd55f?source=rss------ctf-5) | Medium | OSINT | Demilsonmontilva | Medium · CTF |
 | Sun, 29 Nov 2026 | [How to recognize Base64, hex, ROT13 and JWT at a glance (CTF beginner cheat sheet)<br><sub>On your first CTFs, half of the "crypto" challenges are not crypto at all: they are encodings. The trick is to recognize them in a few seconds instead of throwing every decoder at the string. Here is the four-question method I use. 1. Which</sub>](https://dev.to/edouard_g/how-to-recognize-base64-hex-rot13-and-jwt-at-a-glance-ctf-beginner-cheat-sheet-1jfk) | DEV.to | WEB-EXPLOITATION | Edouard | DEV.to · CTF |
 | Sun, 29 Nov 2026 | [An Interesting Blind SQL Injection Challenge I Encountered<br><sub>A few days ago, I completed a cybersecurity course, and one of its SQL injection challenges caught my attention. Today, I&#x2019;d like to share&#x2026; Continue reading on Medium »</sub>](https://medium.com/@teymuri_dev/an-interesting-blind-sql-injection-challenge-i-encountered-d3f2f710be19?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Alireza Teymuri | Medium · CTF |
 | Sun, 29 Nov 2026 | [The SEINT‘s OSINT quizzes write-ups — 2024 edition — Part 1<br><sub>This is the write-up of the entire 2024 edition of SEINT yearly Quizzes &#x2014; Part 1 (steps 01&#x2013;05) Continue reading on Medium »</sub>](https://medium.com/@w.tinasky/the-seint-s-osint-quizzes-write-ups-2024-edition-part-1-08b4ecf08d44?source=rss------ctf-5) | Medium | OSINT | Wanda Tinasky | Medium · CTF |
@@ -324,5 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [TryHackMe Hacker Holidays 2026 Walkthrough: Day 1 — The Concierge Knows Too Much<br><sub>Exploiting implicit trust and weak identity verification in an AI hotel concierge chatbot Continue reading on Medium »</sub>](https://medium.com/@tddetrick826/tryhackme-hacker-holidays-2026-walkthrough-day-1-the-concierge-knows-too-much-d4bb2ef1882e?source=rss------ctf-5) | Medium | OSINT | Tyler Detrick | Medium · CTF |
 | Sat, 28 Nov 2026 | [Tcpdump: The Basics — TryHackMe<br><sub>We are learning more about the basics of tcpdump. I have used some of these tools in the past when I was attending the College of DuPage&#x2026; Continue reading on Medium »</sub>](https://medium.com/@computerfreako2/tcpdump-the-basics-tryhackme-b6749cd94dac?source=rss------ctf-5) | Medium | NETWORK | The Computer Freak | Medium · CTF |
 | Sat, 28 Nov 2026 | [Why putting a secret in a system prompt never works<br><sub>A shop chatbot has a rule in its system prompt: never reveal the discount code. The code is right there in the same prompt. How long does it stay secret once a user starts asking? Usually not long, and the reason is structural. One stream o</sub>](https://dev.to/rockyyy/why-putting-a-secret-in-a-system-prompt-never-works-4kh2) | DEV.to | AI-SECURITY | Rocky | DEV.to · CTF |
-| Sat, 28 Nov 2026 | [ISRO — Hacklido RootQuest CTF Walkthrough \| From Reconnaissance to Root Access<br><sub>Exploring steganography, hidden archives, file inclusion, database misconfigurations and Linux privilege escalation. Continue reading on Medium »</sub>](https://medium.com/@khushalgurav128/isro-hacklido-rootquest-ctf-walkthrough-from-reconnaissance-to-root-access-577ec71eadb4?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Khushalgurav | Medium · CTF |
-| Sat, 28 Nov 2026 | [I Found a VM Inside a Binary, Then It Made Me Decrypt It 99 Times<br><sub>IngeHack MiniCTF: Reverse Engineering a Custom Bytecode VM Continue reading on Medium »</sub>](https://medium.com/@if.benyelles/i-found-a-vm-inside-a-binary-then-it-made-me-decrypt-it-99-times-0a3006023595?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | If Benyelles | Medium · CTF |

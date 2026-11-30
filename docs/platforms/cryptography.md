@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-11-30T11:28 | [f4rkh4d/hackerdom-writeups<br><sub>Hackerdom 2019–2020 CTF writeups & flags (Exam, Cryptography, Assembler, Reverse, Network, Hashes, Steganography) — https://hackerdom.farkhad.dev/</sub>](https://github.com/f4rkh4d/hackerdom-writeups) | Cryptography | DIGITAL-FORENSICS | f4rkh4d | GitHub · Cryptography |
 | 2026-11-29T17:01 | [rishitsaiya/CTFlearn-Writeups<br><sub>CTFlearn writeups of all the challenges I have solved. It covers all the domains including Cryptography, Forensics, Reversing, Pwning and other Misc problems.</sub>](https://github.com/rishitsaiya/CTFlearn-Writeups) | Cryptography | WEB-EXPLOITATION | rishitsaiya | GitHub · Cryptography |
 | 2026-11-07T11:52 | [leyla-sygrlu/TryHackMe-Writeups<br><sub>A comprehensive collection of my TryHackMe CTF write-ups, cryptographic analysis, and security vulnerability exploitation.</sub>](https://github.com/leyla-sygrlu/TryHackMe-Writeups) | Cryptography | CRYPTOGRAPHY | leyla-sygrlu | GitHub · Cryptography |
 | 2026-10-12T11:27 | [Dasshopen/cyber-notes-and-writeups<br><sub>Cybersecurity study notes and CTF write-ups covering web security, cryptography, forensics and Windows fundamentals.</sub>](https://github.com/Dasshopen/cyber-notes-and-writeups) | Cryptography | WEB-EXPLOITATION | Dasshopen | GitHub · Cryptography |
