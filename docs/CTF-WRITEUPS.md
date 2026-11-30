@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 226 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 21 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 229 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 22 entries
 - [CTFtime](platforms/ctftime.md) — 94 entries
 - [Cryptography](platforms/cryptography.md) — 33 entries
-- [DEV.to](platforms/dev.to.md) — 19 entries
+- [DEV.to](platforms/dev.to.md) — 20 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 44 entries
-- [Hack The Box](platforms/hack-the-box.md) — 114 entries
+- [Hack The Box](platforms/hack-the-box.md) — 115 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 18 entries
 - [Medium](platforms/medium.md) — 75 entries
 - [OSINT](platforms/osint.md) — 27 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 134 entries
+- [TryHackMe](platforms/tryhackme.md) — 135 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 62 entries
 
@@ -306,6 +306,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Thu, 19 Nov 2026 | [Pwning “under the web”<br><sub>Hi everyone, and welcome to my first blog post! I&#x2019;ve been wanting to start sharing my writeups for a while now, and today is finally the&#x2026; Continue reading on Medium »</sub>](https://medium.com/@isl.aoudia/pwning-under-the-web-f1131eac17f9?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Islam Aoudia | Medium · CTF |
 | Thu, 19 Nov 2026 | [Dina: 1.1 – Walkthrough<br><sub>Tags: CTF, Penetration Testing, Cybersecurity, Vulnhub, Linux Continue reading on Medium »</sub>](https://medium.com/@jamilulx01/dina-1-1-walkthrough-8447c0f4a7e1?source=rss------ctf-5) | Medium | MISC | Jamilulx | Medium · CTF |
 | Thu, 19 Nov 2026 | [Javascript — Obfuscation 3<br><sub>Platform: root-me.org Continue reading on Medium »</sub>](https://medium.com/@mohitrelekar8j/javascript-obfuscation-3-59bbfd4e6c1b?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohitrelekar | Medium · CTF |
+| Sun, 29 Nov 2026 | [How to recognize Base64, hex, ROT13 and JWT at a glance (CTF beginner cheat sheet)<br><sub>On your first CTFs, half of the "crypto" challenges are not crypto at all: they are encodings. The trick is to recognize them in a few seconds instead of throwing every decoder at the string. Here is the four-question method I use. 1. Which</sub>](https://dev.to/edouard_g/how-to-recognize-base64-hex-rot13-and-jwt-at-a-glance-ctf-beginner-cheat-sheet-1jfk) | DEV.to | WEB-EXPLOITATION | Edouard | DEV.to · CTF |
 | Sun, 29 Nov 2026 | [An Interesting Blind SQL Injection Challenge I Encountered<br><sub>A few days ago, I completed a cybersecurity course, and one of its SQL injection challenges caught my attention. Today, I&#x2019;d like to share&#x2026; Continue reading on Medium »</sub>](https://medium.com/@teymuri_dev/an-interesting-blind-sql-injection-challenge-i-encountered-d3f2f710be19?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Alireza Teymuri | Medium · CTF |
 | Sun, 29 Nov 2026 | [The SEINT‘s OSINT quizzes write-ups — 2024 edition — Part 1<br><sub>This is the write-up of the entire 2024 edition of SEINT yearly Quizzes &#x2014; Part 1 (steps 01&#x2013;05) Continue reading on Medium »</sub>](https://medium.com/@w.tinasky/the-seint-s-osint-quizzes-write-ups-2024-edition-part-1-08b4ecf08d44?source=rss------ctf-5) | Medium | OSINT | Wanda Tinasky | Medium · CTF |
 | Sun, 29 Nov 2026 | [Super Fast Server: How a Broken RSA Signature Check Let Me Run My Own Code<br><sub>Intigriti November 2026 CTF &#x2014; Super Fast Server Continue reading on Medium »</sub><br><sub>Covers: Cryptography (rsa), Reverse Engineering (reverse (topics/tag))</sub>](https://medium.com/@mohamedatefsarhan123/super-fast-server-how-a-broken-rsa-signature-check-let-me-run-my-own-code-d06bd96ba7d2?source=rss------ctf-5) | Medium | UNCATEGORIZED | 0xlight | Medium · CTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [Why putting a secret in a system prompt never works<br><sub>A shop chatbot has a rule in its system prompt: never reveal the discount code. The code is right there in the same prompt. How long does it stay secret once a user starts asking? Usually not long, and the reason is structural. One stream o</sub>](https://dev.to/rockyyy/why-putting-a-secret-in-a-system-prompt-never-works-4kh2) | DEV.to | AI-SECURITY | Rocky | DEV.to · CTF |
 | Sat, 28 Nov 2026 | [ISRO — Hacklido RootQuest CTF Walkthrough \| From Reconnaissance to Root Access<br><sub>Exploring steganography, hidden archives, file inclusion, database misconfigurations and Linux privilege escalation. Continue reading on Medium »</sub>](https://medium.com/@khushalgurav128/isro-hacklido-rootquest-ctf-walkthrough-from-reconnaissance-to-root-access-577ec71eadb4?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Khushalgurav | Medium · CTF |
 | Sat, 28 Nov 2026 | [I Found a VM Inside a Binary, Then It Made Me Decrypt It 99 Times<br><sub>IngeHack MiniCTF: Reverse Engineering a Custom Bytecode VM Continue reading on Medium »</sub>](https://medium.com/@if.benyelles/i-found-a-vm-inside-a-binary-then-it-made-me-decrypt-it-99-times-0a3006023595?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | If Benyelles | Medium · CTF |
-| Sat, 28 Nov 2026 | [CTF 103 MISC & OSINT WRITEUPS<br><sub>Hello! I&#x2019;m Rayen Akriche, Co-President of CTF103 and the author of these challenges. Continue reading on Medium »</sub>](https://medium.com/@akricherayen/ctf-103-misc-osint-writeups-bf49e6a42b93?source=rss------ctf-5) | Medium | OSINT | rayenakriche | Medium · CTF |
