@@ -29,24 +29,24 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <table>
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
-<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>370</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>83</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>382</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>88</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
 <tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>75</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
 <tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>66</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
-<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>60</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
-<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>56</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>63</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
+<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>59</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>41</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
 <tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>35</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>24</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
-<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>15</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
-<tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>6</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
+<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>16</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
+<tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>7</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
 <tr><td>📱 <strong>Mobile</strong></td><td align="right"><strong>4</strong></td><td><a href="docs/MOBILE.md">View writeups →</a></td></tr>
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 368 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 375 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **77 multi-category collections** also cover: Digital Forensics (33), Web Exploitation (32), Cryptography (31), OSINT (28), Reverse Engineering (26), Miscellaneous (26), Binary Exploitation / Pwn (22), Network (14), Cloud (8), AI Security (3), Hardware / IoT (3), Mobile (2). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **93 multi-category collections** also cover: Digital Forensics (44), Web Exploitation (42), Cryptography (41), OSINT (33), Miscellaneous (32), Reverse Engineering (31), Binary Exploitation / Pwn (25), Network (20), Cloud (10), AI Security (4), Mobile (3), Hardware / IoT (3). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->

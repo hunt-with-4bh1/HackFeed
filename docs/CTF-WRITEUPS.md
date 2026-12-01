@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 239 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 20 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 259 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 18 entries
 - [CTFtime](platforms/ctftime.md) — 94 entries
 - [Cryptography](platforms/cryptography.md) — 34 entries
 - [DEV.to](platforms/dev.to.md) — 22 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 44 entries
-- [Hack The Box](platforms/hack-the-box.md) — 114 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 45 entries
+- [Hack The Box](platforms/hack-the-box.md) — 115 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 27 entries
-- [Medium](platforms/medium.md) — 79 entries
+- [Medium](platforms/medium.md) — 88 entries
 - [OSINT](platforms/osint.md) — 27 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 137 entries
+- [TryHackMe](platforms/tryhackme.md) — 138 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
-- [picoCTF](platforms/picoctf.md) — 63 entries
+- [picoCTF](platforms/picoctf.md) — 65 entries
 
 ## Latest CTF writeups
 
@@ -236,6 +236,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 17 Oct 2026 | [HackTheBox: Odori Writeup<br><sub>Summary Odori ships as an offline forensics box: the only live services are SSH and Samba, and an anonymously readable backup share just points to a BitLocker-encrypted VMDK handed out with the machine. Cracking the BitLocker password with </sub>](https://dev.to/exploitnotes/hackthebox-odori-writeup-4jei) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
 | Sat, 08 Aug 2026 | [HTB: Lame — Writeup<br><sub>Target : Lame OS : Linux Difficulty : Easy Overview Lame is a classic Hack The Box machine built around legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The pathway to initial access and root is str</sub>](https://dev.to/r4ybr/htb-lame-writeup-2m7) | Hack The Box | CRYPTOGRAPHY | 0xAp0ll0 | DEV.to · Hack The Box |
 | Sat, 07 Nov 2026 | [PicoCTF — Quizploit (Binary Exploitation) Challenge<br><sub>1. This challenge involve&#x2019;s the two file &#x2018;vuln&#x2019; which is the binary executable and other is the &#x2018;vuln.c&#x2019; file. Continue reading on Medium »</sub>](https://medium.com/@bhondavenilesh95/picoctf-quizploit-binary-exploitation-challenge-b967a62f01c0?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | ni0x | Medium · picoCTF |
+| Mon, 30 Nov 2026 | [CylabAcademy/picoCTF “Disko 1–4” Write-Up<br><sub>Category: Forensics Continue reading on Medium »</sub>](https://medium.com/@rhafafarell5/cylabacademy-picoctf-disko-1-4-write-up-69670f8a3eee?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | Rhafafarell | Medium · picoCTF |
 | Mon, 30 Nov 2026 | [CyLab Writeup: ASCII FTW<br><sub>Welcome back, hackers! This is another gentle reverse engineering challenge. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ascii-ftw-256ab364cb6e?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 28 Sep 2026 | [Layover Machine \| HackTheBox<br><sub>1. Environment &amp; Tooling This box is unusual: the entry point is a remote Linux desktop (accessed via RDP), not a direct shell. That means every command in Phases 3–13 below is typed inside the RDP session , not on your local attacking </sub>](https://dev.to/andres__/layover-machine-hackthebox-fpk) | Hack The Box | WEB-EXPLOITATION | Andrés | DEV.to · Hack The Box |
 | Mon, 23 Nov 2026 | [Security Assessment: BlackField (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: BlackField Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BlackField hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Pen</sub>](https://dev.to/araizcorp/security-assessment-blackfield-hack-the-box-penetration-testing-report-4o89) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sun, 22 Nov 2026 | [Steganography: Hiding Data in Plain Sight, and Finding It<br><sub>Steganography hides the existence of a message, not its contents. That is the difference from encryption: encrypted data looks like&#x2026; Continue reading on Medium »</sub>](https://medium.com/@mrblockednet183/steganography-hiding-data-in-plain-sight-and-finding-it-a5fd99f36f0f?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Waqas Akram | Medium · CTF |
 | Sat, 28 Nov 2026 | [TryHackMe Hacker Holidays 2026 Walkthrough: Day 1 — The Concierge Knows Too Much<br><sub>Exploiting implicit trust and weak identity verification in an AI hotel concierge chatbot Continue reading on Medium »</sub>](https://medium.com/@tddetrick826/tryhackme-hacker-holidays-2026-walkthrough-day-1-the-concierge-knows-too-much-d4bb2ef1882e?source=rss------ctf-5) | Medium | OSINT | Tyler Detrick | Medium · CTF |
 | Sat, 28 Nov 2026 | [Tcpdump: The Basics — TryHackMe<br><sub>We are learning more about the basics of tcpdump. I have used some of these tools in the past when I was attending the College of DuPage&#x2026; Continue reading on Medium »</sub>](https://medium.com/@computerfreako2/tcpdump-the-basics-tryhackme-b6749cd94dac?source=rss------ctf-5) | Medium | NETWORK | The Computer Freak | Medium · CTF |
-| Sat, 28 Nov 2026 | [Why putting a secret in a system prompt never works<br><sub>A shop chatbot has a rule in its system prompt: never reveal the discount code. The code is right there in the same prompt. How long does it stay secret once a user starts asking? Usually not long, and the reason is structural. One stream o</sub>](https://dev.to/rockyyy/why-putting-a-secret-in-a-system-prompt-never-works-4kh2) | DEV.to | AI-SECURITY | Rocky | DEV.to · CTF |
