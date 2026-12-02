@@ -29,24 +29,24 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <table>
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
-<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>391</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>95</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
-<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>75</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
+<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>402</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>99</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>76</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
+<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>68</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
 <tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>67</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
-<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>66</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
-<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>59</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>44</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
-<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>35</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
+<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>64</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>49</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
+<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>36</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>25</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
-<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>16</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
-<tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>7</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
-<tr><td>📱 <strong>Mobile</strong></td><td align="right"><strong>4</strong></td><td><a href="docs/MOBILE.md">View writeups →</a></td></tr>
+<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>19</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
+<tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>8</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
+<tr><td>📱 <strong>Mobile</strong></td><td align="right"><strong>6</strong></td><td><a href="docs/MOBILE.md">View writeups →</a></td></tr>
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 390 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 411 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **104 multi-category collections** also cover: Web Exploitation (48), Digital Forensics (48), Cryptography (46), OSINT (41), Miscellaneous (37), Reverse Engineering (34), Binary Exploitation / Pwn (28), Network (22), Cloud (10), AI Security (5), Mobile (5), Hardware / IoT (3). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **120 multi-category collections** also cover: Web Exploitation (56), Digital Forensics (55), Cryptography (53), OSINT (47), Miscellaneous (45), Reverse Engineering (38), Binary Exploitation / Pwn (31), Network (26), Cloud (11), Mobile (6), AI Security (5), Hardware / IoT (3). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
@@ -67,6 +67,7 @@ New public writeup links are collected automatically. Open the original source f
 <!-- HACKFEED:START -->
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
@@ -166,7 +167,6 @@ New public writeup links are collected automatically. Open the original source f
 | 2026-11-14T14:45 | [HTB: Nimbus<br><sub>Nimbus is a Linux box hosting a job scheduler website backed by an emulated AWS environment. I’ll abuse a server-side request forgery in the job submission form, bypassing a string block list with a decimal IP address to reach the instance </sub>](https://0xdf.gitlab.io/2026/11/14/htb-nimbus.html) | 0xdf | DIGITAL-FORENSICS |  | 0xdf · CTF Writeups |
 | 2026-11-07T14:45 | [HTB: Garfield<br><sub>Garfield is an assume breach Active Directory box with a read-only domain controller hidden on an internal network behind the main DC. I’ll find I can write the logon script path for other users as well as files in the SYSVOL scripts folder</sub>](https://0xdf.gitlab.io/2026/11/07/htb-garfield.html) | 0xdf | NETWORK |  | 0xdf · CTF Writeups |
 | 2026-10-31T14:45 | [HTB: MakeSense<br><sub>MakeSense starts with a WordPress site for a web agency, with a voice call widget that transcribes recordings in the browser. I’ll find an audio file in a listable uploads directory where a user reads their password aloud, and use it to log</sub>](https://0xdf.gitlab.io/2026/10/31/htb-makesense.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
-| 2026-10-24T14:45 | [HTB: Checkpoint<br><sub>Checkpoint is an assume breach Active Directory box where the starting account has unusual rights over the AD Recycle Bin. I’ll restore a deleted user who still has the default password, and use their write access to a share to plant a mali</sub>](https://0xdf.gitlab.io/2026/10/24/htb-checkpoint.html) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 
 ### Other security research
 

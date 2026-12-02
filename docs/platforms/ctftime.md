@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |

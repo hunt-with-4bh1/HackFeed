@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-02T11:01 | [mootez-1337/ssl-ctf-writeups<br><sub>Write-ups and attempt notes for SSL CTF (reverse, pwn, crypto, forensics, web)</sub>](https://github.com/mootez-1337/ssl-ctf-writeups) | Digital Forensics | BINARY-EXPLOITATION | mootez-1337 | GitHub · Digital Forensics |
 | 2026-12-01T01:45 | [del-usi0x/security-writeups<br><sub>SOC / Blue Team writeups: phishing triage, web, forensics, network and CTF challenges, each with a detection and defense section.</sub>](https://github.com/del-usi0x/security-writeups) | Digital Forensics | UNCATEGORIZED | del-usi0x | GitHub · Digital Forensics |
 | 2026-11-29T16:12 | [VietUniverse/init-ctf-2026-writeups<br><sub>Write-up 26 challenge InIt CTF 2026 (OSINT, Crypto, Forensics, Misc, Web) + toan bo handout</sub><br><sub>📚 Collection · Covers: Miscellaneous (misc, misc (folder)), OSINT (osint, osint (folder)), Cryptography (crypto (folder)), Digital Forensics (forensics (folder)), Web Exploitation (web (folder)) · Tags: osint</sub>](https://github.com/VietUniverse/init-ctf-2026-writeups) | Digital Forensics | UNCATEGORIZED | VietUniverse | GitHub · Digital Forensics |
 | 2026-11-29T10:04 | [abderrahmenaissaoui/LocalCTF-Wonderland-Forensics-Writeups<br><sub>Public CTF writeup repository</sub>](https://github.com/abderrahmenaissaoui/LocalCTF-Wonderland-Forensics-Writeups) | Digital Forensics | UNCATEGORIZED | abderrahmenaissaoui | GitHub · Digital Forensics |
