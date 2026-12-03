@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 289 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 22 entries
-- [CTFtime](platforms/ctftime.md) — 95 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 304 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 23 entries
+- [CTFtime](platforms/ctftime.md) — 96 entries
 - [Cryptography](platforms/cryptography.md) — 35 entries
 - [DEV.to](platforms/dev.to.md) — 23 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
 - [Hack The Box](platforms/hack-the-box.md) — 121 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 36 entries
-- [Medium](platforms/medium.md) — 106 entries
+- [Medium](platforms/medium.md) — 116 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 157 entries
+- [TryHackMe](platforms/tryhackme.md) — 167 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 69 entries
 
@@ -26,6 +26,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
@@ -286,6 +287,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 25 Nov 2026 | [Basic Malware RE \| TryHackMe \| Writeup<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://siapaheker.medium.com/basic-malware-re-tryhackme-writeup-56828a37eb85?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | SiapaHeker | Medium · CTF |
 | Wed, 04 Nov 2026 | [How Competitive Learning Can Make Cybersecurity Practice More Engaging.<br><sub>Cybersecurity is easy to study and hard to practice. Reading about SQL injection, privilege escalation, or reverse engineering can feel abstract—but turning those concepts into timed challenges, scoreboards, and team competitions gives lear</sub>](https://dev.to/strombreaker/how-competitive-learning-can-make-cybersecurity-practice-more-engaging-49il) | DEV.to | WEB-EXPLOITATION | Aashif M | DEV.to · CTF |
 | Wed, 04 Nov 2026 | [HTB - Monteverde Writeup - no Metasploit<br><sub>Summary An anonymous SMB connection via nxc exposed a list of usernames. One of these accounts had a password identical to its username, allowing access to view shares using that account. An azure.xml file was found on users$ revealing cred</sub>](https://dev.to/nekohige/htb-monteverde-writeup-no-metasploit-2cc) | DEV.to | CRYPTOGRAPHY | nekohige | DEV.to · CTF |
+| Wed, 02 Dec 2026 | [TryHackMe: Relevant — Windows Penetration Testing Walkthrough<br><sub>OS: Windows \| Difficulty: Medium Continue reading on Medium »</sub>](https://medium.com/@hunterXX/tryhackme-relevant-windows-penetration-testing-walkthrough-3844ca88f33c?source=rss------ctf-5) | Medium | UNCATEGORIZED | Muhammediisa | Medium · CTF |
+| Wed, 02 Dec 2026 | [[OFFSEC] ICMP — Lab Writeup<br><sub>This lab is available under the Play category on OffSec&#x2019;s Proving Grounds platform. Credit goes to Fortunato Lodari for creating this lab. Continue reading on Medium »</sub>](https://medium.com/@iaw0ken/offsec-icmp-lab-writeup-c494ef35db63?source=rss------ctf-5) | Medium | UNCATEGORIZED | aw0ken | Medium · CTF |
 | Wed, 02 Dec 2026 | [Advent of Cyber 2026 — Day 1: Who’s Home? \| TryHackMe Writeup<br><sub>Investigating suspicious user accounts, analysing Windows event logs and finding an uninvited guest in Wareville. Continue reading on Medium »</sub>](https://medium.com/@siyam.exe/advent-of-cyber-2026-day-1-whos-home-tryhackme-writeup-4f74de617415?source=rss------ctf-5) | Medium | UNCATEGORIZED | Siyam | Medium · CTF |
 | Wed, 02 Dec 2026 | [How to Run a CTF Platform and Per-Team Docker Instances on a Single Server<br><sub>A practical guide to deploying rCTF v2, a Docker instancer, an admin bot and Konata on one machine, with the mistakes we made so you don&#x2019;t&#x2026; Continue reading on Medium »</sub>](https://medium.com/@khalouaoui.firas.tn/how-to-run-a-ctf-platform-and-per-team-docker-instances-on-a-single-server-3236850240c1?source=rss------ctf-5) | Medium | CLOUD | khalouaoui firas | Medium · CTF |
 | Wed, 02 Dec 2026 | [Advent of Cyber 2026: Snow Trail \| TryHackMe Writeup<br><sub>Getting back into CTFs with Snow Trail, the warm-up mission for TryHackMe&#x2019;s Advent of Cyber 2026. Continue reading on Medium »</sub>](https://medium.com/@siyam.exe/advent-of-cyber-2026-snow-trail-tryhackme-writeup-ec260656c3cf?source=rss------ctf-5) | Medium | UNCATEGORIZED | Siyam | Medium · CTF |
@@ -323,6 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 01 Dec 2026 | [Dark project challenge on cyber talents<br><sub>Hi and welcome to another web exploitation challenge so lets get started Continue reading on Medium »</sub>](https://medium.com/@dwedar98/dark-project-challenge-on-cyber-talents-dd4c56d09d42?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohamed Dwedar | Medium · CTF |
 | Tue, 01 Dec 2026 | [HackSmarter: GitOops — From a Public Terraform Repo to Root via Atlantis<br><sub>A leaked state file, an SSH key Terraform generated for me, and a CI bot that will run whatever Terraform you hand it. Continue reading on Medium »</sub>](https://medium.com/@antisocialstare/hacksmarter-gitoops-from-a-public-terraform-repo-to-root-via-atlantis-000070a6bc7d?source=rss------ctf-5) | Medium | UNCATEGORIZED | Antisocialstare | Medium · CTF |
 | Thu, 26 Nov 2026 | [Ulysses Lab cyber defenders walkthrough write-up<br><sub>Ulysses Lab Continue reading on Medium »</sub>](https://medium.com/@midoagamy712364/ulysses-lab-cyber-defenders-walkthrough-write-up-21a0c40cfcc5?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Master_Azema | Medium · CTF |
-| Thu, 26 Nov 2026 | [The custom SUID binary and the PATH mistake behind it<br><sub>You run the SUID search on a Linux host and get forty lines back. Thirty-nine of them are things you have seen before. This post is about the fortieth. Find the list find / -perm -4000 -type f 2 &gt; /dev/null This prints every file that ru</sub>](https://dev.to/rockyyy/the-custom-suid-binary-and-the-path-mistake-behind-it-3hga) | DEV.to | CLOUD | Rocky | DEV.to · CTF |
-| Thu, 26 Nov 2026 | [HTB “An Unusual Sighting” Write-Up<br><sub>Category: Forensics Continue reading on Medium »</sub>](https://medium.com/@rhafafarell5/htb-an-unusual-sighting-write-up-41a13f82f826?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Rhafafarell | Medium · CTF |
-| Thu, 26 Nov 2026 | [Echoes in the Archive — Netanix CTF Writeup<br><sub>Misc, Medium, 600 pts. Twelve &#x201c;healthy&#x201d; diagnostic snapshots, two noisy fields, and one base64 stream hiding in the diffs. Continue reading on Medium »</sub>](https://medium.com/@Alone-737/echoes-in-the-archive-netanix-ctf-writeup-7393bfabefd1?source=rss------ctf-5) | Medium | MISC | Alone | Medium · CTF |
