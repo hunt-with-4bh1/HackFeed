@@ -2,7 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
-| 2026-12-03T15:13 | [ayushkumarjha-dev/Obsqura<br><sub>A cybersecurity blog sharing hands-on tutorials, CTF writeups, OSINT techniques, and practical security insights.</sub>](https://github.com/ayushkumarjha-dev/Obsqura) | OSINT | OSINT | ayushkumarjha-dev | GitHub · OSINT |
+| 2026-12-04T07:55 | [ayushkumarjha-dev/Obsqura<br><sub>A cybersecurity blog sharing hands-on tutorials, CTF writeups, OSINT techniques, and practical security insights.</sub>](https://github.com/ayushkumarjha-dev/Obsqura) | OSINT | OSINT | ayushkumarjha-dev | GitHub · OSINT |
 | 2026-12-01T04:38 | [NoJohan/osint-casefiles<br><sub>OSINT investigations, CTF writeups, and geolocation challenges. Flags redacted.</sub>](https://github.com/NoJohan/osint-casefiles) | OSINT | OSINT | NoJohan | GitHub · OSINT |
 | 2026-11-28T21:18 | [l1ght-man/securinets-wonderland-ctf<br><sub>Web and OSINT challenges I wrote for Wonderland CTF (Securinets FST, Nov 2026): source, solvers, writeups</sub>](https://github.com/l1ght-man/securinets-wonderland-ctf) | OSINT | WEB-EXPLOITATION | l1ght-man | GitHub · OSINT |
 | 2026-11-26T20:55 | [nievesnu/tryhackme-writeups<br><sub>TryHackMe write-ups: Pre Security, Cyber Security 101 and OSINT/CTF challenges, with flags hidden</sub>](https://github.com/nievesnu/tryhackme-writeups) | OSINT | OSINT | nievesnu | GitHub · OSINT |

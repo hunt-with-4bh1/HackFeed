@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-03T23:11 | [naomiariasrios/security-writeups<br><sub>Security CTF writeups: reverse engineering, embedded, and more (Microcorruption, SkillBit, picoCTF)</sub>](https://github.com/naomiariasrios/security-writeups) | Reverse Engineering | REVERSE-ENGINEERING | naomiariasrios | GitHub · Reverse Engineering |
 | 2026-12-03T17:25 | [ushoxa/HI-Cyber-Con-2026-CTF<br><sub>Complete HI Cyber Con 2026 / HI CyberCon CTF collection: all 69 challenges documented with writeups, credited solution summaries & solver scripts. Fr4ctur3 (Only_AI), 2nd of 1,119 teams. Web, pwn, crypto, reverse engineering, forensics, OSI</sub>](https://github.com/ushoxa/HI-Cyber-Con-2026-CTF) | Reverse Engineering | WEB-EXPLOITATION | ushoxa | GitHub · Reverse Engineering |
 | 2026-12-02T08:41 | [Nate-br/ethiopian-ctf-writeups<br><sub>Curated collection of 47+ CTF writeups and reverse- engineering walkthroughs from Ethiopian cybersecurity competitions (ADWA CTF, BunaByte). Obsidian Vault ready.</sub>](https://github.com/Nate-br/ethiopian-ctf-writeups) | Reverse Engineering | REVERSE-ENGINEERING | Nate-br | GitHub · Reverse Engineering |
 | 2026-12-02T00:22 | [s1m0wn/s1m0wn.github.io<br><sub>Personal blog: CTF writeups, reverse engineering notes, and security tools</sub>](https://github.com/s1m0wn/s1m0wn.github.io) | Reverse Engineering | REVERSE-ENGINEERING | s1m0wn | GitHub · Reverse Engineering |

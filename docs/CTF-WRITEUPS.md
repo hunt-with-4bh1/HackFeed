@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 304 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 23 entries
-- [CTFtime](platforms/ctftime.md) — 96 entries
-- [Cryptography](platforms/cryptography.md) — 35 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 308 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 22 entries
+- [CTFtime](platforms/ctftime.md) — 97 entries
+- [Cryptography](platforms/cryptography.md) — 36 entries
 - [DEV.to](platforms/dev.to.md) — 23 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
-- [Hack The Box](platforms/hack-the-box.md) — 121 entries
+- [Hack The Box](platforms/hack-the-box.md) — 120 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 36 entries
-- [Medium](platforms/medium.md) — 116 entries
+- [Medium](platforms/medium.md) — 122 entries
 - [OSINT](platforms/osint.md) — 28 entries
-- [Reverse Engineering](platforms/reverse-engineering.md) — 45 entries
+- [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 167 entries
+- [TryHackMe](platforms/tryhackme.md) — 175 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 69 entries
 
@@ -26,6 +26,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
 | 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 01 Dec 2026 | [CyLab - tunn3l v1s10n<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-tunn3l-v1s10n-721013feae47?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | metagr0ss | Medium · CTF |
 | Tue, 01 Dec 2026 | [Dark project challenge on cyber talents<br><sub>Hi and welcome to another web exploitation challenge so lets get started Continue reading on Medium »</sub>](https://medium.com/@dwedar98/dark-project-challenge-on-cyber-talents-dd4c56d09d42?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohamed Dwedar | Medium · CTF |
 | Tue, 01 Dec 2026 | [HackSmarter: GitOops — From a Public Terraform Repo to Root via Atlantis<br><sub>A leaked state file, an SSH key Terraform generated for me, and a CI bot that will run whatever Terraform you hand it. Continue reading on Medium »</sub>](https://medium.com/@antisocialstare/hacksmarter-gitoops-from-a-public-terraform-repo-to-root-via-atlantis-000070a6bc7d?source=rss------ctf-5) | Medium | UNCATEGORIZED | Antisocialstare | Medium · CTF |
-| Thu, 26 Nov 2026 | [Ulysses Lab cyber defenders walkthrough write-up<br><sub>Ulysses Lab Continue reading on Medium »</sub>](https://medium.com/@midoagamy712364/ulysses-lab-cyber-defenders-walkthrough-write-up-21a0c40cfcc5?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | Master_Azema | Medium · CTF |
