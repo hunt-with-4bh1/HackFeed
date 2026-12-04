@@ -6,27 +6,27 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 308 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 22 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 315 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 23 entries
 - [CTFtime](platforms/ctftime.md) — 97 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
-- [DEV.to](platforms/dev.to.md) — 23 entries
+- [DEV.to](platforms/dev.to.md) — 25 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
-- [Hack The Box](platforms/hack-the-box.md) — 120 entries
+- [Hack The Box](platforms/hack-the-box.md) — 121 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 36 entries
-- [Medium](platforms/medium.md) — 122 entries
+- [Medium](platforms/medium.md) — 130 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 175 entries
+- [TryHackMe](platforms/tryhackme.md) — 181 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
-- [picoCTF](platforms/picoctf.md) — 69 entries
+- [picoCTF](platforms/picoctf.md) — 70 entries
 
 ## Latest CTF writeups
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
-| 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
+| 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
 | 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
