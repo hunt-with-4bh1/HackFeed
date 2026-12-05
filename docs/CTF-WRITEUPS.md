@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 314 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 25 entries
-- [CTFtime](platforms/ctftime.md) — 97 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 320 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 26 entries
+- [CTFtime](platforms/ctftime.md) — 98 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
-- [DEV.to](platforms/dev.to.md) — 25 entries
+- [DEV.to](platforms/dev.to.md) — 31 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
-- [Hack The Box](platforms/hack-the-box.md) — 121 entries
-- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 36 entries
-- [Medium](platforms/medium.md) — 130 entries
+- [Hack The Box](platforms/hack-the-box.md) — 125 entries
+- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
+- [Medium](platforms/medium.md) — 131 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 182 entries
+- [TryHackMe](platforms/tryhackme.md) — 188 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 70 entries
 
@@ -26,6 +26,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-05T10:44 | [WolvCTF 2026 The Broken Time Capsule team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41166 Topics: re,&nbsp;reversing&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41166) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
 | 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
 | 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
@@ -239,6 +240,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sun, 08 Nov 2026 | [Cylab Security Academy — Special<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://medium.com/@aunerhal0725/cylab-security-academy-special-6f9280501728?source=rss------picoctf-5) | picoCTF | MISC | Aun Raza | Medium · picoCTF |
 | Sun, 01 Nov 2026 | [sudo vim Was All It Took to Go From User to Root — Simple CTF (TryHackMe)<br><sub>Platform: TryHackMe · Difficulty: Easy · Category: CMS SQLi / Upload Filter Bypass / GTFOBins Introduction Simple CTF tells you exactly how complicated things are going to get right there in the name. Three services, one username left in a </sub>](https://dev.to/cyberfarhan/sudo-vim-was-all-it-took-to-go-from-user-to-root-simple-ctf-tryhackme-1a4) | TryHackMe | WEB-EXPLOITATION | Farhan Hussain | DEV.to · TryHackMe |
 | Sun, 01 Nov 2026 | [The App Blocked Every rockyou.txt Password — So I Built My Own Wordlist From Its Homepage — Silver Platter (TryHackMe)<br><sub>Platform: TryHackMe · Difficulty: Medium · Category: Targeted Wordlist / IDOR / Log File Credential Leak Introduction Silver Platter opens by daring you to use rockyou.txt and then daring you to think of something better. The room explicitl</sub>](https://dev.to/cyberfarhan/the-app-blocked-every-rockyoutxt-password-so-i-built-my-own-wordlist-from-its-homepage-silver-44ki) | TryHackMe | WEB-EXPLOITATION | Farhan Hussain | DEV.to · TryHackMe |
+| Sat, 28 Nov 2026 | [HTB - Intentions Writeup - no Metasploit<br><sub>Summary SQL Injection — The favorite genres input field ( /api/v1/gallery/user/feed ) was vulnerable to SQL injection, allowing a UNION-based attack that extracted the admin user's email address and bcrypt password hash. Information Disclos</sub>](https://dev.to/nekohige/htb-intentions-writeup-no-metasploit-2aj) | Hack The Box | WEB-EXPLOITATION | nekohige | DEV.to · Hack The Box |
 | Sat, 28 Nov 2026 | [Fermat-strings(a little gap)<br><sub>Binary Exploitation, 250 points Continue reading on Medium »</sub>](https://medium.com/@volcanio27/fermat-strings-a-little-gap-d5776293c174?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | ch40tic_d0lph1n_par4sit3 | Medium · picoCTF |
 | Sat, 17 Oct 2026 | [HackTheBox: Odori Writeup<br><sub>Summary Odori ships as an offline forensics box: the only live services are SSH and Samba, and an anonymously readable backup share just points to a BitLocker-encrypted VMDK handed out with the machine. Cracking the BitLocker password with </sub>](https://dev.to/exploitnotes/hackthebox-odori-writeup-4jei) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
 | Sat, 08 Aug 2026 | [HTB: Lame — Writeup<br><sub>Target : Lame OS : Linux Difficulty : Easy Overview Lame is a classic Hack The Box machine built around legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The pathway to initial access and root is str</sub>](https://dev.to/r4ybr/htb-lame-writeup-2m7) | Hack The Box | CRYPTOGRAPHY | 0xAp0ll0 | DEV.to · Hack The Box |
@@ -324,5 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 01 Dec 2026 | [Root-Me — App-Script “LaTeX — Input” (ch23)<br><sub>Note &#x2014; File read via privileged LaTeX compiler (Root-Me &#x201c;LaTeX &#x2014; Input&#x201d;) Continue reading on Medium »</sub>](https://medium.com/@mikgrimaldi7/root-me-app-script-latex-input-ch23-27245aadc088?source=rss------ctf-5) | Medium | UNCATEGORIZED | Michele Grimaldi | Medium · CTF |
 | Tue, 01 Dec 2026 | [CyLab - advanced-potion-making<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-advanced-potion-making-c265cd5961ce?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | metagr0ss | Medium · CTF |
 | Tue, 01 Dec 2026 | [CyLab - tunn3l v1s10n<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-tunn3l-v1s10n-721013feae47?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | metagr0ss | Medium · CTF |
-| Tue, 01 Dec 2026 | [Dark project challenge on cyber talents<br><sub>Hi and welcome to another web exploitation challenge so lets get started Continue reading on Medium »</sub>](https://medium.com/@dwedar98/dark-project-challenge-on-cyber-talents-dd4c56d09d42?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Mohamed Dwedar | Medium · CTF |
-| Tue, 01 Dec 2026 | [HackSmarter: GitOops — From a Public Terraform Repo to Root via Atlantis<br><sub>A leaked state file, an SSH key Terraform generated for me, and a CI bot that will run whatever Terraform you hand it. Continue reading on Medium »</sub>](https://medium.com/@antisocialstare/hacksmarter-gitoops-from-a-public-terraform-repo-to-root-via-atlantis-000070a6bc7d?source=rss------ctf-5) | Medium | UNCATEGORIZED | Antisocialstare | Medium · CTF |
