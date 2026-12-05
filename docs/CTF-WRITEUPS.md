@@ -6,8 +6,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 315 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 23 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 314 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 25 entries
 - [CTFtime](platforms/ctftime.md) — 97 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
 - [DEV.to](platforms/dev.to.md) — 25 entries
@@ -18,7 +18,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 181 entries
+- [TryHackMe](platforms/tryhackme.md) — 182 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 70 entries
 
