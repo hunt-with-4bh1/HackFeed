@@ -2,25 +2,25 @@
 
 CTFtime is the primary source. Browse public writeup links by platform.
 
-- [0xdf](platforms/0xdf.md) — 51 entries
+- [0xdf](platforms/0xdf.md) — 52 entries
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 320 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 26 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 332 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 27 entries
 - [CTFtime](platforms/ctftime.md) — 98 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
 - [DEV.to](platforms/dev.to.md) — 31 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
 - [Hack The Box](platforms/hack-the-box.md) — 125 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 131 entries
+- [Medium](platforms/medium.md) — 137 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 188 entries
+- [TryHackMe](platforms/tryhackme.md) — 192 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
-- [picoCTF](platforms/picoctf.md) — 70 entries
+- [picoCTF](platforms/picoctf.md) — 71 entries
 
 ## Latest CTF writeups
 
@@ -124,6 +124,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
+| 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | UNCATEGORIZED |  | 0xdf · CTF Writeups |
 | 2026-11-24T13:15 | [LDAP Enumeration Cheatsheet<br><sub>LDAP enumeration is a key part of a Windows Active Directory assessment. It can do so much, it’s hard to know exactly what to check. It typically requires some auth on the domain, but any user can get almost all of the information. This is </sub>](https://0xdf.gitlab.io/cheatsheets/ldap-enum) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 | 2026-11-21T14:45 | [HTB: PingPong<br><sub>PingPong is an assume breach Active Directory box with two forests joined by a bidirectional trust. I’ll abuse ESC13 to get a certificate whose issuance policy maps to a group with WinRM access, and get a shell on the first DC. From there, </sub>](https://0xdf.gitlab.io/2026/11/21/htb-pingpong.html) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 | 2026-11-14T14:45 | [HTB: Nimbus<br><sub>Nimbus is a Linux box hosting a job scheduler website backed by an emulated AWS environment. I’ll abuse a server-side request forgery in the job submission form, bypassing a string block list with a decimal IP address to reach the instance </sub>](https://0xdf.gitlab.io/2026/11/14/htb-nimbus.html) | 0xdf | DIGITAL-FORENSICS |  | 0xdf · CTF Writeups |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 01 Dec 2026 | [AoC 2026 Day 1<br><sub>Case briefing Continue reading on Medium »</sub>](https://medium.com/@bosskoech/aoc-2026-day-1-89532b9fa6ed?source=rss------ctf-5) | Medium | UNCATEGORIZED | Bosskoech | Medium · CTF |
 | Tue, 01 Dec 2026 | [Root-Me — App-Script “LaTeX — Input” (ch23)<br><sub>Note &#x2014; File read via privileged LaTeX compiler (Root-Me &#x201c;LaTeX &#x2014; Input&#x201d;) Continue reading on Medium »</sub>](https://medium.com/@mikgrimaldi7/root-me-app-script-latex-input-ch23-27245aadc088?source=rss------ctf-5) | Medium | UNCATEGORIZED | Michele Grimaldi | Medium · CTF |
 | Tue, 01 Dec 2026 | [CyLab - advanced-potion-making<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-advanced-potion-making-c265cd5961ce?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | metagr0ss | Medium · CTF |
-| Tue, 01 Dec 2026 | [CyLab - tunn3l v1s10n<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-tunn3l-v1s10n-721013feae47?source=rss------ctf-5) | Medium | DIGITAL-FORENSICS | metagr0ss | Medium · CTF |
