@@ -6,8 +6,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 335 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 30 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 339 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 29 entries
 - [CTFtime](platforms/ctftime.md) — 98 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
 - [DEV.to](platforms/dev.to.md) — 32 entries
@@ -18,7 +18,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 193 entries
+- [TryHackMe](platforms/tryhackme.md) — 194 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 71 entries
 
@@ -32,7 +32,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 DraftBox AI team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41160 Topics: forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41160) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-28T20:56 | [N0v4CTF 2026 Nonce Leakage team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41161 Topics: xor,&nbsp;ecdsa,&nbsp;cryptography&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41161) | CTFtime | CRYPTOGRAPHY |  | CTFtime |
-| 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
+| 2026-11-28T20:56 | [N0v4CTF 2026 Beyond the Surface team NYUSEC<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41162 Topics: gif,&nbsp;steganography,&nbsp;forensics&nbsp; Rating: 0</sub>](https://ctftime.org/writeup/41162) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-26T09:33 | [ISITDTU CTF 2020 Finals RapViet team STeam<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41159 Topics: web,&nbsp;php,&nbsp;lfi&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41159) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — BabyLCG Challenge<br><sub>Tags: cryptography, l3akctf, writeup, crypto, ctf</sub>](https://ctftime.org/writeup/41068) | CTFtime | CRYPTOGRAPHY | Abdelkader | CTFtime |
 | 2026-11-21T20:09 | [L3akCTF 2026 — Transcendent Renovation Challenge<br><sub>Tags: l3akctf, writeup, forensics, ctf</sub>](https://ctftime.org/writeup/41069) | CTFtime | DIGITAL-FORENSICS | Abdelkader | CTFtime |
