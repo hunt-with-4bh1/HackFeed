@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 332 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 27 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 335 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 30 entries
 - [CTFtime](platforms/ctftime.md) — 98 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
-- [DEV.to](platforms/dev.to.md) — 31 entries
+- [DEV.to](platforms/dev.to.md) — 32 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 46 entries
 - [Hack The Box](platforms/hack-the-box.md) — 125 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 137 entries
+- [Medium](platforms/medium.md) — 138 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 46 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 192 entries
+- [TryHackMe](platforms/tryhackme.md) — 193 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 48 entries
 - [picoCTF](platforms/picoctf.md) — 71 entries
 
@@ -124,7 +124,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
-| 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | UNCATEGORIZED |  | 0xdf · CTF Writeups |
+| 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub><br><sub>Tags: deserialization, docker</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | CLOUD |  | 0xdf · CTF Writeups |
 | 2026-11-24T13:15 | [LDAP Enumeration Cheatsheet<br><sub>LDAP enumeration is a key part of a Windows Active Directory assessment. It can do so much, it’s hard to know exactly what to check. It typically requires some auth on the domain, but any user can get almost all of the information. This is </sub>](https://0xdf.gitlab.io/cheatsheets/ldap-enum) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 | 2026-11-21T14:45 | [HTB: PingPong<br><sub>PingPong is an assume breach Active Directory box with two forests joined by a bidirectional trust. I’ll abuse ESC13 to get a certificate whose issuance policy maps to a group with WinRM access, and get a shell on the first DC. From there, </sub>](https://0xdf.gitlab.io/2026/11/21/htb-pingpong.html) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 | 2026-11-14T14:45 | [HTB: Nimbus<br><sub>Nimbus is a Linux box hosting a job scheduler website backed by an emulated AWS environment. I’ll abuse a server-side request forgery in the job submission form, bypassing a string block list with a decimal IP address to reach the instance </sub>](https://0xdf.gitlab.io/2026/11/14/htb-nimbus.html) | 0xdf | DIGITAL-FORENSICS |  | 0xdf · CTF Writeups |
