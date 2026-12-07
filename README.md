@@ -29,13 +29,13 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <table>
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
-<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>441</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>115</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
-<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>88</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
-<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>84</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
-<tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>79</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
+<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>447</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>118</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>93</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
+<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>85</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
+<tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>80</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
 <tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>72</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>58</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
+<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>59</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
 <tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>43</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>30</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
 <tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>26</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
@@ -44,9 +44,9 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 479 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 500 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **209 multi-category collections** also cover: Digital Forensics (95), Web Exploitation (94), Cryptography (91), Miscellaneous (74), Reverse Engineering (69), OSINT (68), Binary Exploitation / Pwn (47), Network (43), Cloud (17), Mobile (13), AI Security (9), Hardware / IoT (8). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **218 multi-category collections** also cover: Digital Forensics (100), Web Exploitation (95), Cryptography (94), Miscellaneous (78), OSINT (75), Reverse Engineering (73), Binary Exploitation / Pwn (50), Network (46), Cloud (20), Mobile (13), AI Security (9), Hardware / IoT (8). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
@@ -67,7 +67,8 @@ New public writeup links are collected automatically. Open the original source f
 <!-- HACKFEED:START -->
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
-| 2026-12-05T10:44 | [WolvCTF 2026 The Broken Time Capsule team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41166 Topics: re,&nbsp;reversing&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41166) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
+| 2026-12-07T22:55 | [Human vs Machine 01 Sourceless team PS7CH<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41167 Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41167) | CTFtime | UNCATEGORIZED |  | CTFtime |
+| 2026-12-05T10:44 | [WolvCTF 2026 The Broken Time Capsule team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41166 Topics: re,&nbsp;reversing&nbsp; Rating: 4.0 Original writeup</sub>](https://ctftime.org/writeup/41166) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
 | 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
 | 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-02T16:10 | [WolvCTF 2026 Pants On Fire team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41163 Topics: osint&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41163) | CTFtime | OSINT |  | CTFtime |
@@ -166,7 +167,6 @@ New public writeup links are collected automatically. Open the original source f
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
 | 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub><br><sub>Tags: deserialization, docker</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | CLOUD |  | 0xdf · CTF Writeups |
-| 2026-11-24T13:15 | [LDAP Enumeration Cheatsheet<br><sub>LDAP enumeration is a key part of a Windows Active Directory assessment. It can do so much, it’s hard to know exactly what to check. It typically requires some auth on the domain, but any user can get almost all of the information. This is </sub>](https://0xdf.gitlab.io/cheatsheets/ldap-enum) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 
 ### Other security research
 
