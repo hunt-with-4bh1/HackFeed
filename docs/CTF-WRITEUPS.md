@@ -6,27 +6,27 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 35 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 367 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 31 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 373 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 32 entries
 - [CTFtime](platforms/ctftime.md) — 99 entries
 - [Cryptography](platforms/cryptography.md) — 36 entries
 - [DEV.to](platforms/dev.to.md) — 37 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 48 entries
-- [Hack The Box](platforms/hack-the-box.md) — 130 entries
+- [Hack The Box](platforms/hack-the-box.md) — 132 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 159 entries
+- [Medium](platforms/medium.md) — 163 entries
 - [OSINT](platforms/osint.md) — 29 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 49 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 209 entries
-- [Web Exploitation](platforms/web-exploitation.md) — 50 entries
-- [picoCTF](platforms/picoctf.md) — 74 entries
+- [TryHackMe](platforms/tryhackme.md) — 210 entries
+- [Web Exploitation](platforms/web-exploitation.md) — 51 entries
+- [picoCTF](platforms/picoctf.md) — 75 entries
 
 ## Latest CTF writeups
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
-| 2026-12-07T22:55 | [Human vs Machine 01 Sourceless team PS7CH<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41167 Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41167) | CTFtime | UNCATEGORIZED |  | CTFtime |
+| 2026-12-07T22:55 | [Human vs Machine 01 Sourceless team PS7CH<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41167 Rating: 4.0 Original writeup</sub>](https://ctftime.org/writeup/41167) | CTFtime | UNCATEGORIZED |  | CTFtime |
 | 2026-12-05T10:44 | [WolvCTF 2026 The Broken Time Capsule team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41166 Topics: re,&nbsp;reversing&nbsp; Rating: 4.0 Original writeup</sub>](https://ctftime.org/writeup/41166) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
 | 2026-12-04T09:42 | [WolvCTF 2026 Maritime Origins team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41165 Topics: osint&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41165) | CTFtime | OSINT |  | CTFtime |
 | 2026-12-03T18:13 | [WolvCTF 2026 Cancelled team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41164 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41164) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
@@ -279,6 +279,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 16 Nov 2026 | [picoCTF 2026 writeup (General Skill)<br><sub>walkthrough of some of the &#x2018;General Skill&#x2019; challs of picoCTF26. wrote these during the ctf but forgot to publish&#x1f611; Continue reading on Medium »</sub>](https://0xbasak.medium.com/picoctf-2026-writeup-general-skill-a95756975e3c?source=rss------picoctf-5) | picoCTF | MISC | Dipu Basak | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [CyLab Writeup: heap-dump<br><sub>Welcome back, hackers! In this challenge we are back to some web exploitation, but this time the weak spot is not a form or a login. It is&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-heap-dump-f06d33df0a0b?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Mon, 09 Nov 2026 | [CyLab Writeup: PIE TIME<br><sub>Welcome back, hackers! In this challenge, we&#x2019;re getting into some binary exploitation, and the challenge makes sure we know what we&#x2019;re up&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-pie-time-aade03ecdaa3?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | SoBatista | Medium · picoCTF |
+| Mon, 07 Dec 2026 | [byp4ss3d Challenge — cylabacademy (PicoCTF)<br><sub>A university&#x2019;s online registration portal asks students to upload their ID cards for verification. Continue reading on Medium »</sub>](https://medium.com/@minawahid109/byp4ss3d-challenge-cylabacademy-picoctf-61225333be0c?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | Mina Wahid | Medium · picoCTF |
 | Mon, 07 Dec 2026 | [CyLab Writeup: GDB baby step 2<br><sub>Welcome back, hackers! This time the number we are after does not exist until the program runs. It is not written anywhere in the code for&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-2-c76a742813e2?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 07 Dec 2026 | [The top cybersecurity training platforms for 2026<br><sub>A comprehensive evaluation of the top 10 cyber range and hands-on training platforms for 2026. Discover how leading environments like Hack The Box, RangeForce, Immersive Labs, and TryHackMe score across scenario realism, capability measurem</sub>](https://dev.to/hacksgr/the-top-cybersecurity-training-platforms-for-2026-1n2p) | TryHackMe | UNCATEGORIZED | Hacks.gr | DEV.to · TryHackMe |
 | Mon, 05 Oct 2026 | [Hack The Box — Hercules Write-up \| Advanced Active Directory & AD CS<br><sub>Around three months ago, I successfully compromised Hercules, an Insane-rated Windows Active Directory machine on Hack The Box. Hercules was an interesting challenge because it required chaining multiple Active Directory weaknesses rather t</sub>](https://dev.to/rafidths/hack-the-box-hercules-write-up-advanced-active-directory-ad-cs-45l9) | Hack The Box | WEB-EXPLOITATION | Rafid Ahmed | DEV.to · Hack The Box |
@@ -324,5 +325,4 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 24 Nov 2026 | [RootMe — TryHackMe Write-up<br><sub>A ctf for beginners, can you root me? Continue reading on Medium »</sub>](https://medium.com/@ryly567/rootme-tryhackme-write-up-82d53271bcbc?source=rss------ctf-5) | Medium | MISC | Christian Ryly Tuggay | Medium · CTF |
 | Tue, 17 Nov 2026 | [Surviving the CARTP Final CTF: The Wild Ride of 'The Flag Value from BluePrint' (and How to Beat It)<br><sub>Surviving the CARTP Final CTF: The Wild Ride of "The Flag Value from BluePrint" If you've spent any time working through the Certified Azure Red Team Professional (CARTP) course by Altered Security, you know that satisfying feeling of knock</sub>](https://dev.to/seclabs/surviving-the-cartp-final-ctf-the-wild-ride-of-the-flag-value-from-blueprint-and-how-to-beat-it-3io1) | DEV.to | WEB-EXPLOITATION | SecLabs | DEV.to · CTF |
 | Tue, 10 Nov 2026 | [HTB - Blackfield Writeup - no Metasploit<br><sub>Summary The target was a Windows machine having an Active Directory domain. Using the Guest account, I was able to browse a shared folder, where a folder named profiles$ revealed a list of valid usernames. Using those usernames, I performed</sub>](https://dev.to/nekohige/htb-blackfield-writeup-no-metasploit-3j8p) | DEV.to | DIGITAL-FORENSICS | nekohige | DEV.to · CTF |
-| Tue, 01 Dec 2026 | [The SEINT‘s OSINT quizzes write-ups — 2024 edition — Part 2<br><sub>This is the write-up of the entire 2024 edition of SEINT yearly Quizzes &#x2014; Part 2(steps 06&#x2013;10) Continue reading on Medium »</sub>](https://medium.com/@w.tinasky/the-seint-s-osint-quizzes-write-ups-2024-edition-part-2-42131d69f404?source=rss------ctf-5) | Medium | OSINT | Wanda Tinasky | Medium · CTF |
-| Tue, 01 Dec 2026 | [TryHackMe — Boiler: sar2html RCE and a SUID find to Root<br><sub>Room: Boiler &#xb7; Difficulty: Medium &#xb7; OS: Linux What you&#x2019;ll learn: thorough enumeration, anonymous FTP, ROT13 decoding, directory&#x2026; Continue reading on Medium »</sub>](https://medium.com/@qasimovdavud39/tryhackme-boiler-sar2html-rce-and-a-suid-find-to-root-c7d1e5bcb8cf?source=rss------ctf-5) | Medium | UNCATEGORIZED | Davud Qasimov | Medium · CTF |
+| Tue, 08 Dec 2026 | [TryHackMe: Bolt — A Walkthrough<br><sub>Bolt is an easy room, but it&#x2019;s a good example of how little technical sophistication is actually required when the people running a system&#x2026; Continue reading on Medium »</sub>](https://medium.com/@muhammad.anas.rah/tryhackme-bolt-a-walkthrough-57d2de184626?source=rss------ctf-5) | Medium | UNCATEGORIZED | Anas Rah | Medium · CTF |
