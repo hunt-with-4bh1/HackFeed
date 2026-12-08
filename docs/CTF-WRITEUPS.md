@@ -3,24 +3,24 @@
 CTFtime is the primary source. Browse public writeup links by platform.
 
 - [0xdf](platforms/0xdf.md) — 52 entries
-- [AI Security](platforms/ai-security.md) — 35 entries
+- [AI Security](platforms/ai-security.md) — 36 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 373 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 32 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 387 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 34 entries
 - [CTFtime](platforms/ctftime.md) — 99 entries
-- [Cryptography](platforms/cryptography.md) — 36 entries
-- [DEV.to](platforms/dev.to.md) — 37 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 48 entries
-- [Hack The Box](platforms/hack-the-box.md) — 132 entries
+- [Cryptography](platforms/cryptography.md) — 37 entries
+- [DEV.to](platforms/dev.to.md) — 39 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 47 entries
+- [Hack The Box](platforms/hack-the-box.md) — 135 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 163 entries
+- [Medium](platforms/medium.md) — 173 entries
 - [OSINT](platforms/osint.md) — 29 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 49 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 210 entries
+- [TryHackMe](platforms/tryhackme.md) — 214 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 51 entries
-- [picoCTF](platforms/picoctf.md) — 75 entries
+- [picoCTF](platforms/picoctf.md) — 76 entries
 
 ## Latest CTF writeups
 
@@ -232,6 +232,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 17 Nov 2026 | [The Game: Sometimes You Don't Need to Play the Game to Win<br><sub>1. Introduction In this write-up, I will document my experience completing The Game room on TryHackMe , focusing on basic binary analysis and extracting hidden information from a Windows executable. When I first saw the challenge, I expecte</sub>](https://dev.to/victorhoang/tryhackme-the-game-sometimes-you-dont-need-to-play-the-game-to-win-4i98) | TryHackMe | DIGITAL-FORENSICS | Victor | DEV.to · TryHackMe |
 | Tue, 17 Nov 2026 | [Corridor: Finding the Hidden Door Through IDOR<br><sub>1. Introduction In this write-up, I will document my experience completing the Corridor room on TryHackMe , focusing on identifying and exploiting an Insecure Direct Object Reference (IDOR) vulnerability. At first glance, the challenge look</sub>](https://dev.to/victorhoang/tryhackme-corridor-finding-the-hidden-door-through-idor-2iic) | TryHackMe | WEB-EXPLOITATION | Victor | DEV.to · TryHackMe |
 | Tue, 11 Aug 2026 | [Support HTB Writeup<br><sub>Attack Chain Summary The full chain was: Anonymous SMB -&gt; support-tools share -&gt; UserInfo.exe.zip -&gt; LDAP credential extraction -&gt; LDAP enum as ldap -&gt; support user password in LDAP attribute -&gt; create controlled computer </sub>](https://dev.to/blue0x1/support-htb-writeup-4p30) | Hack The Box | MISC | blue0x1 | DEV.to · Hack The Box |
+| Tue, 08 Dec 2026 | [TCS HackQuest Season 11 Round 1 Writeup<br><sub>TCS Hackquest is a Campus Level cyber security-based competition similar to other Capture the Flag (CTF) events conducted across the globe&#x2026; Continue reading on Medium »</sub>](https://medium.com/@piyushpine/tcs-hackquest-season-11-round-1-writeup-01b049171fd9?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | Piyush pine | Medium · picoCTF |
 | Tue, 01 Dec 2026 | [Hack The Box — Oopsie Walkthrough<br><sub>Overview Oopsie is an entry-level Linux machine on Hack The Box (Starting Point). The attack chain involves: Enumerating web directories and discovering a hidden login portal. Exploiting an Insecure Direct Object Reference (IDOR) vulnerabil</sub><br><sub>Covers: Web Exploitation (idor) · Tags: idor</sub>](https://dev.to/cyb_m7md/hack-the-box-oopsie-walkthrough-2hhg) | Hack The Box | UNCATEGORIZED | MOHAMMED ALISMAIL | DEV.to · Hack The Box |
 | Tue, 01 Dec 2026 | [CyLab - advanced-potion-making<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-advanced-potion-making-c265cd5961ce?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | metagr0ss | Medium · picoCTF |
 | Tue, 01 Dec 2026 | [CyLab - tunn3l v1s10n<br><sub>CTF Forensics Write-up Continue reading on Medium »</sub>](https://medium.com/@metagr0ss/cylab-tunn3l-v1s10n-721013feae47?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | metagr0ss | Medium · picoCTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 24 Nov 2026 | [RootMe — TryHackMe Write-up<br><sub>A ctf for beginners, can you root me? Continue reading on Medium »</sub>](https://medium.com/@ryly567/rootme-tryhackme-write-up-82d53271bcbc?source=rss------ctf-5) | Medium | MISC | Christian Ryly Tuggay | Medium · CTF |
 | Tue, 17 Nov 2026 | [Surviving the CARTP Final CTF: The Wild Ride of 'The Flag Value from BluePrint' (and How to Beat It)<br><sub>Surviving the CARTP Final CTF: The Wild Ride of "The Flag Value from BluePrint" If you've spent any time working through the Certified Azure Red Team Professional (CARTP) course by Altered Security, you know that satisfying feeling of knock</sub>](https://dev.to/seclabs/surviving-the-cartp-final-ctf-the-wild-ride-of-the-flag-value-from-blueprint-and-how-to-beat-it-3io1) | DEV.to | WEB-EXPLOITATION | SecLabs | DEV.to · CTF |
 | Tue, 10 Nov 2026 | [HTB - Blackfield Writeup - no Metasploit<br><sub>Summary The target was a Windows machine having an Active Directory domain. Using the Guest account, I was able to browse a shared folder, where a folder named profiles$ revealed a list of valid usernames. Using those usernames, I performed</sub>](https://dev.to/nekohige/htb-blackfield-writeup-no-metasploit-3j8p) | DEV.to | DIGITAL-FORENSICS | nekohige | DEV.to · CTF |
-| Tue, 08 Dec 2026 | [TryHackMe: Bolt — A Walkthrough<br><sub>Bolt is an easy room, but it&#x2019;s a good example of how little technical sophistication is actually required when the people running a system&#x2026; Continue reading on Medium »</sub>](https://medium.com/@muhammad.anas.rah/tryhackme-bolt-a-walkthrough-57d2de184626?source=rss------ctf-5) | Medium | UNCATEGORIZED | Anas Rah | Medium · CTF |
