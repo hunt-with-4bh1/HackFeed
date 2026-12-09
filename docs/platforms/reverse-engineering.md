@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-09T02:03 | [0xl0v3l4c3/ctf-writeups<br><sub>CTF write-ups by L0v3l4c3 — solo and with team f0rk(3);. Web, pwn, reverse engineering, cryptography, forensics, steganography, OSINT, AI/ML, car hacking, blockchain, secure coding, misc and more. Flags partially redacted.</sub>](https://github.com/0xl0v3l4c3/ctf-writeups) | Reverse Engineering | WEB-EXPLOITATION | 0xl0v3l4c3 | GitHub · Reverse Engineering |
 | 2026-12-07T20:46 | [appandeyy0711/ctf-writeups<br><sub>My cybersecurity learning journey: CTF write-ups, lab notes and security tools. Web, crypto, reverse engineering, OSINT and Linux.</sub>](https://github.com/appandeyy0711/ctf-writeups) | Reverse Engineering | REVERSE-ENGINEERING | appandeyy0711 | GitHub · Reverse Engineering |
 | 2026-12-06T14:43 | [H4n4biiiii/H4n4biiiii.github.io<br><sub>Personal cybersecurity portfolio — PWN, Reverse Engineering, Malware Analysis & CTF Writeups.</sub>](https://github.com/H4n4biiiii/H4n4biiiii.github.io) | Reverse Engineering | REVERSE-ENGINEERING | H4n4biiiii | GitHub · Reverse Engineering |
 | 2026-12-03T23:11 | [naomiariasrios/security-writeups<br><sub>Security CTF writeups: reverse engineering, embedded, and more (Microcorruption, SkillBit, picoCTF)</sub>](https://github.com/naomiariasrios/security-writeups) | Reverse Engineering | REVERSE-ENGINEERING | naomiariasrios | GitHub · Reverse Engineering |

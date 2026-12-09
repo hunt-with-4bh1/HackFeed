@@ -7,18 +7,18 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
 - [CTF writeup](platforms/ctf-writeup.md) — 387 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 34 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 35 entries
 - [CTFtime](platforms/ctftime.md) — 99 entries
 - [Cryptography](platforms/cryptography.md) — 37 entries
 - [DEV.to](platforms/dev.to.md) — 39 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 47 entries
 - [Hack The Box](platforms/hack-the-box.md) — 135 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 173 entries
+- [Medium](platforms/medium.md) — 175 entries
 - [OSINT](platforms/osint.md) — 29 entries
-- [Reverse Engineering](platforms/reverse-engineering.md) — 49 entries
+- [Reverse Engineering](platforms/reverse-engineering.md) — 50 entries
 - [Root-Me](platforms/root-me.md) — 58 entries
-- [TryHackMe](platforms/tryhackme.md) — 214 entries
+- [TryHackMe](platforms/tryhackme.md) — 215 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 51 entries
 - [picoCTF](platforms/picoctf.md) — 76 entries
 
@@ -296,6 +296,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 25 Nov 2026 | [TryHackMe Jackpot — Understanding ATM Jackpotting and Weak Authentication(11/50)<br><sub>Introduction Continue reading on Medium »</sub>](https://medium.com/@deepabelvat/tryhackme-jackpot-understanding-atm-jackpotting-and-weak-authentication-11-50-35f0b9859646?source=rss------ctf-5) | Medium | HARDWARE-IOT | sai_prasad_belvat | Medium · CTF |
 | Wed, 25 Nov 2026 | [Never IP:port — per-team CTF instances with frp, WireGuard and HMAC flags<br><sub>Picture a CTF where every web or pwn challenge is published as public-ip:port . Two teammates launch the same challenge and step on each other's box. A player runs a port scan against the platform and lands on another team's instance. And o</sub>](https://dev.to/hi3ris/never-ipport-per-team-ctf-instances-with-frp-wireguard-and-hmac-flags-48ml) | DEV.to | WEB-EXPLOITATION | h13ris | DEV.to · CTF |
 | Wed, 25 Nov 2026 | [Basic Malware RE \| TryHackMe \| Writeup<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://siapaheker.medium.com/basic-malware-re-tryhackme-writeup-56828a37eb85?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | SiapaHeker | Medium · CTF |
+| Wed, 09 Dec 2026 | [TryHackMe Advent of Cyber 2026 Day 4 Writeup: /home Alone (Linux CLI)<br><sub>Room: /home Alone \| Difficulty: Easy \| Topic: Linux navigation, system checks, services, pipes Continue reading on Medium »</sub>](https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-4-writeup-home-alone-linux-cli-cb6ddc091f30?source=rss------ctf-5) | Medium | UNCATEGORIZED | TheOrbiter | Medium · CTF |
 | Wed, 04 Nov 2026 | [How Competitive Learning Can Make Cybersecurity Practice More Engaging.<br><sub>Cybersecurity is easy to study and hard to practice. Reading about SQL injection, privilege escalation, or reverse engineering can feel abstract—but turning those concepts into timed challenges, scoreboards, and team competitions gives lear</sub>](https://dev.to/strombreaker/how-competitive-learning-can-make-cybersecurity-practice-more-engaging-49il) | DEV.to | WEB-EXPLOITATION | Aashif M | DEV.to · CTF |
 | Wed, 04 Nov 2026 | [HTB - Monteverde Writeup - no Metasploit<br><sub>Summary An anonymous SMB connection via nxc exposed a list of usernames. One of these accounts had a password identical to its username, allowing access to view shares using that account. An azure.xml file was found on users$ revealing cred</sub>](https://dev.to/nekohige/htb-monteverde-writeup-no-metasploit-2cc) | DEV.to | CRYPTOGRAPHY | nekohige | DEV.to · CTF |
 | Wed, 02 Dec 2026 | [TryHackMe: Relevant — Windows Penetration Testing Walkthrough<br><sub>OS: Windows \| Difficulty: Medium Continue reading on Medium »</sub>](https://medium.com/@hunterXX/tryhackme-relevant-windows-penetration-testing-walkthrough-3844ca88f33c?source=rss------ctf-5) | Medium | UNCATEGORIZED | Muhammediisa | Medium · CTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 24 Nov 2026 | [Improper signature verification in POST /custom_protocol allows arbitrary code execution<br><sub>Continue reading on Medium »</sub>](https://medium.com/@0xmust4fa/improper-signature-verification-in-post-custom-protocol-allows-arbitrary-code-execution-22fc88e51f85?source=rss------ctf-5) | Medium | NETWORK | M. Mustafa Hussaini | Medium · CTF |
 | Tue, 24 Nov 2026 | [RootMe — TryHackMe Write-up<br><sub>A ctf for beginners, can you root me? Continue reading on Medium »</sub>](https://medium.com/@ryly567/rootme-tryhackme-write-up-82d53271bcbc?source=rss------ctf-5) | Medium | MISC | Christian Ryly Tuggay | Medium · CTF |
 | Tue, 17 Nov 2026 | [Surviving the CARTP Final CTF: The Wild Ride of 'The Flag Value from BluePrint' (and How to Beat It)<br><sub>Surviving the CARTP Final CTF: The Wild Ride of "The Flag Value from BluePrint" If you've spent any time working through the Certified Azure Red Team Professional (CARTP) course by Altered Security, you know that satisfying feeling of knock</sub>](https://dev.to/seclabs/surviving-the-cartp-final-ctf-the-wild-ride-of-the-flag-value-from-blueprint-and-how-to-beat-it-3io1) | DEV.to | WEB-EXPLOITATION | SecLabs | DEV.to · CTF |
-| Tue, 10 Nov 2026 | [HTB - Blackfield Writeup - no Metasploit<br><sub>Summary The target was a Windows machine having an Active Directory domain. Using the Guest account, I was able to browse a shared folder, where a folder named profiles$ revealed a list of valid usernames. Using those usernames, I performed</sub>](https://dev.to/nekohige/htb-blackfield-writeup-no-metasploit-3j8p) | DEV.to | DIGITAL-FORENSICS | nekohige | DEV.to · CTF |
