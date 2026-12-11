@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 37 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 399 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 37 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 410 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 41 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 37 entries
-- [DEV.to](platforms/dev.to.md) — 49 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 47 entries
-- [Hack The Box](platforms/hack-the-box.md) — 137 entries
+- [DEV.to](platforms/dev.to.md) — 51 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 49 entries
+- [Hack The Box](platforms/hack-the-box.md) — 138 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 183 entries
+- [Medium](platforms/medium.md) — 186 entries
 - [OSINT](platforms/osint.md) — 29 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 50 entries
 - [Root-Me](platforms/root-me.md) — 59 entries
-- [TryHackMe](platforms/tryhackme.md) — 224 entries
+- [TryHackMe](platforms/tryhackme.md) — 230 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 51 entries
 - [picoCTF](platforms/picoctf.md) — 78 entries
 
@@ -299,7 +299,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 25 Nov 2026 | [TryHackMe Jackpot — Understanding ATM Jackpotting and Weak Authentication(11/50)<br><sub>Introduction Continue reading on Medium »</sub>](https://medium.com/@deepabelvat/tryhackme-jackpot-understanding-atm-jackpotting-and-weak-authentication-11-50-35f0b9859646?source=rss------ctf-5) | Medium | HARDWARE-IOT | sai_prasad_belvat | Medium · CTF |
 | Wed, 25 Nov 2026 | [Never IP:port — per-team CTF instances with frp, WireGuard and HMAC flags<br><sub>Picture a CTF where every web or pwn challenge is published as public-ip:port . Two teammates launch the same challenge and step on each other's box. A player runs a port scan against the platform and lands on another team's instance. And o</sub>](https://dev.to/hi3ris/never-ipport-per-team-ctf-instances-with-frp-wireguard-and-hmac-flags-48ml) | DEV.to | WEB-EXPLOITATION | h13ris | DEV.to · CTF |
 | Wed, 25 Nov 2026 | [Basic Malware RE \| TryHackMe \| Writeup<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://siapaheker.medium.com/basic-malware-re-tryhackme-writeup-56828a37eb85?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | SiapaHeker | Medium · CTF |
-| Wed, 09 Dec 2026 | [SAT Solver Answered in 0.09s. All Three Answers Were Lies.<br><sub>I built a z3 scaffold to recover truncated LCG states for a CTF warmup. Same generator, known seed, eight leaked values — the self-test either works or it does not. It answered sat in 0.09 seconds, three times in a row. All three answers we</sub><br><sub>Covers: Cryptography (lcg), Miscellaneous (warmup)</sub>](https://dev.to/kai_dev/sat-solver-answered-in-009s-all-three-answers-were-lies-1ph7) | DEV.to | UNCATEGORIZED | Kai Dev | DEV.to · CTF |
+| Wed, 09 Dec 2026 | [SAT Solver Answered in 0.09s. All Three Answers Were Lies.<br><sub>I built a z3 scaffold to recover truncated LCG states for a CTF warmup. Same generator, known seed, eight leaked values — the self-test either works or it does not. It answered sat in 0.09 seconds, three times in a row. All three answers we</sub><br><sub>Covers: Cryptography (lcg)</sub>](https://dev.to/kai_dev/sat-solver-answered-in-009s-all-three-answers-were-lies-1ph7) | DEV.to | MISC | Kai Dev | DEV.to · CTF |
 | Wed, 09 Dec 2026 | [I Read 51 Solved CTF Challenges So My Team Wouldn't Have To.<br><sub>A capture-the-flag competition is coming up, and instead of grinding problems cold, I spent a day reading the previous edition's official solutions — all 51 of them — and distilled them into a playbook. Here is what pattern-mining a solved </sub>](https://dev.to/kai_dev/i-read-51-solved-ctf-challenges-so-my-team-wouldnt-have-to-130e) | DEV.to | CRYPTOGRAPHY | Kai Dev | DEV.to · CTF |
 | Wed, 09 Dec 2026 | [mKingdom — TryHackMe Walkthrough<br><sub>Link to this CTF : https://tryhackme.com/room/mkingdom Continue reading on Medium »</sub>](https://medium.com/@0xkliperr/mkingdom-tryhackme-walkthrough-a090333c6193?source=rss------ctf-5) | Medium | UNCATEGORIZED | 0xKliperr | Medium · CTF |
 | Wed, 09 Dec 2026 | [TryHackMe AoC 2026 Side Quest 4 Walkthrough: Hand-Me-Down<br><sub>Originally published on tejapunna.in . The Timberline District left a contractor's "Device Health" monitoring agent running on a Windows jump box. Something that wasn't District staff changed the local Administrator password, and only a pla</sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-4-walkthrough-hand-me-down-46b8) | DEV.to | REVERSE-ENGINEERING | Teja | DEV.to · CTF |
