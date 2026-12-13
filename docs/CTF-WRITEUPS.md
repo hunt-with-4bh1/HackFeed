@@ -2,25 +2,25 @@
 
 CTFtime is the primary source. Browse public writeup links by platform.
 
-- [0xdf](platforms/0xdf.md) — 52 entries
+- [0xdf](platforms/0xdf.md) — 53 entries
 - [AI Security](platforms/ai-security.md) — 37 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 434 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 451 entries
 - [CTF writeups](platforms/ctf-writeups.md) — 37 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 38 entries
 - [DEV.to](platforms/dev.to.md) — 53 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 49 entries
-- [Hack The Box](platforms/hack-the-box.md) — 139 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 50 entries
+- [Hack The Box](platforms/hack-the-box.md) — 143 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 39 entries
-- [Medium](platforms/medium.md) — 201 entries
+- [Medium](platforms/medium.md) — 208 entries
 - [OSINT](platforms/osint.md) — 29 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 51 entries
 - [Root-Me](platforms/root-me.md) — 59 entries
-- [TryHackMe](platforms/tryhackme.md) — 242 entries
+- [TryHackMe](platforms/tryhackme.md) — 248 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 52 entries
-- [picoCTF](platforms/picoctf.md) — 80 entries
+- [picoCTF](platforms/picoctf.md) — 79 entries
 
 ## Latest CTF writeups
 
@@ -126,6 +126,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
+| 2026-12-12T14:45 | [HTB: Connected<br><sub>Connected is a Linux box running FreePBX. I’ll exploit an unauthenticated SQL injection that allows stacked queries to write a job into the FreePBX cron table, which drops a webshell and gets me a foothold. FreePBX uses incron to trigger ro</sub>](https://0xdf.gitlab.io/2026/12/12/htb-connected.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub><br><sub>Tags: deserialization, docker</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | CLOUD |  | 0xdf · CTF Writeups |
 | 2026-11-24T13:15 | [LDAP Enumeration Cheatsheet<br><sub>LDAP enumeration is a key part of a Windows Active Directory assessment. It can do so much, it’s hard to know exactly what to check. It typically requires some auth on the domain, but any user can get almost all of the information. This is </sub>](https://0xdf.gitlab.io/cheatsheets/ldap-enum) | 0xdf | MISC |  | 0xdf · CTF Writeups |
 | 2026-11-21T14:45 | [HTB: PingPong<br><sub>PingPong is an assume breach Active Directory box with two forests joined by a bidirectional trust. I’ll abuse ESC13 to get a certificate whose issuance policy maps to a group with WinRM access, and get a shell on the first DC. From there, </sub>](https://0xdf.gitlab.io/2026/11/21/htb-pingpong.html) | 0xdf | MISC |  | 0xdf · CTF Writeups |
@@ -250,6 +251,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sat, 28 Nov 2026 | [HTB - Intentions Writeup - no Metasploit<br><sub>Summary SQL Injection — The favorite genres input field ( /api/v1/gallery/user/feed ) was vulnerable to SQL injection, allowing a UNION-based attack that extracted the admin user's email address and bcrypt password hash. Information Disclos</sub>](https://dev.to/nekohige/htb-intentions-writeup-no-metasploit-2aj) | Hack The Box | WEB-EXPLOITATION | nekohige | DEV.to · Hack The Box |
 | Sat, 28 Nov 2026 | [Fermat-strings(a little gap)<br><sub>Binary Exploitation, 250 points Continue reading on Medium »</sub>](https://medium.com/@volcanio27/fermat-strings-a-little-gap-d5776293c174?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | ch40tic_d0lph1n_par4sit3 | Medium · picoCTF |
 | Sat, 17 Oct 2026 | [HackTheBox: Odori Writeup<br><sub>Summary Odori ships as an offline forensics box: the only live services are SSH and Samba, and an anonymously readable backup share just points to a BitLocker-encrypted VMDK handed out with the machine. Cracking the BitLocker password with </sub>](https://dev.to/exploitnotes/hackthebox-odori-writeup-4jei) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
+| Sat, 12 Dec 2026 | [My CWES Experience: Web Testing Beyond Individual Vulnerabilities<br><sub>Field Notes / Certification Experience · Published originally on AraizCorp Journal My experience with web vulnerabilities, methodical testing, and reporting. I took the HTB Certified Web Exploitation Specialist (CWES) after working through </sub>](https://dev.to/araizcorp/my-cwes-experience-web-testing-beyond-individual-vulnerabilities-268h) | Hack The Box | UNCATEGORIZED | AraizCorp | DEV.to · Hack The Box |
+| Sat, 12 Dec 2026 | [My CPTS Experience: The Path, the Exam, and the Report<br><sub>Field Notes / Certification Experience · Published originally on AraizCorp Journal A practical path through penetration testing, pivoting, and reporting. The HTB Certified Penetration Testing Specialist (CPTS) is one of the training experie</sub>](https://dev.to/araizcorp/my-cpts-experience-the-path-the-exam-and-the-report-44aa) | Hack The Box | UNCATEGORIZED | AraizCorp | DEV.to · Hack The Box |
 | Sat, 12 Dec 2026 | [Security Assessment: DarkTrust (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: DarkTrust Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment DarkTrust hosted on Hack The Box , executed in accordance with PTES (Penetration Testing Execution Stan</sub>](https://dev.to/araizcorp/security-assessment-darktrust-hack-the-box-penetration-testing-report-5054) | Hack The Box | OSINT | AraizCorp | DEV.to · Hack The Box |
 | Sat, 08 Aug 2026 | [HTB: Lame — Writeup<br><sub>Target : Lame OS : Linux Difficulty : Easy Overview Lame is a classic Hack The Box machine built around legacy vulnerabilities, unauthenticated service access, and SUID binary misconfigurations. The pathway to initial access and root is str</sub>](https://dev.to/r4ybr/htb-lame-writeup-2m7) | Hack The Box | CRYPTOGRAPHY | 0xAp0ll0 | DEV.to · Hack The Box |
 | Sat, 07 Nov 2026 | [PicoCTF — Quizploit (Binary Exploitation) Challenge<br><sub>1. This challenge involve&#x2019;s the two file &#x2018;vuln&#x2019; which is the binary executable and other is the &#x2018;vuln.c&#x2019; file. Continue reading on Medium »</sub>](https://medium.com/@bhondavenilesh95/picoctf-quizploit-binary-exploitation-challenge-b967a62f01c0?source=rss------picoctf-5) | picoCTF | BINARY-EXPLOITATION | ni0x | Medium · picoCTF |
@@ -323,6 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 02 Dec 2026 | [How to Run a CTF Platform and Per-Team Docker Instances on a Single Server<br><sub>A practical guide to deploying rCTF v2, a Docker instancer, an admin bot and Konata on one machine, with the mistakes we made so you don&#x2019;t&#x2026; Continue reading on Medium »</sub>](https://medium.com/@khalouaoui.firas.tn/how-to-run-a-ctf-platform-and-per-team-docker-instances-on-a-single-server-3236850240c1?source=rss------ctf-5) | Medium | CLOUD | khalouaoui firas | Medium · CTF |
 | Wed, 02 Dec 2026 | [Advent of Cyber 2026: Snow Trail \| TryHackMe Writeup<br><sub>Getting back into CTFs with Snow Trail, the warm-up mission for TryHackMe&#x2019;s Advent of Cyber 2026. Continue reading on Medium »</sub>](https://medium.com/@siyam.exe/advent-of-cyber-2026-snow-trail-tryhackme-writeup-ec260656c3cf?source=rss------ctf-5) | Medium | UNCATEGORIZED | Siyam | Medium · CTF |
 | Wed, 02 Dec 2026 | [Mimamsa CTF: 30 Days, 38 Challenges, 110 Teams, and a Thousand Lessons in Leadership<br><sub>An idea that almost seemed too ambitious, a team that refused to give up, a few unexpected disasters, and a day that made all the effort&#x2026; Continue reading on Medium »</sub>](https://medium.com/@shwet.deb/mimamsa-ctf-30-days-38-challenges-110-teams-and-a-thousand-lessons-in-leadership-80ab2f41488e?source=rss------ctf-5) | Medium | UNCATEGORIZED | Shwet | Medium · CTF |
-| Wed, 02 Dec 2026 | [TryHackMe — Retro: WordPress Creds, RDP, and JuicyPotato to SYSTEM<br><sub>Room: Retro &#xb7; Difficulty: Hard &#xb7; OS: Windows What you&#x2019;ll learn: IIS/WordPress enumeration, brute-forcing WordPress with WPScan, RDP&#x2026; Continue reading on InfoSec Write-ups »</sub>](https://infosecwriteups.com/tryhackme-retro-wordpress-creds-rdp-and-juicypotato-to-system-41c58a255446?source=rss------ctf-5) | Medium | UNCATEGORIZED | Davud Qasimov | Medium · CTF |
-| Wed, 02 Dec 2026 | [Stop building keyloggers. Your best security project is already looking for you.<br><sub>You don&#x2019;t find good cybersecurity projects by searching for them. You find them by getting stuck. Continue reading on Medium »</sub>](https://eva-georgieva.medium.com/stop-building-keyloggers-your-best-security-project-is-already-looking-for-you-1e19fee20c5f?source=rss------ctf-5) | Medium | UNCATEGORIZED | h@shtalk | Medium · CTF |
-| Wed, 02 Dec 2026 | [CTF, IA e prática: o que não dá para pular no pentest<br><sub>Da corrida por flags ao racioc&#xed;nio t&#xe9;cnico que fica. Continue reading on Medium »</sub>](https://medium.com/@R4v3n_Writ3s/ctf-ia-e-pr%C3%A1tica-o-que-n%C3%A3o-d%C3%A1-para-pular-no-pentest-2b9e36f00c87?source=rss------ctf-5) | Medium | UNCATEGORIZED | MistRaven | Medium · CTF |
