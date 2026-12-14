@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 37 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 465 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 38 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 470 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 42 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
-- [DEV.to](platforms/dev.to.md) — 56 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 51 entries
-- [Hack The Box](platforms/hack-the-box.md) — 144 entries
-- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 45 entries
-- [Medium](platforms/medium.md) — 214 entries
-- [OSINT](platforms/osint.md) — 29 entries
+- [DEV.to](platforms/dev.to.md) — 59 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 52 entries
+- [Hack The Box](platforms/hack-the-box.md) — 145 entries
+- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
+- [Medium](platforms/medium.md) — 217 entries
+- [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 59 entries
-- [TryHackMe](platforms/tryhackme.md) — 252 entries
+- [TryHackMe](platforms/tryhackme.md) — 256 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 52 entries
-- [picoCTF](platforms/picoctf.md) — 80 entries
+- [picoCTF](platforms/picoctf.md) — 81 entries
 
 ## Latest CTF writeups
 
@@ -245,6 +245,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Sun, 26 Jul 2026 | [HTB Orion — CraftCMS RCE, a Reverse Shell That Wouldn't Connect, and a Telnetd Auth Bypass<br><sub>HTB Orion — Writeup Orion is rated "Very Easy" on Hack The Box, but the path to root turned into a genuinely useful debugging exercise — less about the exploit chain itself and more about what happens when your tooling fights you. This is a</sub>](https://dev.to/greenbladesec/htb-orion-craftcms-rce-a-reverse-shell-that-wouldnt-connect-and-a-telnetd-auth-bypass-4nj2) | Hack The Box | WEB-EXPLOITATION | greenbladesec | DEV.to · Hack The Box |
 | Sun, 19 Jul 2026 | [HackTheBox: DevArea — Full Walkthrough<br><sub>A complete walkthrough of HackTheBox DevArea — chaining an Apache CXF SSRF vulnerability, Hoverfly middleware injection, Flask session forgery, command injection, and a double symlink privilege escalation to achieve full root compromise. Di</sub>](https://dev.to/exploitnotes/hackthebox-devarea-full-walkthrough-2cmc) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
 | Sun, 15 Nov 2026 | [Write-up picoCTF Timeline 0 (Forensics)<br><sub>Dissecting a disk image, leveraging Sleuthkit, and uncovering timestamp manipulation. Continue reading on Medium »</sub>](https://medium.com/@meloproacc/write-up-picoctf-timeline-0-forensics-bb38a951e3f0?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | Meloproacc | Medium · picoCTF |
+| Sun, 13 Dec 2026 | [Hidden in plainsight Write-up \| CyLab Security Academy<br><sub>Scenario from CyLab Security Academy Continue reading on Medium »</sub>](https://medium.com/@saranyu.arp/hidden-in-plainsight-write-up-cylab-security-academy-826e8af2f1f5?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | DNEIRF | Medium · picoCTF |
 | Sun, 13 Dec 2026 | [Forensics Write-Ups from CyLab Academy (formerly picoCTF): 25 Challenges Solved<br><sub>Hey everyone, and welcome back! It&#x2019;s been a while since my last post, so today I&#x2019;m sharing some write-up of the forensics challenges on&#x2026; Continue reading on Medium »</sub>](https://medium.com/@dreaithBlog/forensics-in-ctfs-cylab-picoctf-challenges-4679bbe230c3?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | Dreaith | Medium · picoCTF |
 | Sun, 08 Nov 2026 | [Cylab Security Academy — Special<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://medium.com/@aunerhal0725/cylab-security-academy-special-6f9280501728?source=rss------picoctf-5) | picoCTF | MISC | Aun Raza | Medium · picoCTF |
 | Sun, 01 Nov 2026 | [sudo vim Was All It Took to Go From User to Root — Simple CTF (TryHackMe)<br><sub>Platform: TryHackMe · Difficulty: Easy · Category: CMS SQLi / Upload Filter Bypass / GTFOBins Introduction Simple CTF tells you exactly how complicated things are going to get right there in the name. Three services, one username left in a </sub>](https://dev.to/cyberfarhan/sudo-vim-was-all-it-took-to-go-from-user-to-root-simple-ctf-tryhackme-1a4) | TryHackMe | WEB-EXPLOITATION | Farhan Hussain | DEV.to · TryHackMe |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 02 Dec 2026 | [[OFFSEC] ICMP — Lab Writeup<br><sub>This lab is available under the Play category on OffSec&#x2019;s Proving Grounds platform. Credit goes to Fortunato Lodari for creating this lab. Continue reading on Medium »</sub>](https://medium.com/@iaw0ken/offsec-icmp-lab-writeup-c494ef35db63?source=rss------ctf-5) | Medium | UNCATEGORIZED | aw0ken | Medium · CTF |
 | Wed, 02 Dec 2026 | [Advent of Cyber 2026 — Day 1: Who’s Home? \| TryHackMe Writeup<br><sub>Investigating suspicious user accounts, analysing Windows event logs and finding an uninvited guest in Wareville. Continue reading on Medium »</sub>](https://medium.com/@siyam.exe/advent-of-cyber-2026-day-1-whos-home-tryhackme-writeup-4f74de617415?source=rss------ctf-5) | Medium | UNCATEGORIZED | Siyam | Medium · CTF |
 | Wed, 02 Dec 2026 | [How to Run a CTF Platform and Per-Team Docker Instances on a Single Server<br><sub>A practical guide to deploying rCTF v2, a Docker instancer, an admin bot and Konata on one machine, with the mistakes we made so you don&#x2019;t&#x2026; Continue reading on Medium »</sub>](https://medium.com/@khalouaoui.firas.tn/how-to-run-a-ctf-platform-and-per-team-docker-instances-on-a-single-server-3236850240c1?source=rss------ctf-5) | Medium | CLOUD | khalouaoui firas | Medium · CTF |
-| Wed, 02 Dec 2026 | [Advent of Cyber 2026: Snow Trail \| TryHackMe Writeup<br><sub>Getting back into CTFs with Snow Trail, the warm-up mission for TryHackMe&#x2019;s Advent of Cyber 2026. Continue reading on Medium »</sub>](https://medium.com/@siyam.exe/advent-of-cyber-2026-snow-trail-tryhackme-writeup-ec260656c3cf?source=rss------ctf-5) | Medium | UNCATEGORIZED | Siyam | Medium · CTF |
