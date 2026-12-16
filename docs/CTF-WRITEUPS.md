@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 38 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 490 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 503 entries
 - [CTF writeups](platforms/ctf-writeups.md) — 42 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
-- [DEV.to](platforms/dev.to.md) — 60 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 53 entries
-- [Hack The Box](platforms/hack-the-box.md) — 150 entries
+- [DEV.to](platforms/dev.to.md) — 63 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 54 entries
+- [Hack The Box](platforms/hack-the-box.md) — 151 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 226 entries
+- [Medium](platforms/medium.md) — 232 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 262 entries
-- [Web Exploitation](platforms/web-exploitation.md) — 52 entries
-- [picoCTF](platforms/picoctf.md) — 83 entries
+- [TryHackMe](platforms/tryhackme.md) — 270 entries
+- [Web Exploitation](platforms/web-exploitation.md) — 53 entries
+- [picoCTF](platforms/picoctf.md) — 84 entries
 
 ## Latest CTF writeups
 
@@ -302,6 +302,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Fri, 20 Nov 2026 | [CyLab Writeup: n0s4n1ty 1<br><sub>Welcome back, hackers! In this challenge we are getting into some web exploitation, and it starts with something that looks completely&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-n0s4n1ty-1-dabda810ea26?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Fri, 13 Nov 2026 | [CyLab Writeup: hashcrack<br><sub>Welcome back, hackers! In this challenge we are getting into some cryptography, and it all turns on a word that fools a lot of people&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-hashcrack-2476ead72cee?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | SoBatista | Medium · picoCTF |
+| Fri, 11 Dec 2026 | [TryHackMe AoC 2026 Side Quest 5 Walkthrough: Silent Night<br><sub>Originally published on tejapunna.in . Five winters of snow have settled over Cypher Creek. Clara, one of the five friends from Wareville, has been compromised: her laptop ran a small "depot utility", and later that night it reached out to </sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-5-walkthrough-silent-night-47d0) | TryHackMe | DIGITAL-FORENSICS | Teja | DEV.to · TryHackMe |
 | Fri, 11 Dec 2026 | [CyLab Writeup: Bit-O-Asm-1<br><sub>Welcome back, hackers! No program to run this time and no binary to pry open. Just a short block of assembly sitting in a text file, and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-bit-o-asm-1-a43e7bf556bf?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Fri, 06 Nov 2026 | [CyLab Writeup: SSTI1<br><sub>Welcome back, hackers! Today we&#x2019;re solving &#x201c;SSTI1&#x201d;, a Web Exploitation challenge where the goal is to grab the flag from a simple website&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ssti1-cda28f57be41?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Fri, 04 Dec 2026 | [CyLab Writeup: Picker I<br><sub>Welcome back, hackers! This challenge is a tiny lesson in one of the most dangerous things a program can do: take whatever you type and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-picker-i-376a2e526092?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 09 Dec 2026 | [TryHackMe Advent of Cyber 2026 Day 4 Writeup: /home Alone (Linux CLI)<br><sub>Room: /home Alone \| Difficulty: Easy \| Topic: Linux navigation, system checks, services, pipes Continue reading on Medium »</sub>](https://dorbiter.medium.com/tryhackme-advent-of-cyber-2026-day-4-writeup-home-alone-linux-cli-cb6ddc091f30?source=rss------ctf-5) | Medium | UNCATEGORIZED | TheOrbiter | Medium · CTF |
 | Wed, 04 Nov 2026 | [How Competitive Learning Can Make Cybersecurity Practice More Engaging.<br><sub>Cybersecurity is easy to study and hard to practice. Reading about SQL injection, privilege escalation, or reverse engineering can feel abstract—but turning those concepts into timed challenges, scoreboards, and team competitions gives lear</sub>](https://dev.to/strombreaker/how-competitive-learning-can-make-cybersecurity-practice-more-engaging-49il) | DEV.to | WEB-EXPLOITATION | Aashif M | DEV.to · CTF |
 | Wed, 04 Nov 2026 | [HTB - Monteverde Writeup - no Metasploit<br><sub>Summary An anonymous SMB connection via nxc exposed a list of usernames. One of these accounts had a password identical to its username, allowing access to view shares using that account. An azure.xml file was found on users$ revealing cred</sub>](https://dev.to/nekohige/htb-monteverde-writeup-no-metasploit-2cc) | DEV.to | CRYPTOGRAPHY | nekohige | DEV.to · CTF |
-| Wed, 02 Dec 2026 | [TryHackMe: Relevant — Windows Penetration Testing Walkthrough<br><sub>OS: Windows \| Difficulty: Medium Continue reading on Medium »</sub>](https://medium.com/@hunterXX/tryhackme-relevant-windows-penetration-testing-walkthrough-3844ca88f33c?source=rss------ctf-5) | Medium | UNCATEGORIZED | Muhammediisa | Medium · CTF |
