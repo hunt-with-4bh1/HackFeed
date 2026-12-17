@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-17T01:51 | [Alphee-cyber/Alphas_writeups.github.io<br><sub>A github pages page where I'll publish writeups for ctfs that I solve and learn. :)</sub>](https://github.com/Alphee-cyber/Alphas_writeups.github.io) | CTF writeups | UNCATEGORIZED | Alphee-cyber | GitHub · CTF writeups |
 | 2026-12-13T16:06 | [ilovezerotwo02/CTF-Writeup-WP<br><sub>CTF 题目附件与 writeup 合集：ISCC、强网杯、羊城杯、御网杯、HTUCTF、金盾杯、阿里CTF、ISCTF 等，覆盖 pwn / reverse / web / crypto / misc / mobile</sub>](https://github.com/ilovezerotwo02/CTF-Writeup-WP) | CTF writeups | MISC | ilovezerotwo02 | GitHub · CTF writeups |
 | 2026-12-13T14:32 | [the-eagleeye/NiteCTF-Writeups-<br><sub>Public CTF writeup repository</sub>](https://github.com/the-eagleeye/NiteCTF-Writeups-) | CTF writeups | CLOUD | the-eagleeye | GitHub · CTF writeups |
 | 2026-12-13T14:24 | [VoViet28/WanaFreshman<br><sub>WannaGame Freshman 2026 CTF Writeups</sub>](https://github.com/VoViet28/WanaFreshman) | CTF writeups | REVERSE-ENGINEERING | VoViet28 | GitHub · CTF writeups |
