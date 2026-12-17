@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 38 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 522 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 525 entries
 - [CTF writeups](platforms/ctf-writeups.md) — 40 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
 - [DEV.to](platforms/dev.to.md) — 69 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 54 entries
-- [Hack The Box](platforms/hack-the-box.md) — 149 entries
+- [Hack The Box](platforms/hack-the-box.md) — 148 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 244 entries
+- [Medium](platforms/medium.md) — 246 entries
 - [OSINT](platforms/osint.md) — 28 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 278 entries
+- [TryHackMe](platforms/tryhackme.md) — 282 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 53 entries
-- [picoCTF](platforms/picoctf.md) — 85 entries
+- [picoCTF](platforms/picoctf.md) — 86 entries
 
 ## Latest CTF writeups
 
@@ -313,6 +313,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 25 Nov 2026 | [TryHackMe Jackpot — Understanding ATM Jackpotting and Weak Authentication(11/50)<br><sub>Introduction Continue reading on Medium »</sub>](https://medium.com/@deepabelvat/tryhackme-jackpot-understanding-atm-jackpotting-and-weak-authentication-11-50-35f0b9859646?source=rss------ctf-5) | Medium | HARDWARE-IOT | sai_prasad_belvat | Medium · CTF |
 | Wed, 25 Nov 2026 | [Never IP:port — per-team CTF instances with frp, WireGuard and HMAC flags<br><sub>Picture a CTF where every web or pwn challenge is published as public-ip:port . Two teammates launch the same challenge and step on each other's box. A player runs a port scan against the platform and lands on another team's instance. And o</sub>](https://dev.to/hi3ris/never-ipport-per-team-ctf-instances-with-frp-wireguard-and-hmac-flags-48ml) | DEV.to | WEB-EXPLOITATION | h13ris | DEV.to · CTF |
 | Wed, 25 Nov 2026 | [Basic Malware RE \| TryHackMe \| Writeup<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://siapaheker.medium.com/basic-malware-re-tryhackme-writeup-56828a37eb85?source=rss------ctf-5) | Medium | REVERSE-ENGINEERING | SiapaHeker | Medium · CTF |
+| Wed, 16 Dec 2026 | [Hashing Basics — TryHackMe<br><sub>https://tryhackme.com/room/hashingbasics Continue reading on Medium »</sub>](https://medium.com/@computerfreako2/hashing-basics-tryhackme-0834a9d5e14e?source=rss------ctf-5) | Medium | UNCATEGORIZED | The Computer Freak | Medium · CTF |
+| Wed, 16 Dec 2026 | [TryHackMe: Room 404 — Walkthrough ve Öğrenme Notları<br><sub>Platform: TryHackMe Continue reading on Medium »</sub>](https://medium.com/@HermesS55/tryhackme-room-404-walkthrough-ve-%C3%B6%C4%9Frenme-notlar%C4%B1-3a4e97756581?source=rss------ctf-5) | Medium | UNCATEGORIZED | HermesS55 | Medium · CTF |
 | Wed, 16 Dec 2026 | [Footprints in the Snow Advent of Cyber Day 16<br><sub>trace an SSH brute-force attack through Linux authentication logs. Continue reading on Medium »</sub>](https://medium.com/@r3dT/footprints-in-the-snow-advent-of-cyber-day-16-04c7fed464ff?source=rss------ctf-5) | Medium | UNCATEGORIZED | Subbaiahdurai | Medium · CTF |
 | Wed, 16 Dec 2026 | [Hackfest2016: Quaoar — Bir CTF Makinesini Adım Adım Çözerken Öğrendiklerim<br><sub>VulnHub&#x2019;daki Hackfest2016: Quaoar makinesini ke&#x15f;iften root eri&#x15f;imine kadar &#xe7;&#xf6;zd&#xfc;m. Bu yaz&#x131;da sadece &#x201c;hangi komutu &#xe7;al&#x131;&#x15f;t&#x131;rd&#x131;m&#x201d; de&#x11f;il, her&#x2026; Conti</sub>](https://medium.com/@hphantom0308/hackfest2016-quaoar-bir-ctf-makinesini-ad%C4%B1m-ad%C4%B1m-%C3%A7%C3%B6zerken-%C3%B6%C4%9Frendiklerim-e7c07a995d33?source=rss------ctf-5) | Medium | UNCATEGORIZED | Yavuz Selim | Medium · CTF |
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Songkran Festival Proxy [Web]<br><sub>Continue reading on Medium »</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-songkran-festival-proxy-web-5414618a92c3?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Hero | Medium · CTF |
@@ -324,5 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 16 Dec 2026 | [TryHackMe JPGChat: CTF Walkthrough — From Command Injection to Root<br><sub>JPGChat is TryHackMe CTF Challange that involves exploiting a vulnerable chat application to gain initial access and escalating privileges&#x2026; Continue reading on Medium »</sub>](https://medium.com/@Geetanjalijhade/tryhackme-jpgchat-ctf-walkthrough-from-command-injection-to-root-9f4ff0071d45?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Geetanjali Jhade | Medium · CTF |
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Hidden Website [OSINT]<br><sub>&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c;&#xe19;&#xe35;&#xe49;&#xe1c;&#xe21;&#xe04;&#xe34;&#xe14;&#xe27;&#xe48;&#xe32;&#xe19;&#xe48;&#xe32;&#xe08;&#xe30;&#xe40;&#xe1b;&#xe47;&#xe19; OSINT &#xe01;&#xe47;&#xe08;&#xe30;&#xe1e;&#xe32;&#xe21;&#xe32;&#</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-hidden-website-osint-23b48c194f8d?source=rss------ctf-5) | Medium | OSINT | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [Graduating BreachLab Ghost: Three Shards, Three Techniques, One Final Flag<br><sub>Graduation — BreachLab Ghost Level 22 [CLASSIFIED] Platform: BreachLab Track: Ghost Level: 22 (Final) Challenge Name: Graduation Category: Capstone / Mixed Techniques Points: 100 pts Date Completed: 2026-12-16 Challenge Description Twenty-t</sub>](https://dev.to/nullcipher2shell/graduating-breachlab-ghost-three-shards-three-techniques-one-final-flag-3bke) | DEV.to | REVERSE-ENGINEERING | Hearsay | DEV.to · CTF |
-| Wed, 16 Dec 2026 | [How a Secret Removed From Your Code Can Still Be in Git History<br><sub>Secrets in History — BreachLab Ghost Level 21 → 22 Platform: BreachLab Track: Ghost Level: 21 → 22 Challenge Name: Secrets in History Category: Git Internals / Credential Leakage Points: 66 pts + 8 First Blood Bonus Date Completed: 2026-12-</sub>](https://dev.to/nullcipher2shell/how-a-secret-removed-from-your-code-can-still-be-in-git-history-3pbb) | DEV.to | UNCATEGORIZED | Hearsay | DEV.to · CTF |
-| Wed, 16 Dec 2026 | [Making flag sharing visible: per-team flags, device tags and what actually worked against cheating<br><sub>In a CTF, a flag is just a string. Once one team has it, sending it to a friend takes two seconds on a messaging app. If every team gets the same flag for the same challenge, the scoreboard can't tell a team that solved it from a team that </sub>](https://dev.to/hi3ris/making-flag-sharing-visible-per-team-flags-device-tags-and-what-actually-worked-against-cheating-j9c) | DEV.to | UNCATEGORIZED | h13ris | DEV.to · CTF |
