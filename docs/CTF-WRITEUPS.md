@@ -6,7 +6,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 539 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 543 entries
 - [CTF writeups](platforms/ctf-writeups.md) — 41 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
@@ -15,12 +15,12 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [Hack The Box](platforms/hack-the-box.md) — 149 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
 - [Medium](platforms/medium.md) — 255 entries
-- [OSINT](platforms/osint.md) — 28 entries
+- [OSINT](platforms/osint.md) — 29 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 288 entries
-- [Web Exploitation](platforms/web-exploitation.md) — 54 entries
-- [picoCTF](platforms/picoctf.md) — 86 entries
+- [TryHackMe](platforms/tryhackme.md) — 291 entries
+- [Web Exploitation](platforms/web-exploitation.md) — 55 entries
+- [picoCTF](platforms/picoctf.md) — 87 entries
 
 ## Latest CTF writeups
 
@@ -302,6 +302,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Fri, 27 Nov 2026 | [picoCTF: triple-secure — Write-up<br><sub>Challenge Description Continue reading on Medium »</sub>](https://medium.com/@ryukisuou/picoctf-triple-secure-write-up-f4cec796c861?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | David | Medium · picoCTF |
 | Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Fri, 20 Nov 2026 | [CyLab Writeup: n0s4n1ty 1<br><sub>Welcome back, hackers! In this challenge we are getting into some web exploitation, and it starts with something that looks completely&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-n0s4n1ty-1-dabda810ea26?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
+| Fri, 18 Dec 2026 | [CyLab Writeup: EVEN RSA CAN BE BROKEN???<br><sub>Welcome back, hackers! RSA is the encryption that is supposed to be safe precisely because nobody can take a huge number and split it back&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-even-rsa-can-be-broken-d723a5345ad0?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | SoBatista | Medium · picoCTF |
 | Fri, 13 Nov 2026 | [CyLab Writeup: hashcrack<br><sub>Welcome back, hackers! In this challenge we are getting into some cryptography, and it all turns on a word that fools a lot of people&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-hashcrack-2476ead72cee?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | SoBatista | Medium · picoCTF |
 | Fri, 11 Dec 2026 | [TryHackMe AoC 2026 Side Quest 5 Walkthrough: Silent Night<br><sub>Originally published on tejapunna.in . Five winters of snow have settled over Cypher Creek. Clara, one of the five friends from Wareville, has been compromised: her laptop ran a small "depot utility", and later that night it reached out to </sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-5-walkthrough-silent-night-47d0) | TryHackMe | DIGITAL-FORENSICS | Teja | DEV.to · TryHackMe |
 | Fri, 11 Dec 2026 | [CyLab Writeup: Bit-O-Asm-1<br><sub>Welcome back, hackers! No program to run this time and no binary to pry open. Just a short block of assembly sitting in a text file, and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-bit-o-asm-1-a43e7bf556bf?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 16 Dec 2026 | [Archa CTF — Archa 888 [Web]<br><sub>Continue reading on Medium »</sub>](https://medium.com/@driveonly42/archa-ctf-archa-888-web-affce316e9ed?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [TryHackMe JPGChat: CTF Walkthrough — From Command Injection to Root<br><sub>JPGChat is TryHackMe CTF Challange that involves exploiting a vulnerable chat application to gain initial access and escalating privileges&#x2026; Continue reading on Medium »</sub>](https://medium.com/@Geetanjalijhade/tryhackme-jpgchat-ctf-walkthrough-from-command-injection-to-root-9f4ff0071d45?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Geetanjali Jhade | Medium · CTF |
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Hidden Website [OSINT]<br><sub>&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c;&#xe19;&#xe35;&#xe49;&#xe1c;&#xe21;&#xe04;&#xe34;&#xe14;&#xe27;&#xe48;&#xe32;&#xe19;&#xe48;&#xe32;&#xe08;&#xe30;&#xe40;&#xe1b;&#xe47;&#xe19; OSINT &#xe01;&#xe47;&#xe08;&#xe30;&#xe1e;&#xe32;&#xe21;&#xe32;&#</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-hidden-website-osint-23b48c194f8d?source=rss------ctf-5) | Medium | OSINT | Hero | Medium · CTF |
-| Wed, 16 Dec 2026 | [Graduating BreachLab Ghost: Three Shards, Three Techniques, One Final Flag<br><sub>Graduation — BreachLab Ghost Level 22 [CLASSIFIED] Platform: BreachLab Track: Ghost Level: 22 (Final) Challenge Name: Graduation Category: Capstone / Mixed Techniques Points: 100 pts Date Completed: 2026-12-16 Challenge Description Twenty-t</sub>](https://dev.to/nullcipher2shell/graduating-breachlab-ghost-three-shards-three-techniques-one-final-flag-3bke) | DEV.to | REVERSE-ENGINEERING | Hearsay | DEV.to · CTF |
