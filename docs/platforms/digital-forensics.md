@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-18T16:43 | [pradyumna0222/shaastra-ctf-writeups<br><sub>Step-by-step writeups and technical solutions for Shaastra CTF challenges, covering Cryptography, OSINT, digital forensics and security analysis.</sub>](https://github.com/pradyumna0222/shaastra-ctf-writeups) | Digital Forensics | DIGITAL-FORENSICS | pradyumna0222 | GitHub · Digital Forensics |
 | 2026-12-18T13:23 | [mahmoud-hamed-sec/ctf-writeups<br><sub>CTF write-ups & walkthroughs: TryHackMe (Top 8%), FDC CTF, CyberDefenders forensics.</sub>](https://github.com/mahmoud-hamed-sec/ctf-writeups) | Digital Forensics | UNCATEGORIZED | mahmoud-hamed-sec | GitHub · Digital Forensics |
 | 2026-12-17T04:14 | [Longvu09/Writeups-community--forensics-ctf-challenge<br><sub>nothing to say, just writeups of some community forensics ctf challenges 🐧</sub>](https://github.com/Longvu09/Writeups-community--forensics-ctf-challenge) | Digital Forensics | UNCATEGORIZED | Longvu09 | GitHub · Digital Forensics |
 | 2026-12-16T20:08 | [Sidharth-2007/sidharth-ctf<br><sub>CTF writeups focused on Digital Forensics — documented for learning and career growth</sub>](https://github.com/Sidharth-2007/sidharth-ctf) | Digital Forensics | DIGITAL-FORENSICS | Sidharth-2007 | GitHub · Digital Forensics |

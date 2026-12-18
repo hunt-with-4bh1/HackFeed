@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 543 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 41 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 555 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 43 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
 - [DEV.to](platforms/dev.to.md) — 69 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 55 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 56 entries
 - [Hack The Box](platforms/hack-the-box.md) — 149 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 255 entries
-- [OSINT](platforms/osint.md) — 29 entries
+- [Medium](platforms/medium.md) — 257 entries
+- [OSINT](platforms/osint.md) — 30 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 291 entries
+- [TryHackMe](platforms/tryhackme.md) — 292 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 55 entries
 - [picoCTF](platforms/picoctf.md) — 87 entries
 
