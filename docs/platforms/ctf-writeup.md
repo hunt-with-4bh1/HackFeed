@@ -2,6 +2,7 @@
 
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-18T00:38 | [MarouaneMess/ctf-writeups<br><sub>c0ff33 — CTF writeups</sub>](https://github.com/MarouaneMess/ctf-writeups) | CTF writeup | UNCATEGORIZED | MarouaneMess | GitHub · CTF writeup |
 | 2026-12-17T20:52 | [mexpl0it/pipelyn-ctf<br><sub>Whitebox training CTF: hack Pipelyn, a fictional SaaS data platform. 11 challenges plus a final chain, inspired by real pentest findings: broken authz, leaking connectors, SSRF, path traversal, registry and agent flaws. Runs offline with Do</sub>](https://github.com/mexpl0it/pipelyn-ctf) | CTF writeup | WEB-EXPLOITATION | mexpl0it | GitHub · CTF writeup |
 | 2026-12-17T17:34 | [Jpiecks/Jpieck.s<br><sub>Malware analysis, Windows internals and CTF writeups</sub>](https://github.com/Jpiecks/Jpieck.s) | CTF writeup | REVERSE-ENGINEERING | Jpiecks | GitHub · CTF writeup |
 | 2026-12-17T14:44 | [abhinavsaini9/abhinavsaini9.github.io<br><sub>Abhinav Saini · Systems engineering, security research and CTF writeups</sub>](https://github.com/abhinavsaini9/abhinavsaini9.github.io) | CTF writeup | UNCATEGORIZED | abhinavsaini9 | GitHub · CTF writeup |
@@ -74,7 +75,6 @@
 | 2026-12-13T01:40 | [sonique-07/polycc-cyber-warrior-ii-2026<br><sub>PolyCC Cyber Warrior II 2026 CTF writeups by team plu5G3n.</sub>](https://github.com/sonique-07/polycc-cyber-warrior-ii-2026) | CTF writeup | UNCATEGORIZED | sonique-07 | GitHub · CTF writeup |
 | 2026-12-13T01:22 | [VladyslavOstapchuk/CTF<br><sub>CTF writeups</sub>](https://github.com/VladyslavOstapchuk/CTF) | CTF writeup | UNCATEGORIZED | VladyslavOstapchuk | GitHub · CTF writeup |
 | 2026-12-12T22:53 | [mathis091/exegol<br><sub>Exegol: security and CTF writeups (Epitech)</sub><br><sub>📚 Collection · Covers: Reverse Engineering (reverse engineering, reversing), Binary Exploitation / Pwn (pwn), Cryptography (xor), Digital Forensics (steganography) · Tags: sqli, command injection, lfi, deserialization, xor, steganography, pwn</sub>](https://github.com/mathis091/exegol) | CTF writeup | WEB-EXPLOITATION | mathis091 | GitHub · CTF writeup |
-| 2026-12-12T22:49 | [MarouaneMess/ctf-writeups<br><sub>c0ff33 — CTF writeups</sub>](https://github.com/MarouaneMess/ctf-writeups) | CTF writeup | UNCATEGORIZED | MarouaneMess | GitHub · CTF writeup |
 | 2026-12-12T22:35 | [Mals4life/writeups<br><sub>Writeups of DFIR, blue team and CTF challenges</sub><br><sub>📚 Collection · Covers: OSINT (osint) · Tags: osint</sub>](https://github.com/Mals4life/writeups) | CTF writeup | DIGITAL-FORENSICS | Mals4life | GitHub · CTF writeup |
 | 2026-12-12T21:25 | [ALLAKORI/writeups<br><sub>Dedicated technical writeup blog for CTF, DFIR, web, pwn and Active Directory notes.</sub>](https://github.com/ALLAKORI/writeups) | CTF writeup | BINARY-EXPLOITATION | ALLAKORI | GitHub · CTF writeup |
 | 2026-12-12T20:40 | [MrZodoxVpython/Capture-The-Flag<br><sub>Recon of CTF and WriteUps category breakdown.</sub><br><sub>Tags: xss</sub>](https://github.com/MrZodoxVpython/Capture-The-Flag) | CTF writeup | WEB-EXPLOITATION | MrZodoxVpython | GitHub · CTF writeup |
