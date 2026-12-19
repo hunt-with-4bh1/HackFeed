@@ -2,25 +2,25 @@
 
 CTFtime is the primary source. Browse public writeup links by platform.
 
-- [0xdf](platforms/0xdf.md) — 53 entries
+- [0xdf](platforms/0xdf.md) — 54 entries
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 566 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 49 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 570 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 50 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
 - [DEV.to](platforms/dev.to.md) — 71 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 56 entries
-- [Hack The Box](platforms/hack-the-box.md) — 151 entries
+- [Hack The Box](platforms/hack-the-box.md) — 152 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 261 entries
-- [OSINT](platforms/osint.md) — 30 entries
-- [Reverse Engineering](platforms/reverse-engineering.md) — 53 entries
+- [Medium](platforms/medium.md) — 266 entries
+- [OSINT](platforms/osint.md) — 31 entries
+- [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 292 entries
-- [Web Exploitation](platforms/web-exploitation.md) — 55 entries
-- [picoCTF](platforms/picoctf.md) — 87 entries
+- [TryHackMe](platforms/tryhackme.md) — 294 entries
+- [Web Exploitation](platforms/web-exploitation.md) — 56 entries
+- [picoCTF](platforms/picoctf.md) — 88 entries
 
 ## Latest CTF writeups
 
@@ -126,6 +126,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
+| 2026-12-19T14:45 | [HTB: Enigma<br><sub>Enigma starts with an open NFS share holding an onboarding document with webmail credentials for a new employee. That password is shared with another employee, whose mailbox has admin credentials for an instance of OpenSTAManager. I’ll show</sub>](https://0xdf.gitlab.io/2026/12/19/htb-enigma.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-12T14:45 | [HTB: Connected<br><sub>Connected is a Linux box running FreePBX. I’ll exploit an unauthenticated SQL injection that allows stacked queries to write a job into the FreePBX cron table, which drops a webshell and gets me a foothold. FreePBX uses incron to trigger ro</sub>](https://0xdf.gitlab.io/2026/12/12/htb-connected.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub><br><sub>Tags: deserialization, docker</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | CLOUD |  | 0xdf · CTF Writeups |
 | 2026-11-24T13:15 | [LDAP Enumeration Cheatsheet<br><sub>LDAP enumeration is a key part of a Windows Active Directory assessment. It can do so much, it’s hard to know exactly what to check. It typically requires some auth on the domain, but any user can get almost all of the information. This is </sub>](https://0xdf.gitlab.io/cheatsheets/ldap-enum) | 0xdf | MISC |  | 0xdf · CTF Writeups |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 16 Dec 2026 | [Diving into CTFs<br><sub>1 Dec, 2026 Continue reading on Medium »</sub>](https://medium.com/@vasum1404/diving-into-ctfs-fe4b5341e1b0?source=rss------ctf-5) | Medium | UNCATEGORIZED | VasuMi | Medium · CTF |
 | Wed, 16 Dec 2026 | [Archa CTF — Archa 888 [Web]<br><sub>Continue reading on Medium »</sub>](https://medium.com/@driveonly42/archa-ctf-archa-888-web-affce316e9ed?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [TryHackMe JPGChat: CTF Walkthrough — From Command Injection to Root<br><sub>JPGChat is TryHackMe CTF Challange that involves exploiting a vulnerable chat application to gain initial access and escalating privileges&#x2026; Continue reading on Medium »</sub>](https://medium.com/@Geetanjalijhade/tryhackme-jpgchat-ctf-walkthrough-from-command-injection-to-root-9f4ff0071d45?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Geetanjali Jhade | Medium · CTF |
-| Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Hidden Website [OSINT]<br><sub>&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c;&#xe19;&#xe35;&#xe49;&#xe1c;&#xe21;&#xe04;&#xe34;&#xe14;&#xe27;&#xe48;&#xe32;&#xe19;&#xe48;&#xe32;&#xe08;&#xe30;&#xe40;&#xe1b;&#xe47;&#xe19; OSINT &#xe01;&#xe47;&#xe08;&#xe30;&#xe1e;&#xe32;&#xe21;&#xe32;&#</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-hidden-website-osint-23b48c194f8d?source=rss------ctf-5) | Medium | OSINT | Hero | Medium · CTF |
