@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 574 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 57 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 579 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 56 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
 - [DEV.to](platforms/dev.to.md) — 71 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 56 entries
 - [Hack The Box](platforms/hack-the-box.md) — 153 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 270 entries
+- [Medium](platforms/medium.md) — 271 entries
 - [OSINT](platforms/osint.md) — 31 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 295 entries
+- [TryHackMe](platforms/tryhackme.md) — 298 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 56 entries
 - [picoCTF](platforms/picoctf.md) — 89 entries
 
@@ -245,6 +245,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Thu, 12 Nov 2026 | [Irish-Name-Repo 1 \| CyLab \| Writeup<br><sub>Challenge Overview Continue reading on Medium »</sub>](https://siapaheker.medium.com/irish-name-repo-1-cylab-writeup-25a796ba9214?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SiapaHeker | Medium · picoCTF |
 | Thu, 10 Dec 2026 | [Timeline 0 \| PicoCTF<br><sub>write up pada bagian forensic dari cylab academy Continue reading on Medium »</sub>](https://medium.com/@matleearyasadewa/timeline-0-picoctf-311c049f17c3?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | Matlee Arya Sadewa | Medium · picoCTF |
 | Sun, 26 Jul 2026 | [HTB Orion — CraftCMS RCE, a Reverse Shell That Wouldn't Connect, and a Telnetd Auth Bypass<br><sub>HTB Orion — Writeup Orion is rated "Very Easy" on Hack The Box, but the path to root turned into a genuinely useful debugging exercise — less about the exploit chain itself and more about what happens when your tooling fights you. This is a</sub>](https://dev.to/greenbladesec/htb-orion-craftcms-rce-a-reverse-shell-that-wouldnt-connect-and-a-telnetd-auth-bypass-4nj2) | Hack The Box | WEB-EXPLOITATION | greenbladesec | DEV.to · Hack The Box |
+| Sun, 20 Dec 2026 | [How a CV Download Feature Let Me Read Server Files, Steal Passwords, and Log In as Admin<br><sub>A walkthrough of TryHackMe's "Recruit" room, written for developers who want to see exactly how small decisions in file handling and SQL queries add up to a full admin takeover. "Recruit" looks like any other HR portal: a login form, a job </sub>](https://dev.to/0xstxrless/how-a-cv-download-feature-let-me-read-server-files-steal-passwords-and-log-in-as-admin-2j9c) | TryHackMe | WEB-EXPLOITATION | Dawid Zabłocki | DEV.to · TryHackMe |
 | Sun, 20 Dec 2026 | [Credential Stuffing \| cylabacademy / picoCTF<br><sub>Credential stuffing is the automated injection of stolen username and password pairs (&#x201c;credentials&#x201d;) in to website login forms, in order&#x2026; Continue reading on Medium »</sub>](https://medium.com/@zakariaestics/credential-stuffing-cylabacademy-picoctf-ffd3bef71313?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | Zakariae ben attofa | Medium · picoCTF |
 | Sun, 19 Jul 2026 | [HackTheBox: DevArea — Full Walkthrough<br><sub>A complete walkthrough of HackTheBox DevArea — chaining an Apache CXF SSRF vulnerability, Hoverfly middleware injection, Flask session forgery, command injection, and a double symlink privilege escalation to achieve full root compromise. Di</sub>](https://dev.to/exploitnotes/hackthebox-devarea-full-walkthrough-2cmc) | Hack The Box | WEB-EXPLOITATION | Yogeshwar Peela | DEV.to · Hack The Box |
 | Sun, 15 Nov 2026 | [Write-up picoCTF Timeline 0 (Forensics)<br><sub>Dissecting a disk image, leveraging Sleuthkit, and uncovering timestamp manipulation. Continue reading on Medium »</sub>](https://medium.com/@meloproacc/write-up-picoctf-timeline-0-forensics-bb38a951e3f0?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | Meloproacc | Medium · picoCTF |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Secret Melody [Crypto]<br><sub>&#xe01;&#xe47;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c; secret melody &#xe08;&#xe30;&#xe43;&#xe2b;&#xe49;&#xe40;&#xe19;&#xe37;&#xe49;&#xe2d;&#xe2b;&#xe32;&#xe20;&#xe32;&#xe22;&#xe43;&#xe19;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c;&#xe21;&#xe32;&#xe27;&</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-secret-melody-crypto-cd4ae0069d0f?source=rss------ctf-5) | Medium | CRYPTOGRAPHY | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — glasses [OSINT]<br><sub>&#xe01;&#xe47;&#xe08;&#xe30;&#xe1e;&#xe32;&#xe21;&#xe32;&#xe14;&#xe39;&#xe27;&#xe34;&#xe18;&#xe35;&#xe01;&#xe32;&#xe23;&#xe17;&#xe35;&#xe48;&#xe1c;&#xe21;&#xe41;&#xe01;&#xe49;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c; glasses &#xe01;&#xe31;&#xe19;</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-glasses-osint-ab49689f99cd?source=rss------ctf-5) | Medium | OSINT | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [Diving into CTFs<br><sub>1 Dec, 2026 Continue reading on Medium »</sub>](https://medium.com/@vasum1404/diving-into-ctfs-fe4b5341e1b0?source=rss------ctf-5) | Medium | UNCATEGORIZED | VasuMi | Medium · CTF |
-| Wed, 16 Dec 2026 | [Archa CTF — Archa 888 [Web]<br><sub>Continue reading on Medium »</sub>](https://medium.com/@driveonly42/archa-ctf-archa-888-web-affce316e9ed?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Hero | Medium · CTF |
