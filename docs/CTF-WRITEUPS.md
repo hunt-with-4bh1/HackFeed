@@ -7,20 +7,20 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
 - [CTF writeup](platforms/ctf-writeup.md) — 576 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 67 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 71 entries
 - [CTFtime](platforms/ctftime.md) — 100 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
-- [DEV.to](platforms/dev.to.md) — 71 entries
+- [DEV.to](platforms/dev.to.md) — 72 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 56 entries
-- [Hack The Box](platforms/hack-the-box.md) — 151 entries
+- [Hack The Box](platforms/hack-the-box.md) — 152 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 276 entries
+- [Medium](platforms/medium.md) — 278 entries
 - [OSINT](platforms/osint.md) — 31 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
 - [TryHackMe](platforms/tryhackme.md) — 304 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 57 entries
-- [picoCTF](platforms/picoctf.md) — 90 entries
+- [picoCTF](platforms/picoctf.md) — 94 entries
 
 ## Latest CTF writeups
 
@@ -292,6 +292,8 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 23 Nov 2026 | [Security Assessment: Light (TryHackMe) — Penetration Testing Report<br><sub>Security Assessment Report: Light Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Light hosted on TryHackMe , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Test</sub>](https://dev.to/araizcorp/offsec-assessment-light-tryhackme-penetration-testing-report-101i) | TryHackMe | WEB-EXPLOITATION | AraizCorp | DEV.to · TryHackMe |
 | Mon, 23 Nov 2026 | [CyLab Writeup: Picker II<br><sub>Welcome back, hackers! What do you do when a program lets you run your own code, but puts up a filter to keep you away from the one thing&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-picker-ii-121bfd3835fd?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 21 Sep 2026 | [HTB-Enigma Writeup<br><sub>Enigma is an easy Linux machine on Hack The Box that requires chaining network file sharing, email enumeration, and local misconfigurations to achieve full system compromise. Active Recon nmap -sSV -sC -Pn -T4 --min-rate 1000 -p- 10.129.139</sub>](https://dev.to/muhammad_saad_ce88b4330bf/htb-enigma-writeup-2p1d) | Hack The Box | WEB-EXPLOITATION | Muhammad Saad | DEV.to · Hack The Box |
+| Mon, 21 Dec 2026 | [CyLab Writeup: Cookie Monster Secret Recipe<br><sub>Welcome back, hackers! This one is a friendly introduction to how your browser and a website talk to each other behind the scenes. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-cookie-monster-secret-recipe-91efeb3fd8c6?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
+| Mon, 21 Dec 2026 | [Small Trouble — picoCTF 2026 cryptography write-up<br><sub>Challenge created by: Yahaya Meddy Continue reading on Medium »</sub>](https://medium.com/@inthepondddd/small-trouble-picoctf-2026-cryptography-write-up-13635083611c?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | GhostPacket | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [picoCTF 2026 writeup (General Skill)<br><sub>walkthrough of some of the &#x2018;General Skill&#x2019; challs of picoCTF26. wrote these during the ctf but forgot to publish&#x1f611; Continue reading on Medium »</sub>](https://0xbasak.medium.com/picoctf-2026-writeup-general-skill-a95756975e3c?source=rss------picoctf-5) | picoCTF | MISC | Dipu Basak | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [CyLab Writeup: heap-dump<br><sub>Welcome back, hackers! In this challenge we are back to some web exploitation, but this time the weak spot is not a form or a login. It is&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-heap-dump-f06d33df0a0b?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Mon, 14 Dec 2026 | [Assessment Field Notes: DoubleTake (Hack The Box)<br><sub>Assessment Field Notes: DoubleTake (Hack The Box) Independent field notes from AraizCorp Security Labs covering DoubleTake (Hack The Box). Associated Tooling: araizcorp/CVE-2026-123158-SALTPHANTOM-SSH · GitHub Writeup 1. Service Discovery n</sub>](https://dev.to/araizcorp/security-assessment-doubletake-hack-the-box-penetration-testing-report-2i18) | Hack The Box | CLOUD | AraizCorp | DEV.to · Hack The Box |
@@ -324,5 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Songkran Festival Proxy [Web]<br><sub>Continue reading on Medium »</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-songkran-festival-proxy-web-5414618a92c3?source=rss------ctf-5) | Medium | WEB-EXPLOITATION | Hero | Medium · CTF |
 | Wed, 16 Dec 2026 | [SQ6: The Matryoshka<br><sub>TryHackMe Advent of Cyber 2026 &#x2014; A Beginner-Friendly Walkthrough Continue reading on Medium »</sub>](https://medium.com/@RajPhantomVector/sq6-the-matryoshka-be94bff9ca3a?source=rss------ctf-5) | Medium | UNCATEGORIZED | Rajsegar Alagarathnam | Medium · CTF |
 | Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — Secret Melody [Crypto]<br><sub>&#xe01;&#xe47;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c; secret melody &#xe08;&#xe30;&#xe43;&#xe2b;&#xe49;&#xe40;&#xe19;&#xe37;&#xe49;&#xe2d;&#xe2b;&#xe32;&#xe20;&#xe32;&#xe22;&#xe43;&#xe19;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c;&#xe21;&#xe32;&#xe27;&</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-secret-melody-crypto-cd4ae0069d0f?source=rss------ctf-5) | Medium | CRYPTOGRAPHY | Hero | Medium · CTF |
-| Wed, 16 Dec 2026 | [Writeup WAN LAI CTF — glasses [OSINT]<br><sub>&#xe01;&#xe47;&#xe08;&#xe30;&#xe1e;&#xe32;&#xe21;&#xe32;&#xe14;&#xe39;&#xe27;&#xe34;&#xe18;&#xe35;&#xe01;&#xe32;&#xe23;&#xe17;&#xe35;&#xe48;&#xe1c;&#xe21;&#xe41;&#xe01;&#xe49;&#xe42;&#xe08;&#xe17;&#xe22;&#xe4c; glasses &#xe01;&#xe31;&#xe19;</sub>](https://medium.com/@driveonly42/writeup-wan-lai-ctf-glasses-osint-ab49689f99cd?source=rss------ctf-5) | Medium | OSINT | Hero | Medium · CTF |
-| Wed, 16 Dec 2026 | [Diving into CTFs<br><sub>1 Dec, 2026 Continue reading on Medium »</sub>](https://medium.com/@vasum1404/diving-into-ctfs-fe4b5341e1b0?source=rss------ctf-5) | Medium | UNCATEGORIZED | VasuMi | Medium · CTF |
