@@ -38,15 +38,15 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>89</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>55</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>40</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
-<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>35</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
+<tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>36</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
 <tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>12</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
 <tr><td>📱 <strong>Mobile</strong></td><td align="right"><strong>7</strong></td><td><a href="docs/MOBILE.md">View writeups →</a></td></tr>
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 797 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 799 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **320 multi-category collections** also cover: Digital Forensics (158), Web Exploitation (141), Cryptography (138), OSINT (122), Reverse Engineering (114), Miscellaneous (112), Binary Exploitation / Pwn (82), Network (67), Cloud (31), AI Security (25), Mobile (24), Hardware / IoT (14). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **321 multi-category collections** also cover: Digital Forensics (159), Web Exploitation (142), Cryptography (139), OSINT (122), Reverse Engineering (115), Miscellaneous (113), Binary Exploitation / Pwn (83), Network (67), Cloud (31), AI Security (25), Mobile (24), Hardware / IoT (14). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
