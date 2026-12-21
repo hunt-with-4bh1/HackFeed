@@ -29,12 +29,12 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <table>
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
-<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>528</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>157</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
-<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>131</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
-<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>104</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
-<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>95</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
-<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>91</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>542</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>158</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>132</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
+<tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>106</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
+<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>96</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
+<tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>94</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
 <tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>90</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
 <tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>56</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>40</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
@@ -44,9 +44,9 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 804 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 820 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **323 multi-category collections** also cover: Digital Forensics (160), Web Exploitation (144), Cryptography (140), OSINT (123), Reverse Engineering (115), Miscellaneous (114), Binary Exploitation / Pwn (83), Network (67), Cloud (31), Mobile (25), AI Security (25), Hardware / IoT (14). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **331 multi-category collections** also cover: Digital Forensics (163), Web Exploitation (149), Cryptography (142), OSINT (124), Reverse Engineering (120), Miscellaneous (116), Binary Exploitation / Pwn (85), Network (70), Cloud (34), Mobile (26), AI Security (26), Hardware / IoT (15). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
@@ -67,6 +67,20 @@ New public writeup links are collected automatically. Open the original source f
 <!-- HACKFEED:START -->
 | Date | CTF / Challenge / Repository | Platform | Category | Author / Team | Source |
 |---|---|---|---|---|---|
+| 2026-12-21T19:00 | [0xFUN CTF 2026 Tony Toolkit team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41169 Topics: web,&nbsp;sqlinjection&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41169) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [0xFUN CTF 2026 Schrödinger's Sandbox team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41170 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41170) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [0xFUN CTF 2026 Fridge team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41171 Topics: pwn&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41171) | CTFtime | BINARY-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [0xFUN CTF 2026 Chip8 Emulator team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41172 Topics: reverse&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41172) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
+| 2026-12-21T19:00 | [UofTCTF 2026 No Quotes team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41173 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41173) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [UofTCTF 2026 No Quotes 2 team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41174 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41174) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [UofTCTF 2026 No Quotes 3 team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41175 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41175) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [UofTCTF 2026 Personal Blog team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41176 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41176) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [UofTCTF 2026 Will u Accept Some Magic team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41177 Topics: rev&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41177) | CTFtime | OSINT |  | CTFtime |
+| 2026-12-21T19:00 | [LA CTF 2026 glotq team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41178 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41178) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [LA CTF 2026 single-trust team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41179 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41179) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [Nullcon Goa HackIM 2026 CTF Hashinator team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41180 Topics: rev&nbsp; Rating: not rated Original writeup</sub><br><sub>Covers: Reverse Engineering (reverse-engineering)</sub>](https://ctftime.org/writeup/41180) | CTFtime | UNCATEGORIZED |  | CTFtime |
+| 2026-12-21T19:00 | [Nullcon Goa HackIM 2026 CTF Meowy team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41181 Topics: web&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41181) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
+| 2026-12-21T19:00 | [Nullcon Goa HackIM 2026 CTF Pasty team milworms<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41182 Topics: web&nbsp; Rating: 4.0 Original writeup</sub>](https://ctftime.org/writeup/41182) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
 | 2026-12-10T09:41 | [TUCTF 2026 Crumb Trail team UIT_Br34ch!<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41168 Topics: forensics&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41168) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-12-07T22:55 | [Human vs Machine 01 Sourceless team PS7CH<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41167 Rating: 2.5 Original writeup</sub>](https://ctftime.org/writeup/41167) | CTFtime | UNCATEGORIZED |  | CTFtime |
 | 2026-12-05T10:44 | [WolvCTF 2026 The Broken Time Capsule team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41166 Topics: re,&nbsp;reversing&nbsp; Rating: 4.0 Original writeup</sub>](https://ctftime.org/writeup/41166) | CTFtime | REVERSE-ENGINEERING |  | CTFtime |
@@ -153,20 +167,6 @@ New public writeup links are collected automatically. Open the original source f
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Absolute Craziness team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41142 Topics: osint&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41142) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Cyber team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41143 Topics: osint&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41143) | CTFtime | OSINT |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ? team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41144 Topics: osint,&nbsp;geoint&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41144) | CTFtime | OSINT |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Big Mountains team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41145 Topics: geoint,&nbsp;osint&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41145) | CTFtime | OSINT |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Fernweh team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41146 Topics: geoint,&nbsp;osint&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41146) | CTFtime | OSINT |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 SQL Injection team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41147 Topics: misc&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41147) | CTFtime | WEB-EXPLOITATION |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Make a Wish team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41148 Topics: misc&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41148) | CTFtime | MISC |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Discordian Citizen team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41149 Topics: misc&nbsp; Rating: not rated</sub>](https://ctftime.org/writeup/41149) | CTFtime | MISC |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 QWERTZ team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41150 Topics: misc&nbsp; Rating: 5.0</sub>](https://ctftime.org/writeup/41150) | CTFtime | MISC |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Sanity Check 2 team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41151 Topics: misc&nbsp; Rating: 3.5</sub>](https://ctftime.org/writeup/41151) | CTFtime | MISC |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team VG Team<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41152 Topics: misc&nbsp; Rating: 1.0</sub>](https://ctftime.org/writeup/41152) | CTFtime | MISC |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 White Noise team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41153 Topics: audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41153) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Flashback team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41154 Topics: steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41154) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Cluck Cluck team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41155 Topics: esolang,&nbsp;audio,&nbsp;steganography&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41155) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
-| 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
 
 ### Other security research
 
