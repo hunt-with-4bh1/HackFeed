@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 17 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 598 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 75 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 597 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 78 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 40 entries
 - [DEV.to](platforms/dev.to.md) — 76 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 56 entries
-- [Hack The Box](platforms/hack-the-box.md) — 156 entries
-- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 49 entries
-- [Medium](platforms/medium.md) — 288 entries
-- [OSINT](platforms/osint.md) — 31 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 55 entries
+- [Hack The Box](platforms/hack-the-box.md) — 155 entries
+- [InfoSec Write-ups](platforms/infosec-write-ups.md) — 50 entries
+- [Medium](platforms/medium.md) — 290 entries
+- [OSINT](platforms/osint.md) — 32 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 52 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
-- [TryHackMe](platforms/tryhackme.md) — 310 entries
-- [Web Exploitation](platforms/web-exploitation.md) — 58 entries
-- [picoCTF](platforms/picoctf.md) — 95 entries
+- [TryHackMe](platforms/tryhackme.md) — 311 entries
+- [Web Exploitation](platforms/web-exploitation.md) — 59 entries
+- [picoCTF](platforms/picoctf.md) — 96 entries
 
 ## Latest CTF writeups
 
@@ -239,6 +239,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 24 Nov 2026 | [Security Assessment: Tabby (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Tabby Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Tabby hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration T</sub>](https://dev.to/araizcorp/security-assessment-tabby-hack-the-box-penetration-testing-report-1mlc) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Tue, 24 Nov 2026 | [Security Assessment: SwagShop (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: SwagShop Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment SwagShop hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetra</sub>](https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-3ji6) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Tue, 24 Nov 2026 | [Security Assessment: Static (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Static Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Static hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-static-hack-the-box-penetration-testing-report-42b9) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
+| Tue, 22 Dec 2026 | [WPA-ing Out Write up \| CyLab Security Academy<br><sub>This CTF challenge was really interesting, so I would like to share my walkthrough :D Continue reading on Medium »</sub>](https://medium.com/@saranyu.arp/wpa-ing-out-write-up-cylab-security-academy-eaecd4ae70f8?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | DNEIRF | Medium · picoCTF |
 | Tue, 17 Nov 2026 | [The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made<br><sub>The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made For years, the cybersecurity community debated what a "true" penetration testing curriculum should look like. Should it be arbitrary capture-the-f</sub>](https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-paths-ever-made-25bf) | Hack The Box | WEB-EXPLOITATION | SecLabs | DEV.to · Hack The Box |
 | Tue, 17 Nov 2026 | [The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Courses Ever Made<br><sub>The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Courses Ever Made For years, the cybersecurity community debated what a "true" penetration testing certification should look like. Should it be 24 hours of captur</sub>](https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-courses-ever-made-139f) | Hack The Box | WEB-EXPLOITATION | SecLabs | DEV.to · Hack The Box |
 | Tue, 17 Nov 2026 | [LLMborghini – TryHackMe Write-up<br><sub>1. Introduction In this write-up, I will document my experience completing the LLMborghini room on TryHackMe , focusing on identifying weaknesses in an AI-powered assistant and understanding how prompt injection can bypass intended security</sub>](https://dev.to/victorhoang/llmborghini-tryhackme-write-up-5d2p) | TryHackMe | WEB-EXPLOITATION | Victor | DEV.to · TryHackMe |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Fri, 13 Nov 2026 | [CyLab Writeup: hashcrack<br><sub>Welcome back, hackers! In this challenge we are getting into some cryptography, and it all turns on a word that fools a lot of people&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-hashcrack-2476ead72cee?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | SoBatista | Medium · picoCTF |
 | Fri, 11 Dec 2026 | [TryHackMe AoC 2026 Side Quest 5 Walkthrough: Silent Night<br><sub>Originally published on tejapunna.in . Five winters of snow have settled over Cypher Creek. Clara, one of the five friends from Wareville, has been compromised: her laptop ran a small "depot utility", and later that night it reached out to </sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-5-walkthrough-silent-night-47d0) | TryHackMe | DIGITAL-FORENSICS | Teja | DEV.to · TryHackMe |
 | Fri, 11 Dec 2026 | [CyLab Writeup: Bit-O-Asm-1<br><sub>Welcome back, hackers! No program to run this time and no binary to pry open. Just a short block of assembly sitting in a text file, and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-bit-o-asm-1-a43e7bf556bf?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
-| Fri, 06 Nov 2026 | [CyLab Writeup: SSTI1<br><sub>Welcome back, hackers! Today we&#x2019;re solving &#x201c;SSTI1&#x201d;, a Web Exploitation challenge where the goal is to grab the flag from a simple website&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ssti1-cda28f57be41?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
