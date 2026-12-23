@@ -30,13 +30,13 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 <thead><tr><th align="left">Category</th><th align="right">Writeups</th><th align="left">Explore</th></tr></thead>
 <tbody>
 <tr><td>🌐 <strong>Web Exploitation</strong></td><td align="right"><strong>553</strong></td><td><a href="docs/WEB-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>162</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
-<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>138</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
+<tr><td>🧩 <strong>Digital Forensics</strong></td><td align="right"><strong>163</strong></td><td><a href="docs/DIGITAL-FORENSICS.md">View writeups →</a></td></tr>
+<tr><td>⚙️ <strong>Reverse Engineering</strong></td><td align="right"><strong>139</strong></td><td><a href="docs/REVERSE-ENGINEERING.md">View writeups →</a></td></tr>
 <tr><td>🔐 <strong>Cryptography</strong></td><td align="right"><strong>107</strong></td><td><a href="docs/CRYPTOGRAPHY.md">View writeups →</a></td></tr>
 <tr><td>💥 <strong>Binary Exploitation / Pwn</strong></td><td align="right"><strong>100</strong></td><td><a href="docs/BINARY-EXPLOITATION.md">View writeups →</a></td></tr>
-<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>97</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
+<tr><td>🕵️ <strong>OSINT</strong></td><td align="right"><strong>98</strong></td><td><a href="docs/OSINT.md">View writeups →</a></td></tr>
 <tr><td>🎯 <strong>Miscellaneous</strong></td><td align="right"><strong>90</strong></td><td><a href="docs/MISC.md">View writeups →</a></td></tr>
-<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>59</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
+<tr><td>🤖 <strong>AI Security</strong></td><td align="right"><strong>60</strong></td><td><a href="docs/AI-SECURITY.md">View writeups →</a></td></tr>
 <tr><td>🌍 <strong>Network</strong></td><td align="right"><strong>42</strong></td><td><a href="docs/NETWORK.md">View writeups →</a></td></tr>
 <tr><td>☁️ <strong>Cloud</strong></td><td align="right"><strong>37</strong></td><td><a href="docs/CLOUD.md">View writeups →</a></td></tr>
 <tr><td>🔌 <strong>Hardware / IoT</strong></td><td align="right"><strong>12</strong></td><td><a href="docs/HARDWARE-IOT.md">View writeups →</a></td></tr>
@@ -44,9 +44,9 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 859 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 864 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
-📚 **343 multi-category collections** also cover: Digital Forensics (172), Web Exploitation (152), Cryptography (145), OSINT (127), Reverse Engineering (125), Miscellaneous (119), Binary Exploitation / Pwn (89), Network (71), Cloud (34), AI Security (28), Mobile (26), Hardware / IoT (16). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
+📚 **344 multi-category collections** also cover: Digital Forensics (173), Web Exploitation (153), Cryptography (146), OSINT (128), Reverse Engineering (125), Miscellaneous (119), Binary Exploitation / Pwn (89), Network (71), Cloud (34), AI Security (28), Mobile (26), Hardware / IoT (16). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
 📚 **[Browse all CTF writeups by platform](docs/CTF-WRITEUPS.md)**
 <!-- HACKFEED:CATEGORIES:END -->
