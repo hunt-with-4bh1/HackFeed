@@ -12,9 +12,9 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [Cryptography](platforms/cryptography.md) — 41 entries
 - [DEV.to](platforms/dev.to.md) — 79 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 55 entries
-- [Hack The Box](platforms/hack-the-box.md) — 158 entries
+- [Hack The Box](platforms/hack-the-box.md) — 159 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 296 entries
+- [Medium](platforms/medium.md) — 298 entries
 - [OSINT](platforms/osint.md) — 32 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 54 entries
 - [Root-Me](platforms/root-me.md) — 60 entries
