@@ -1,7 +1,7 @@
 {
   "version": 3,
-  "updated_at": "2026-12-24T18:47:12.408926+00:00",
-  "total": 2465,
+  "updated_at": "2026-12-24T23:29:10.451803+00:00",
+  "total": 2474,
   "items": [
     {
       "id": "4f74e43630078b6b0236d568adec39f04b1ea946829148e049e160d42e402b6b",
@@ -5779,6 +5779,29 @@
       "collection_summary": null
     },
     {
+      "id": "7e4cb6ea91cfa42b45df649545bfaaee762adc57b2b74eaec695b3060f66ddd6",
+      "title": "TryHackMe AoC 2026 Side Quest 7 Walkthrough: Peak 404",
+      "url": "https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-7-walkthrough-peak-404-4mfm",
+      "source": "DEV.to · TryHackMe",
+      "source_id": "devto-thm",
+      "platform": "TryHackMe",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "Teja",
+      "published_at": "Tue, 22 Dec 2026 00:05:03 +0000",
+      "discovered_at": "2026-12-22T01:28:10.715450+00:00",
+      "tags": [
+        "ctf",
+        "pentesting",
+        "security",
+        "tryhackme"
+      ],
+      "summary": "Originally published on tejapunna.in . The Aurora Beacon on the summit of Peak 404 has gone dark, and the outpost that keeps it lit is split into two climbing paths that cannot finish alone. This is my writeup of Peak 404 (SQ7), Side Quest 7 of TryHackMe's Advent of Cyber 2026 (AoC 2026 SQ7), and the hardest room in the set: a two-path penetration testing challenge where every camp on the way up needs something only the other path can find. The two paths trade secrets the whole way up. Red (weather and telemetry sensors) creates the aiming key that Blue consumes. Blue (route planning and beacon aiming) holds the station serial and enrollment secret that Red consumes. You can play it as a pair, one climber per path, or solo. I played solo, which means doing both halves of every trade. Four ",
+      "priority": 80,
+      "metadata_checked": true,
+      "content_mode": "link_only"
+    },
+    {
       "id": "b4c24756f918512726da87a7fc5fd778d57a57af12ec045bbd88ba57fb9d8d44",
       "title": "The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made",
       "url": "https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-paths-ever-made-25bf",
@@ -10573,29 +10596,6 @@
       "content_mode": "link_only"
     },
     {
-      "id": "7e4cb6ea91cfa42b45df649545bfaaee762adc57b2b74eaec695b3060f66ddd6",
-      "title": "TryHackMe AoC 2026 Side Quest 7 Walkthrough: Peak 404",
-      "url": "https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-7-walkthrough-peak-404-4mfm",
-      "source": "DEV.to · CTF",
-      "source_id": "devto-ctf",
-      "platform": "DEV.to",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "Teja",
-      "published_at": "Tue, 22 Dec 2026 00:05:03 +0000",
-      "discovered_at": "2026-12-22T01:28:10.715450+00:00",
-      "tags": [
-        "ctf",
-        "pentesting",
-        "security",
-        "tryhackme"
-      ],
-      "summary": "Originally published on tejapunna.in . The Aurora Beacon on the summit of Peak 404 has gone dark, and the outpost that keeps it lit is split into two climbing paths that cannot finish alone. This is my writeup of Peak 404 (SQ7), Side Quest 7 of TryHackMe's Advent of Cyber 2026 (AoC 2026 SQ7), and the hardest room in the set: a two-path penetration testing challenge where every camp on the way up needs something only the other path can find. The two paths trade secrets the whole way up. Red (weather and telemetry sensors) creates the aiming key that Blue consumes. Blue (route planning and beacon aiming) holds the station serial and enrollment secret that Red consumes. You can play it as a pair, one climber per path, or solo. I played solo, which means doing both halves of every trade. Four ",
-      "priority": 75,
-      "metadata_checked": true,
-      "content_mode": "link_only"
-    },
-    {
       "id": "946b9266dbc288714d0d17c431dd467f8b3c70d7a990698d6932d16bac88cbce",
       "title": "Surviving the CARTP Final CTF: The Wild Ride of 'The Flag Value from BluePrint' (and How to Beat It)",
       "url": "https://dev.to/seclabs/surviving-the-cartp-final-ctf-the-wild-ride-of-the-flag-value-from-blueprint-and-how-to-beat-it-3io1",
@@ -11807,6 +11807,55 @@
       "priority": 75,
       "metadata_checked": true,
       "content_mode": "link_only"
+    },
+    {
+      "id": "0acf14da59f63807dddeb376210083eb224b852fb0b7364cb1094100ee71188a",
+      "title": "PicoCTF Glory of the Garden Writeup — Find Text Appended After an Image's Data",
+      "url": "https://dev.to/ctfdojo/picoctf-glory-of-the-garden-writeup-find-text-appended-after-an-images-data-15am",
+      "source": "DEV.to · CTF",
+      "source_id": "devto-ctf",
+      "platform": "DEV.to",
+      "type": "ctf_writeup",
+      "category": "DIGITAL-FORENSICS",
+      "author": "CTFDojo",
+      "published_at": "Thu, 24 Dec 2026 22:41:07 +0000",
+      "discovered_at": "2026-12-24T23:28:14.072067+00:00",
+      "tags": [
+        "ctf",
+        "forensics",
+        "security"
+      ],
+      "summary": "Image viewers stop reading a JPEG at its end marker ( FF D9 ), so anything written after it is invisible. strings garden.jpg | grep picoCTF finds the flag appended at the end of the file. Platform: picoGym Verified against: tan-junwei's writeup Category: Forensics Difficulty: Beginner Tools: stringsgrepxxd Challenge description The picture is a perfectly normal garden photo. The challenge hint mentions a hex editor — a clue that the answer is in the raw bytes, not the image. Provided: garden.jpg Step 1 — Search the file for readable text strings prints every run of printable characters in a file. Filter for the flag format: $ strings garden.jpg | grep picoCTF Here is a flag \"picoCTF{***}\" That's the whole solve — but it's worth understanding why the text didn't show up in the image. Step 2",
+      "priority": 75,
+      "metadata_checked": true,
+      "content_mode": "link_only"
+    },
+    {
+      "id": "fb245b86a1d605a512d1e32d5dfb5d649a1e15db229bfc70360d3fb83ef76090",
+      "title": "TCS HackQuest Season 11 — Round 1 Write-up",
+      "url": "https://medium.com/@hakeemanwar1111/tcs-hackquest-season-11-round-1-write-up-cf7f251c311d?source=rss------ctf-5",
+      "source": "Medium · CTF",
+      "source_id": "medium-ctf",
+      "platform": "Medium",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Hakeem_anwarullah",
+      "published_at": "Thu, 24 Dec 2026 19:17:32 GMT",
+      "discovered_at": "2026-12-24T23:28:13.974407+00:00",
+      "tags": [
+        "ctf",
+        "cybersecurity",
+        "ethical-hacking",
+        "tcs-hackquest"
+      ],
+      "summary": "10 challenges solved, countless lessons learned, and a step closer to Round 2. Continue reading on Medium »",
+      "priority": 75,
+      "metadata_checked": true,
+      "content_mode": "link_only",
+      "related_categories": [],
+      "challenge_tags": [],
+      "collection": false,
+      "collection_summary": null
     },
     {
       "id": "09a9cedcc7d9c58fc1db2e805fc075b2ad2029d11a1c70ce6a80afe659693ec1",
@@ -18607,6 +18656,375 @@
       "collection_summary": null
     },
     {
+      "id": "b1e40dbbe9928d7c9bfc1e3d31d117eccd190e683fe52de4b7d32b77b777bcb5",
+      "title": "EL-Gendy77/HackTheBox_Writeups",
+      "url": "https://github.com/EL-Gendy77/HackTheBox_Writeups",
+      "source": "GitHub · Hack The Box",
+      "source_id": "github-search",
+      "platform": "Hack The Box",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "EL-Gendy77",
+      "published_at": "2026-12-24T23:08:38Z",
+      "discovered_at": "2026-12-24T23:28:21.425538+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "Files: .obsidian, Task1, Task2 Files: app.json, appearance.json, core-plugins.json, workspace.json, 1.png, 2.png, 3.png, 4.png, 5.png, 6.png, 7.png, Flag Command Challenge.md, 1.png, 2.png, 3.png, 4.png, XO XO Challenge.md",
+        "technical_indicators": [],
+        "file_names": [
+          ".obsidian",
+          "Task1",
+          "Task2",
+          "app.json",
+          "appearance.json",
+          "core-plugins.json",
+          "workspace.json",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png",
+          "5.png",
+          "6.png",
+          "7.png",
+          "Flag Command Challenge.md",
+          "1.png",
+          "2.png",
+          "3.png",
+          "4.png",
+          "XO XO Challenge.md"
+        ],
+        "related_categories": [],
+        "challenge_tags": [],
+        "enriched_at": "2026-12-24T23:29:07.867104+00:00",
+        "evidence_fingerprint": "1765736468ed3e3b288d62262da0f92f4e54bdd75684c6cd7aeaed510de32ea0"
+      },
+      "enriched_at": "2026-12-24T23:29:07.867104+00:00",
+      "related_categories": [],
+      "challenge_tags": [],
+      "collection": false,
+      "collection_summary": null
+    },
+    {
+      "id": "6378445d9cdf511b5ba6ea9ece1b841b8aac6f2da299df7b5b3237441450f7cf",
+      "title": "andrazjelenc/ctf2026-public",
+      "url": "https://github.com/andrazjelenc/ctf2026-public",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "REVERSE-ENGINEERING",
+      "author": "andrazjelenc",
+      "published_at": "2026-12-24T22:59:23Z",
+      "discovered_at": "2026-12-24T23:28:17.816412+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Repository containing my Xmas Cybersecurity CTF 2026 Writeup",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "Repository containing my Xmas Cybersecurity CTF 2026 Writeup Xmas Cybersecurity CTF 2026 The competition ran from 1. December to 25. December 2026 and was hosted at ctf.andrazjelenc.com. The platform was hosted on AWS, with a focus on using managed services wherever possible to minimize infrastructure maintenance, reduce the attack surface and offload operational responsibilities to AWS. The frontend was initially planned as a static website hosted on Amazon S3 and distributed through CloudFront. However, CloudFront was not available on my AWS Free Tier account, so the approach was changed to an Amazon ECS service running an Nginx container, which served the frontend application. The backend REST API was implemented using Amazon API Gateway and two Python AWS Lambda functions. The function",
+        "technical_indicators": [
+          "rsa",
+          "reverse engineering",
+          "osint",
+          "dns",
+          "aws",
+          "cryptography"
+        ],
+        "file_names": [
+          "README.md"
+        ],
+        "related_categories": [
+          {
+            "category": "REVERSE-ENGINEERING",
+            "score": 6,
+            "evidence": [
+              "reverse engineering",
+              "reverse-engineering"
+            ]
+          },
+          {
+            "category": "CRYPTOGRAPHY",
+            "score": 4,
+            "evidence": [
+              "rsa",
+              "factorization"
+            ]
+          },
+          {
+            "category": "CLOUD",
+            "score": 2,
+            "evidence": [
+              "aws"
+            ]
+          },
+          {
+            "category": "NETWORK",
+            "score": 2,
+            "evidence": [
+              "dns"
+            ]
+          },
+          {
+            "category": "OSINT",
+            "score": 2,
+            "evidence": [
+              "osint"
+            ]
+          }
+        ],
+        "challenge_tags": [
+          "rsa",
+          "osint",
+          "dns",
+          "aws"
+        ],
+        "enriched_at": "2026-12-24T23:29:05.223296+00:00",
+        "evidence_fingerprint": "ca4d88266d0ab3b0f32734a87c9b536223a6ba6075fea63d7a70ad84936c99fb"
+      },
+      "enriched_at": "2026-12-24T23:29:05.223296+00:00",
+      "related_categories": [
+        {
+          "category": "REVERSE-ENGINEERING",
+          "score": 6,
+          "evidence": [
+            "reverse engineering",
+            "reverse-engineering"
+          ]
+        },
+        {
+          "category": "CRYPTOGRAPHY",
+          "score": 4,
+          "evidence": [
+            "rsa",
+            "factorization"
+          ]
+        },
+        {
+          "category": "CLOUD",
+          "score": 2,
+          "evidence": [
+            "aws"
+          ]
+        },
+        {
+          "category": "NETWORK",
+          "score": 2,
+          "evidence": [
+            "dns"
+          ]
+        },
+        {
+          "category": "OSINT",
+          "score": 2,
+          "evidence": [
+            "osint"
+          ]
+        }
+      ],
+      "challenge_tags": [
+        "rsa",
+        "osint",
+        "dns",
+        "aws"
+      ],
+      "collection": true,
+      "collection_summary": "Covers Reverse Engineering (reverse engineering, reverse-engineering), Cryptography (rsa, factorization), Cloud (aws), Network (dns) and OSINT (osint) — categories detected from the repository README listing.",
+      "ai_category": "REVERSE-ENGINEERING",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T23:29:08.487435+00:00",
+      "classification_evidence": [
+        "reverse engineering"
+      ],
+      "evidence_fingerprint": "ca4d88266d0ab3b0f32734a87c9b536223a6ba6075fea63d7a70ad84936c99fb",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T23:29:08.487435+00:00",
+      "ai_category_model": "keyword-rules"
+    },
+    {
+      "id": "ea7d64af4d60d7e9a92ab351caa2def87e491348fc5cf4e96cf8be2d435efdc7",
+      "title": "souha1997manai/CTF-and-daily-hacks",
+      "url": "https://github.com/souha1997manai/CTF-and-daily-hacks",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "souha1997manai",
+      "published_at": "2026-12-24T22:03:04Z",
+      "discovered_at": "2026-12-24T23:28:17.811687+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Writeups, walkthroughs, and security takeaways from my Daily Hack micro-challenges and CTF exercises",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "Writeups, walkthroughs, and security takeaways from my Daily Hack micro-challenges and CTF exercises \"CTF-and-daily-hacks\" is a collection of my writeups, notes, and solutions from daily cybersecurity micro-challenges and Capture The Flag CTF competitions I solved or tried to . Each folder in the repo represents one activity, and breaks down the problem, my analysis and solving process, the solution, and the real-world security takeaway or how to fix the vulnerability concerned . Topics include cryptography, web and network security and more in the unending field of cybersecurity... Built to document and share my learning journey in the world of ethical hacking and CTFs. Files: Daily Hack 55 Decrypt the Ransom Note.md, Daily Hack 95 — Who Signs Your Token.md, README.md",
+        "technical_indicators": [
+          "cryptography"
+        ],
+        "file_names": [
+          "Daily Hack #55_ Decrypt the Ransom Note.md",
+          "Daily Hack #95 — Who Signs Your Token.md",
+          "README.md"
+        ],
+        "related_categories": [],
+        "challenge_tags": [],
+        "enriched_at": "2026-12-24T23:29:01.209947+00:00",
+        "evidence_fingerprint": "c0bcb00f9d796181613967b262787c4b5f1fbb78d5760085a9faa2fba802f8fa"
+      },
+      "enriched_at": "2026-12-24T23:29:01.209947+00:00",
+      "related_categories": [],
+      "challenge_tags": [],
+      "collection": false,
+      "collection_summary": null
+    },
+    {
+      "id": "1c5910db6f5ae32e890c68f40fb14322ce2ca55ee89897b7ffca3cafd54a3998",
+      "title": "KolHost/ctf_writeup",
+      "url": "https://github.com/KolHost/ctf_writeup",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "KolHost",
+      "published_at": "2026-12-24T20:52:59Z",
+      "discovered_at": "2026-12-24T23:28:17.815656+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Writeups for ctfs",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "Writeups for ctfs Files: .gitignore, SkillBit Files: hiding deep within.md",
+        "technical_indicators": [],
+        "file_names": [
+          ".gitignore",
+          "SkillBit",
+          "hiding_deep_within.md"
+        ],
+        "related_categories": [],
+        "challenge_tags": [],
+        "enriched_at": "2026-12-24T23:29:03.440224+00:00",
+        "evidence_fingerprint": "dba603289f7a99475daf948fbd00eee4bd84f099d885e272024934fa1785db80"
+      },
+      "enriched_at": "2026-12-24T23:29:03.440224+00:00",
+      "related_categories": [],
+      "challenge_tags": [],
+      "collection": false,
+      "collection_summary": null
+    },
+    {
+      "id": "809e5c77a834e4e7ae7ecad89d77c3ae927697b1a841b140273a897f308f854e",
+      "title": "gege-circle/.github",
+      "url": "https://github.com/gege-circle/.github",
+      "source": "GitHub · AI Security",
+      "source_id": "github-search",
+      "platform": "AI Security",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "gege-circle",
+      "published_at": "2026-12-24T19:40:18Z",
+      "discovered_at": "2026-11-21T20:39:51.890420+00:00",
+      "tags": [
+        "a-soul",
+        "acfun",
+        "bilibili",
+        "china",
+        "ctf",
+        "gege-circle",
+        "github",
+        "message-board",
+        "vtuber",
+        "vup"
+      ],
+      "summary": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here. 缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识别比赛 996icu 预测结果导出 赖伟林刺杀小说家 购物商场 英语词汇量小程序 联级选择器Bitcoin区块链 技术面试必备基础知识 Leetcode 计算机操作系统 计算机网络 系统设计 Java学习 面试指南 一份涵盖大部分 Java 程序员所需要掌握的核心知识 准备 Java 面试 首选 JavaGuide Python 1 天从新手到大师刷算法全靠套路 认准 labuladong 就够了 免费的计算机编程类中文书籍 欢迎投稿用动画的形式呈现解LeetCode题目的思路 互联网 Java 工程师进阶知识完全扫盲 涵盖高并发 分布式 高可用 微服务 海量数据处理等领域知识后端架构师技术图谱mall项目是一套电商系统 包括前台商城系统及后台管理系统 基于SpringBoot MyBatis实现 采用Docker容器化部署 前台商城系统包含首页门户 商品推荐 商品搜索 商品展示 购物车 订单流程 会员中心 客户服务 帮助中心等模块 后台管理系统包含商品管理 订单管理 会员管理 促销管理 运营管理 内容管理 统计报表 财务管理 权限管理 设置等模块 微信小程序开发资源汇总 最全中华古诗",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "link_only"
+    },
+    {
+      "id": "f5dded1e32702ee7e4ae2953ec6993b7a224e408538aac9ede1d49ad51ef55cb",
+      "title": "zpc1314521/PCL2",
+      "url": "https://github.com/zpc1314521/PCL2",
+      "source": "GitHub · AI Security",
+      "source_id": "github-search",
+      "platform": "AI Security",
+      "type": "ctf_writeup",
+      "category": "WEB-EXPLOITATION",
+      "author": "zpc1314521",
+      "published_at": "2026-12-24T19:29:47Z",
+      "discovered_at": "2026-11-21T20:39:51.899400+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班“红色仕途翻身，所以王的本质是极左的。他是在上海底层弄堂长大的，因其本性也促成其瘪三下三滥个性，所以也都说他有易主“变色龙”哈巴狗“的天性。大陆像王沪宁这样学马列政治所谓\"法学\"专业的人，在除朝鲜古巴所有国家特别是在文明发达国家是无法找到专业对口工作必定失业，唯独在大陆却是重用的紧缺“人才”，6.4后中共信仰大危机更是最重用的救党“人才”。这也就是像王沪宁此类工农兵假“大学生”平步青云的原因，他们最熟悉毛泽东历次运动的宫庭内斗经验手段和残酷的阶级斗争等暴力恐怖的“政治学”。王沪宁能平步青云靠他这马毛伪“政治学”资本和头衔，不是什么真才实学，能干实事有点真才实学的或许在他手下的谋士及秘书班子中可以找到。王沪宁的“真才实学”只不过是一个只读四年小学的人，大半辈子在社会上磨炼特别是在中共官场滚打炼出的的手段和经验而已，他和习近平等保送的工农兵假“大学生”都一样，无法从事原“专业”都凭红资本而从政。六四学运期间各界一边倒支持学生，王沪宁一度去法国躲避和筹谋，他还加入了反学运签名，成为极少有的反学运者仕途突显，在六四和苏联垮台后中共意识形态危机，江泽民上台看上唯一能应急的王沪宁聚谋士泡制的\"稳定统一领导\"和之后的\"新权威\"谬论。左转被邓小平南巡阻止后，王策划顺邓经济改革却将政治改革逐步全面终止和倒退，泡制“三个代表”为极左转建立庞大牢固的红色既得利益集团。因此六四后各重大决策和危机难题都摆在中共中央政策研究室王沪宁桌面上，使王沪",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "link_only"
+    },
+    {
+      "id": "1e2eecfc9b33888025ee6da6638d7196deadaa9f15edcddf886bec90d8098c93",
+      "title": "Geister01/CTF-Writeups",
+      "url": "https://github.com/Geister01/CTF-Writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Geister01",
+      "published_at": "2026-12-24T19:04:18Z",
+      "discovered_at": "2026-12-24T23:28:17.815347+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "Files: ieee-cybersec-v2 Files: paper-constellation",
+        "technical_indicators": [],
+        "file_names": [
+          "ieee-cybersec-v2",
+          "paper-constellation"
+        ],
+        "related_categories": [],
+        "challenge_tags": [],
+        "enriched_at": "2026-12-24T23:29:02.312426+00:00",
+        "evidence_fingerprint": "a101e3d50bee9e363acf195829ee7ed5ffc4b1b65b62d7ea1d8daa624eda1dfd"
+      },
+      "enriched_at": "2026-12-24T23:29:02.312426+00:00",
+      "related_categories": [],
+      "challenge_tags": [],
+      "collection": false,
+      "collection_summary": null
+    },
+    {
       "id": "7c036e317adbf5ea74e33c2c286208a075cca0502239c5ea0b208f920fb85250",
       "title": "cirosantilli/china-dictatorship",
       "url": "https://github.com/cirosantilli/china-dictatorship",
@@ -18713,35 +19131,6 @@
       "related_needs_folders": true
     },
     {
-      "id": "809e5c77a834e4e7ae7ecad89d77c3ae927697b1a841b140273a897f308f854e",
-      "title": "gege-circle/.github",
-      "url": "https://github.com/gege-circle/.github",
-      "source": "GitHub · AI Security",
-      "source_id": "github-search",
-      "platform": "AI Security",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "gege-circle",
-      "published_at": "2026-12-24T18:02:21Z",
-      "discovered_at": "2026-11-21T20:39:51.890420+00:00",
-      "tags": [
-        "a-soul",
-        "acfun",
-        "bilibili",
-        "china",
-        "ctf",
-        "gege-circle",
-        "github",
-        "message-board",
-        "vtuber",
-        "vup"
-      ],
-      "summary": "这里是GitHub的草场，也是戈戈圈爱好者的交流地，主要讨论动漫、游戏、科技、人文、生活等所有话题，欢迎各位小伙伴们在此讨论趣事。This is GitHub grassland, and the community place for Gege circle lovers, mainly discusses anime, games, technology, lifing and other topics. You are welcome to share interest things here. 缺氧修改器 捏脸 反光板 MySQL数据库 玉米杂草数据集 销售系统开发 疫情期间网民情绪识别比赛 996icu 预测结果导出 赖伟林刺杀小说家 购物商场 英语词汇量小程序 联级选择器Bitcoin区块链 技术面试必备基础知识 Leetcode 计算机操作系统 计算机网络 系统设计 Java学习 面试指南 一份涵盖大部分 Java 程序员所需要掌握的核心知识 准备 Java 面试 首选 JavaGuide Python 1 天从新手到大师刷算法全靠套路 认准 labuladong 就够了 免费的计算机编程类中文书籍 欢迎投稿用动画的形式呈现解LeetCode题目的思路 互联网 Java 工程师进阶知识完全扫盲 涵盖高并发 分布式 高可用 微服务 海量数据处理等领域知识后端架构师技术图谱mall项目是一套电商系统 包括前台商城系统及后台管理系统 基于SpringBoot MyBatis实现 采用Docker容器化部署 前台商城系统包含首页门户 商品推荐 商品搜索 商品展示 购物车 订单流程 会员中心 客户服务 帮助中心等模块 后台管理系统包含商品管理 订单管理 会员管理 促销管理 运营管理 内容管理 统计报表 财务管理 权限管理 设置等模块 微信小程序开发资源汇总 最全中华古诗",
-      "priority": 70,
-      "metadata_checked": true,
-      "content_mode": "link_only"
-    },
-    {
       "id": "1a5bcc1521c045b4948ffdf442fb099b40e23b6475a204becd52a59c34b66fec",
       "title": "olivrsec/writeups",
       "url": "https://github.com/olivrsec/writeups",
@@ -18761,6 +19150,10 @@
       "priority": 70,
       "metadata_checked": true,
       "content_mode": "excerpt",
+      "ai_category": "WEB-EXPLOITATION",
+      "ai_category_model": "keyword-rules",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
       "enrichment": {
         "source": "github-readme",
         "excerpt": "ctf writeups CTF Writeups My writeups for TryHackMe rooms and CTF challenges. Each one shows the recon, the bugs I found, and how I got each flag. Note: flag values and room answers are redacted , so these don't spoil the rooms. The method is all here. Advent of Cyber 2026 Writeup Category --- --- SQ1 — The Unwinnable Game Aoc%202026/SQ1%20The%20Unwinnable%20Game/writeup.md Web — client-side score forging, privesc SQ2 — Box Office Aoc%202026/SQ2%20Box%20Office/writeup.md Forensics / Stego / Reversing SQ3 — What's the Diagnosis? Aoc%202026/SQ3%20Whats%20the%20Diagnosis/writeup.md OSINT / DICOM / Linux privesc BHack 2026 Writeup Category --- --- Plant Photographer BHack%202026/Plant%20Photographer/Plant%20Photographer.md Web — SSRF, LFI, Werkzeug PIN neighbour BHack%202026/neighbour/writeup.",
@@ -18821,6 +19214,14 @@
         "evidence_fingerprint": "34611d8eff1e0a8bc8fcdea6c3ddadb2133c53ce54bfa51be83411be06be3b2e"
       },
       "enriched_at": "2026-12-24T18:47:03.376022+00:00",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T18:47:10.424514+00:00",
+      "classification_evidence": [
+        "ssrf",
+        "idor",
+        "lfi"
+      ],
+      "evidence_fingerprint": "34611d8eff1e0a8bc8fcdea6c3ddadb2133c53ce54bfa51be83411be06be3b2e",
       "related_categories": [
         {
           "category": "WEB-EXPLOITATION",
@@ -18853,40 +19254,7 @@
         "osint"
       ],
       "collection": true,
-      "collection_summary": "Covers Web Exploitation (ssrf, idor, lfi), OSINT (osint) and Reverse Engineering (reversing) — categories detected from the repository README listing.",
-      "ai_category": "WEB-EXPLOITATION",
-      "classification_method": "RULE",
-      "classified_at": "2026-12-24T18:47:10.424514+00:00",
-      "classification_evidence": [
-        "ssrf",
-        "idor",
-        "lfi"
-      ],
-      "evidence_fingerprint": "34611d8eff1e0a8bc8fcdea6c3ddadb2133c53ce54bfa51be83411be06be3b2e",
-      "ai_category_checked": true,
-      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
-      "ai_category_model": "keyword-rules"
-    },
-    {
-      "id": "f5dded1e32702ee7e4ae2953ec6993b7a224e408538aac9ede1d49ad51ef55cb",
-      "title": "zpc1314521/PCL2",
-      "url": "https://github.com/zpc1314521/PCL2",
-      "source": "GitHub · AI Security",
-      "source_id": "github-search",
-      "platform": "AI Security",
-      "type": "ctf_writeup",
-      "category": "WEB-EXPLOITATION",
-      "author": "zpc1314521",
-      "published_at": "2026-12-24T17:24:28Z",
-      "discovered_at": "2026-11-21T20:39:51.899400+00:00",
-      "tags": [
-        "ctf",
-        "github"
-      ],
-      "summary": "[stays mad] 反PCL宣传库。Anti PCL propaganda. 大陆修宪香港恶法台湾武统朝鲜毁约美中冷战等都是王沪宁愚弄习思想极左命运共同体的大策划中共窃国这半个多世纪所犯下的滔天罪恶，前期是毛泽东策划的，中期6.4前后是邓小平策划的，黄牛数据分析后期是毛的极左追随者三朝罪恶元凶王沪宁策划的。王沪宁高小肆业因文革政治和情报需要保送“学院外语班“红色仕途翻身，所以王的本质是极左的。他是在上海底层弄堂长大的，因其本性也促成其瘪三下三滥个性，所以也都说他有易主“变色龙”哈巴狗“的天性。大陆像王沪宁这样学马列政治所谓\"法学\"专业的人，在除朝鲜古巴所有国家特别是在文明发达国家是无法找到专业对口工作必定失业，唯独在大陆却是重用的紧缺“人才”，6.4后中共信仰大危机更是最重用的救党“人才”。这也就是像王沪宁此类工农兵假“大学生”平步青云的原因，他们最熟悉毛泽东历次运动的宫庭内斗经验手段和残酷的阶级斗争等暴力恐怖的“政治学”。王沪宁能平步青云靠他这马毛伪“政治学”资本和头衔，不是什么真才实学，能干实事有点真才实学的或许在他手下的谋士及秘书班子中可以找到。王沪宁的“真才实学”只不过是一个只读四年小学的人，大半辈子在社会上磨炼特别是在中共官场滚打炼出的的手段和经验而已，他和习近平等保送的工农兵假“大学生”都一样，无法从事原“专业”都凭红资本而从政。六四学运期间各界一边倒支持学生，王沪宁一度去法国躲避和筹谋，他还加入了反学运签名，成为极少有的反学运者仕途突显，在六四和苏联垮台后中共意识形态危机，江泽民上台看上唯一能应急的王沪宁聚谋士泡制的\"稳定统一领导\"和之后的\"新权威\"谬论。左转被邓小平南巡阻止后，王策划顺邓经济改革却将政治改革逐步全面终止和倒退，泡制“三个代表”为极左转建立庞大牢固的红色既得利益集团。因此六四后各重大决策和危机难题都摆在中共中央政策研究室王沪宁桌面上，使王沪",
-      "priority": 70,
-      "metadata_checked": true,
-      "content_mode": "link_only"
+      "collection_summary": "Covers Web Exploitation (ssrf, idor, lfi), OSINT (osint) and Reverse Engineering (reversing) — categories detected from the repository README listing."
     },
     {
       "id": "42baa99c049e35dcd790e3b6b5c6b5e34301a34f4f713d3e746fb1dc3847d413",
@@ -18908,6 +19276,10 @@
       "priority": 70,
       "metadata_checked": true,
       "content_mode": "excerpt",
+      "ai_category": "WEB-EXPLOITATION",
+      "ai_category_model": "keyword-rules",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
       "enrichment": {
         "source": "github-readme",
         "excerpt": "CTF & lab writeups — own cyber-range sanitized + PortSwigger Web Security Academy 🧪 Security Writeups Разборы CTF-задач и лабораторий по безопасности веб-приложений. Цель — показать методологию: от разведки до эксплуатации и privesc, с объяснением техник. ⚠️ Публикуются только учебные и собственные лабораторные материалы. Разборы реальных bug-bounty программ сюда не входят правила программ / NDA . Флаги и учётные данные в разборах намеренно скрыты . 📁 Содержание 🏙️ AUESCity — собственный киберполигон ./auescity Изолированная лаборатория из 7 уязвимых сервисов дипломный проект , каждый с цепочкой : Сервис Стек Техники -------- ------ --------- CityHall Apache / PHP File Upload → Cron PrivEsc Hospital Python / Flask SQLi → SSH Key → Python lib hijack Mall Node.js / Express JWT Key Confusion ",
@@ -18999,6 +19371,19 @@
         "evidence_fingerprint": "46544467d3d717b9846c54c41da2da9b5417af93d1a7b0634529a617e76cc56f"
       },
       "enriched_at": "2026-12-24T18:47:04.404311+00:00",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T18:47:10.424514+00:00",
+      "classification_evidence": [
+        "sqli",
+        "xss",
+        "ssrf",
+        "ssti",
+        "csrf",
+        "xxe",
+        "lfi",
+        "jwt"
+      ],
+      "evidence_fingerprint": "46544467d3d717b9846c54c41da2da9b5417af93d1a7b0634529a617e76cc56f",
       "related_categories": [
         {
           "category": "WEB-EXPLOITATION",
@@ -19043,24 +19428,7 @@
         "docker"
       ],
       "collection": true,
-      "collection_summary": "Covers Web Exploitation (sqli, xss, ssrf), Cloud (docker) and Digital Forensics (wireshark) — categories detected from the repository README listing.",
-      "ai_category": "WEB-EXPLOITATION",
-      "classification_method": "RULE",
-      "classified_at": "2026-12-24T18:47:10.424514+00:00",
-      "classification_evidence": [
-        "sqli",
-        "xss",
-        "ssrf",
-        "ssti",
-        "csrf",
-        "xxe",
-        "lfi",
-        "jwt"
-      ],
-      "evidence_fingerprint": "46544467d3d717b9846c54c41da2da9b5417af93d1a7b0634529a617e76cc56f",
-      "ai_category_checked": true,
-      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
-      "ai_category_model": "keyword-rules"
+      "collection_summary": "Covers Web Exploitation (sqli, xss, ssrf), Cloud (docker) and Digital Forensics (wireshark) — categories detected from the repository README listing."
     },
     {
       "id": "7740a2bfe28f08d3981a03710550bbdad51c333894f2d50bb151402f5ac9e5cf",
@@ -19196,6 +19564,10 @@
       "priority": 70,
       "metadata_checked": true,
       "content_mode": "excerpt",
+      "ai_category": "REVERSE-ENGINEERING",
+      "ai_category_model": "keyword-rules",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
       "enrichment": {
         "source": "github-readme",
         "excerpt": "Hands-on CTF challenge writeups and cybersecurity learning journey. Topics: binary-exploitation, ctf, ctf-writeups, cybersecurity, cylab, digital-forensics, linux, python, reverse-engineering-tools, soc-analyst CyLab Security Academy — CTF Writeups ! CTF Completion Milestone ctf-milestone.png My first Capture the Flag learning milestone! Learner: Md Shadman Siyam Learning path: The Beginner's Guide to the Challenge Library — CyLab Security Academy Completion: 24 December 2026 Progress: 28/28 modules 24 challenges + 4 reading modules Overview I completed my first CTF learning path to build practical cybersecurity foundations for my journey toward SOC analysis. I practiced Linux, Python, encoding, hashing, file analysis, web inspection, and introductory reverse engineering and binary exploit",
@@ -19238,6 +19610,14 @@
         "evidence_fingerprint": "2b0b5cd845226a49a6e149fbf9cf9895af87b8ae7ed8838a6d329a1fbd479d3a"
       },
       "enriched_at": "2026-12-24T18:47:06.166858+00:00",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T18:47:10.424514+00:00",
+      "classification_evidence": [
+        "reverse engineering",
+        "reverse-engineering",
+        "reverse (topics/tag)"
+      ],
+      "evidence_fingerprint": "2b0b5cd845226a49a6e149fbf9cf9895af87b8ae7ed8838a6d329a1fbd479d3a",
       "related_categories": [
         {
           "category": "REVERSE-ENGINEERING",
@@ -19265,19 +19645,7 @@
       ],
       "challenge_tags": [],
       "collection": true,
-      "collection_summary": "Covers Reverse Engineering (reverse engineering, reverse-engineering, reverse (topics/tag)), Binary Exploitation / Pwn (binary exploitation) and Digital Forensics (forensics (topics/tag)) — categories detected from the repository README listing.",
-      "ai_category": "REVERSE-ENGINEERING",
-      "classification_method": "RULE",
-      "classified_at": "2026-12-24T18:47:10.424514+00:00",
-      "classification_evidence": [
-        "reverse engineering",
-        "reverse-engineering",
-        "reverse (topics/tag)"
-      ],
-      "evidence_fingerprint": "2b0b5cd845226a49a6e149fbf9cf9895af87b8ae7ed8838a6d329a1fbd479d3a",
-      "ai_category_checked": true,
-      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
-      "ai_category_model": "keyword-rules"
+      "collection_summary": "Covers Reverse Engineering (reverse engineering, reverse-engineering, reverse (topics/tag)), Binary Exploitation / Pwn (binary exploitation) and Digital Forensics (forensics (topics/tag)) — categories detected from the repository README listing."
     },
     {
       "id": "c74432d4848fe0ec057416c3a7c80bbfb8600878ee6609585709038ea8120f30",
@@ -19299,6 +19667,10 @@
       "priority": 70,
       "metadata_checked": true,
       "content_mode": "excerpt",
+      "ai_category": "REVERSE-ENGINEERING",
+      "ai_category_model": "keyword-rules",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
       "enrichment": {
         "source": "github-readme",
         "excerpt": "NEXSEC 2025 CTF write-up Write-up by team InsyaAllah Final for the NEXSEC 2025 Intervarsity Cyber Forensic Capture Challenge. We placed 5th in the national finale. Read the full write-up PDF, 71 pages WRITEUP%20MCMC.pdf Team Handle Name Challenges written up --- --- --- 171k Razlan bin Ramli 29 Mejik Abdul Haziq bin Sujif 12 Pokok Mohamad Aiman bin Hasan 16 The PDF names the author of every solution. My challenges Pokok Challenge Category What I did --- --- --- Residual Implant Reverse engineering Found the XOR key generator in a decompiled binary and scripted the decryption to reveal its command server Breadcrumbs 1 to 5 Incident response Used web access logs to identify the attacker, the uploaded web shell and the commands run through it Breadcrumbs 6 to 13 Incident response Followed the",
@@ -19342,6 +19714,12 @@
         "evidence_fingerprint": "a26d2da089f134762862f046b871e5e184cd669ad06991e4b4555ed7b7eba9cc"
       },
       "enriched_at": "2026-12-24T18:47:07.963690+00:00",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T18:47:10.424514+00:00",
+      "classification_evidence": [
+        "reverse engineering"
+      ],
+      "evidence_fingerprint": "a26d2da089f134762862f046b871e5e184cd669ad06991e4b4555ed7b7eba9cc",
       "related_categories": [
         {
           "category": "REVERSE-ENGINEERING",
@@ -19370,17 +19748,7 @@
         "wireshark"
       ],
       "collection": true,
-      "collection_summary": "Covers Reverse Engineering (reverse engineering), Cryptography (xor) and Digital Forensics (wireshark) — categories detected from the repository README listing.",
-      "ai_category": "REVERSE-ENGINEERING",
-      "classification_method": "RULE",
-      "classified_at": "2026-12-24T18:47:10.424514+00:00",
-      "classification_evidence": [
-        "reverse engineering"
-      ],
-      "evidence_fingerprint": "a26d2da089f134762862f046b871e5e184cd669ad06991e4b4555ed7b7eba9cc",
-      "ai_category_checked": true,
-      "ai_category_checked_at": "2026-12-24T18:47:10.424514+00:00",
-      "ai_category_model": "keyword-rules"
+      "collection_summary": "Covers Reverse Engineering (reverse engineering), Cryptography (xor) and Digital Forensics (wireshark) — categories detected from the repository README listing."
     },
     {
       "id": "3b97ef08cacba624481bfc80a85740d6a5233be9bd91b097ad6de270e5f3eab7",
@@ -23418,9 +23786,9 @@
       "id": "40dc9631a6284c0fdf222f442d89743bd17d38c367dbe970e275dc4cb509a892",
       "title": "srioo10/cs-week-ctf",
       "url": "https://github.com/srioo10/cs-week-ctf",
-      "source": "GitHub · CTF writeups",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "CTF writeups",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "CRYPTOGRAPHY",
       "author": "srioo10",
@@ -26197,10 +26565,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:36.983424+00:00",
+        "enriched_at": "2026-12-24T23:28:36.958412+00:00",
         "evidence_fingerprint": "c638677531e73bf909370b0b063506ae74b8905eb3095df75af8bbd37c7c8812"
       },
-      "enriched_at": "2026-12-24T18:46:36.983424+00:00",
+      "enriched_at": "2026-12-24T23:28:36.958412+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -30889,10 +31257,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:39.496174+00:00",
+        "enriched_at": "2026-12-24T23:28:39.413483+00:00",
         "evidence_fingerprint": "107b327822686aebe212cc8cfdab2b8a5422bf7ef9697e76b87b2ae01e0d2dd6"
       },
-      "enriched_at": "2026-12-24T18:46:39.496174+00:00",
+      "enriched_at": "2026-12-24T23:28:39.413483+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -35892,10 +36260,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:41.361206+00:00",
+        "enriched_at": "2026-12-24T23:28:41.074559+00:00",
         "evidence_fingerprint": "12794cf94996e8eeda61488f054d6604ad0fb393c0615777f9ce86ba2c9dbe8d"
       },
-      "enriched_at": "2026-12-24T18:46:41.361206+00:00",
+      "enriched_at": "2026-12-24T23:28:41.074559+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -43342,9 +43710,9 @@
       "id": "25e3348f2dc7392a31f4edaaf4a109ee79f94c7f0b1ddf5519b69dc335558c60",
       "title": "putbullet/CTF-Writeups",
       "url": "https://github.com/putbullet/CTF-Writeups",
-      "source": "GitHub · CTF writeups",
+      "source": "GitHub · CTF writeup",
       "source_id": "github-search",
-      "platform": "CTF writeups",
+      "platform": "CTF writeup",
       "type": "ctf_writeup",
       "category": "UNCATEGORIZED",
       "author": "putbullet",
@@ -43712,10 +44080,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:43.726742+00:00",
+        "enriched_at": "2026-12-24T23:28:43.443462+00:00",
         "evidence_fingerprint": "8ff2410d9097fa0634544f6b47537e1eaa35370e5c7cf44633614c5fb0369b77"
       },
-      "enriched_at": "2026-12-24T18:46:43.726742+00:00",
+      "enriched_at": "2026-12-24T23:28:43.443462+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -47661,10 +48029,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:44.629714+00:00",
+        "enriched_at": "2026-12-24T23:28:44.322954+00:00",
         "evidence_fingerprint": "67417030f8d082ad5579ad783b0938a4404bb33e0e6c4a980b22056e7b1b7ff7"
       },
-      "enriched_at": "2026-12-24T18:46:44.629714+00:00",
+      "enriched_at": "2026-12-24T23:28:44.322954+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -49714,10 +50082,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:45.512924+00:00",
+        "enriched_at": "2026-12-24T23:28:45.322972+00:00",
         "evidence_fingerprint": "c681fe31a8f1e40e5d8848a676a0f09fbbc5d317eceeff41bc6b0c4f63a3679c"
       },
-      "enriched_at": "2026-12-24T18:46:45.512924+00:00",
+      "enriched_at": "2026-12-24T23:28:45.322972+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -58777,10 +59145,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:48.867892+00:00",
+        "enriched_at": "2026-12-24T23:28:48.607545+00:00",
         "evidence_fingerprint": "1a1223371431bcd32e2a07ceb51c0d5a482a4af12e0ed467088d9a5876460bd5"
       },
-      "enriched_at": "2026-12-24T18:46:48.867892+00:00",
+      "enriched_at": "2026-12-24T23:28:48.607545+00:00",
       "related_needs_folders": true
     },
     {
@@ -59000,10 +59368,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:49.871257+00:00",
+        "enriched_at": "2026-12-24T23:28:49.415157+00:00",
         "evidence_fingerprint": "0032781fa7cefac5e40129778b44992556dc61c3ee95f09271358698f687800e"
       },
-      "enriched_at": "2026-12-24T18:46:49.871257+00:00",
+      "enriched_at": "2026-12-24T23:28:49.415157+00:00",
       "related_needs_folders": true
     },
     {
@@ -64205,10 +64573,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:50.929903+00:00",
+        "enriched_at": "2026-12-24T23:28:50.428424+00:00",
         "evidence_fingerprint": "9f21a2602b4080c9f522c88bad5832aec875c399044e287fcc42dcfcfa116844"
       },
-      "enriched_at": "2026-12-24T18:46:50.929903+00:00",
+      "enriched_at": "2026-12-24T23:28:50.428424+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -68220,10 +68588,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:52.095499+00:00",
+        "enriched_at": "2026-12-24T23:28:51.561351+00:00",
         "evidence_fingerprint": "d4d401778e5fd2dfbdeeaa4c45affd24c20dd238238271e20a9fde11120f5377"
       },
-      "enriched_at": "2026-12-24T18:46:52.095499+00:00",
+      "enriched_at": "2026-12-24T23:28:51.561351+00:00",
       "related_needs_folders": true
     },
     {
@@ -68681,10 +69049,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:53.724347+00:00",
+        "enriched_at": "2026-12-24T23:28:53.136694+00:00",
         "evidence_fingerprint": "a59922b3344ea9cf56de0d1dc5bc274994fea188903e00530c29398eb3885afb"
       },
-      "enriched_at": "2026-12-24T18:46:53.724347+00:00",
+      "enriched_at": "2026-12-24T23:28:53.136694+00:00",
       "related_needs_folders": true
     },
     {
@@ -69144,10 +69512,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:54.596201+00:00",
+        "enriched_at": "2026-12-24T23:28:54.028374+00:00",
         "evidence_fingerprint": "dda7ec01981450912bdcdaa86df3ff789bfe27849fc70e87ba0d2daee0cd5910"
       },
-      "enriched_at": "2026-12-24T18:46:54.596201+00:00",
+      "enriched_at": "2026-12-24T23:28:54.028374+00:00",
       "related_needs_folders": true
     },
     {
@@ -72212,10 +72580,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:55.499821+00:00",
+        "enriched_at": "2026-12-24T23:28:54.922335+00:00",
         "evidence_fingerprint": "3f497930eb018e92cd45565c5d7ad22226327615fe1570e9a2d87c241bed21b2"
       },
-      "enriched_at": "2026-12-24T18:46:55.499821+00:00",
+      "enriched_at": "2026-12-24T23:28:54.922335+00:00",
       "related_needs_folders": true
     },
     {
@@ -74722,10 +75090,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:56.407153+00:00",
+        "enriched_at": "2026-12-24T23:28:55.884139+00:00",
         "evidence_fingerprint": "14fec1749b021bdaf566ea51ef233d6357a4decbbae1579e08f3a2238abc0419"
       },
-      "enriched_at": "2026-12-24T18:46:56.407153+00:00",
+      "enriched_at": "2026-12-24T23:28:55.884139+00:00",
       "related_needs_folders": true
     },
     {
@@ -79586,10 +79954,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:57.722500+00:00",
+        "enriched_at": "2026-12-24T23:28:57.177902+00:00",
         "evidence_fingerprint": "773b0a2d78e7db9ba2bb369aa8bc9338411b17968b77aae6803db525df987591"
       },
-      "enriched_at": "2026-12-24T18:46:57.722500+00:00",
+      "enriched_at": "2026-12-24T23:28:57.177902+00:00",
       "related_needs_folders": true
     },
     {
@@ -89430,6 +89798,81 @@
       ],
       "collection": true,
       "collection_summary": "Covers Cloud (aws) and Web Exploitation (web (folder)) — categories detected from the repository README listing."
+    },
+    {
+      "id": "50863709f3d1cc298ee1013761664997a23142616e96c78d2df2582c746368c4",
+      "title": "strnb/writeups",
+      "url": "https://github.com/strnb/writeups",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "DIGITAL-FORENSICS",
+      "author": "strnb",
+      "published_at": "2026-11-02T15:44:11Z",
+      "discovered_at": "2026-12-24T23:28:17.816028+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "writeups from ctfs",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "writeups from ctfs CTF writeups Разборы задач с соревнований по информационной безопасности: ход решения, использованные инструменты и ошибки, на которые я наступил по пути. Содержание Событие Задача Категории Инструменты Разбор --- --- --- --- --- HICyberCON 2026 dead-air Station KESTREL Forensics, Steganography, Cryptography Audacity, Python , , , Читать HICyberCON2026/writeup dead-air.md HICyberCON 2026 · dead-air В стереозаписи спрятаны два независимых сообщения: в левом канале — азбука Морзе, в правом — текст, нарисованный в спектрограмме. Пароль из спектрограммы открывает архив с логбуком и кодпадом, а шифртекст из глифов расшифровывается шифром Виженера с ключом по модулю 37. Файлы задачи лежат в папке HICyberCON2026/ . Структура Каждый разбор хранится в папке своего соревнования; ф",
+        "technical_indicators": [
+          "steganography",
+          "cryptography",
+          "forensics"
+        ],
+        "file_names": [
+          "HICyberCON2026",
+          "README.md",
+          "dead-air.zip",
+          "writeup_dead-air.md"
+        ],
+        "related_categories": [
+          {
+            "category": "DIGITAL-FORENSICS",
+            "score": 2,
+            "evidence": [
+              "steganography"
+            ]
+          }
+        ],
+        "challenge_tags": [
+          "steganography"
+        ],
+        "enriched_at": "2026-12-24T23:29:04.442496+00:00",
+        "evidence_fingerprint": "2edf3232769407ae640b93b8bc1385dd06a34c53a40dd7aba4329354490c1674"
+      },
+      "enriched_at": "2026-12-24T23:29:04.442496+00:00",
+      "related_categories": [
+        {
+          "category": "DIGITAL-FORENSICS",
+          "score": 2,
+          "evidence": [
+            "steganography"
+          ]
+        }
+      ],
+      "challenge_tags": [
+        "steganography"
+      ],
+      "collection": false,
+      "collection_summary": "Covers Digital Forensics (steganography) — categories detected from the repository README listing.",
+      "ai_category": "DIGITAL-FORENSICS",
+      "classification_method": "RULE",
+      "classified_at": "2026-12-24T23:29:08.487435+00:00",
+      "classification_evidence": [
+        "steganography"
+      ],
+      "evidence_fingerprint": "2edf3232769407ae640b93b8bc1385dd06a34c53a40dd7aba4329354490c1674",
+      "ai_category_checked": true,
+      "ai_category_checked_at": "2026-12-24T23:29:08.487435+00:00",
+      "ai_category_model": "keyword-rules"
     },
     {
       "id": "513335cd02e904514a48a500efb2c4ccad4d73a3d37876f53fbc3c147185b636",
@@ -117232,6 +117675,190 @@
       "ai_category_model": "keyword-rules"
     },
     {
+      "id": "293b48f9e8d1781567ecc3bd08f6a88a256aed760c253bfec8a5655326f8375f",
+      "title": "Ha1qal/CTF-Writeup",
+      "url": "https://github.com/Ha1qal/CTF-Writeup",
+      "source": "GitHub · CTF writeup",
+      "source_id": "github-search",
+      "platform": "CTF writeup",
+      "type": "ctf_writeup",
+      "category": "UNCATEGORIZED",
+      "author": "Ha1qal",
+      "published_at": "2025-12-15T09:55:07Z",
+      "discovered_at": "2026-12-24T23:28:17.812065+00:00",
+      "tags": [
+        "ctf",
+        "github"
+      ],
+      "summary": "Public CTF writeup repository",
+      "priority": 70,
+      "metadata_checked": true,
+      "content_mode": "excerpt",
+      "enrichment": {
+        "source": "github-readme",
+        "excerpt": "CTF-Writeup Welcome to my ctf writeup. Files: 3108-CTF-KembaraTuah, 3108 Satria 2025, GreyCTF2025, HTB PRO LABS, HTB-Machines, HTB-SHERLOCK, ICS-CTF, Kernel0CTF2025, Malware Notes.md, N3XT L3V3L CTF, NEXSEC2025, README.md, SIBER SIAGA 25, pwn notes.md Files: Cryptography, Forensic, Misc, OSINT, Web, screenshots, Ha1qal-writeup.pdf, Idk.md, Screenshots, Uwusignatures.md, connection issues.md, elijah.md, reversing 101.md, HTB Dante Complete 27 Flag Writeup.md, HTB POO Complete Writeup.md, HTB Layover Writeup.md, HTB Touch Writeup.md, codeparttwo",
+        "technical_indicators": [
+          "pwn",
+          "osint",
+          "cryptography",
+          "misc"
+        ],
+        "file_names": [
+          "3108-CTF-KembaraTuah",
+          "3108_Satria_2025",
+          "GreyCTF2025",
+          "HTB PRO LABS",
+          "HTB-Machines",
+          "HTB-SHERLOCK",
+          "ICS-CTF",
+          "Kernel0CTF2025",
+          "Malware Notes.md",
+          "N3XT_L3V3L CTF",
+          "NEXSEC2025",
+          "README.md",
+          "SIBER_SIAGA_25",
+          "pwn_notes.md",
+          "Cryptography",
+          "Forensic",
+          "Misc",
+          "OSINT",
+          "Web",
+          "screenshots",
+          "Ha1qal-writeup.pdf",
+          "Idk.md",
+          "Screenshots",
+          "Uwusignatures.md",
+          "connection issues.md",
+          "elijah.md",
+          "reversing 101.md",
+          "HTB_Dante_Complete_27_Flag_Writeup.md",
+          "HTB_POO_Complete_Writeup.md",
+          "HTB_Layover_Writeup.md",
+          "HTB_Touch_Writeup.md",
+          "codeparttwo"
+        ],
+        "related_categories": [
+          {
+            "category": "MISC",
+            "score": 4,
+            "evidence": [
+              "misc",
+              "misc (folder)"
+            ]
+          },
+          {
+            "category": "OSINT",
+            "score": 4,
+            "evidence": [
+              "osint",
+              "osint (folder)"
+            ]
+          },
+          {
+            "category": "BINARY-EXPLOITATION",
+            "score": 2,
+            "evidence": [
+              "pwn"
+            ]
+          },
+          {
+            "category": "CRYPTOGRAPHY",
+            "score": 2,
+            "evidence": [
+              "cryptography (folder)"
+            ]
+          },
+          {
+            "category": "DIGITAL-FORENSICS",
+            "score": 2,
+            "evidence": [
+              "forensic (folder)"
+            ]
+          },
+          {
+            "category": "REVERSE-ENGINEERING",
+            "score": 2,
+            "evidence": [
+              "reversing"
+            ]
+          },
+          {
+            "category": "WEB-EXPLOITATION",
+            "score": 2,
+            "evidence": [
+              "web (folder)"
+            ]
+          }
+        ],
+        "challenge_tags": [
+          "pwn",
+          "osint"
+        ],
+        "enriched_at": "2026-12-24T23:29:06.540737+00:00",
+        "evidence_fingerprint": "880360f532a91a1a01a2e7bf5a5a233832c622329f86df5eda4b1da87c6a1c33"
+      },
+      "enriched_at": "2026-12-24T23:29:06.540737+00:00",
+      "related_categories": [
+        {
+          "category": "MISC",
+          "score": 4,
+          "evidence": [
+            "misc",
+            "misc (folder)"
+          ]
+        },
+        {
+          "category": "OSINT",
+          "score": 4,
+          "evidence": [
+            "osint",
+            "osint (folder)"
+          ]
+        },
+        {
+          "category": "BINARY-EXPLOITATION",
+          "score": 2,
+          "evidence": [
+            "pwn"
+          ]
+        },
+        {
+          "category": "CRYPTOGRAPHY",
+          "score": 2,
+          "evidence": [
+            "cryptography (folder)"
+          ]
+        },
+        {
+          "category": "DIGITAL-FORENSICS",
+          "score": 2,
+          "evidence": [
+            "forensic (folder)"
+          ]
+        },
+        {
+          "category": "REVERSE-ENGINEERING",
+          "score": 2,
+          "evidence": [
+            "reversing"
+          ]
+        },
+        {
+          "category": "WEB-EXPLOITATION",
+          "score": 2,
+          "evidence": [
+            "web (folder)"
+          ]
+        }
+      ],
+      "challenge_tags": [
+        "pwn",
+        "osint"
+      ],
+      "collection": true,
+      "collection_summary": "Covers Miscellaneous (misc, misc (folder)), OSINT (osint, osint (folder)), Binary Exploitation / Pwn (pwn), Cryptography (cryptography (folder)), Digital Forensics (forensic (folder)), Reverse Engineering (reversing) and Web Exploitation (web (folder)) — categories detected from the repository READM"
+    },
+    {
       "id": "ac7eb96e04d3dfcbc2e9587900e5a958cfe63bab3924a66dacb291c37cbb4fa9",
       "title": "intranautic/ctf",
       "url": "https://github.com/intranautic/ctf",
@@ -118872,10 +119499,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:46:59.338464+00:00",
+        "enriched_at": "2026-12-24T23:28:58.681703+00:00",
         "evidence_fingerprint": "9eafb878acea5702fd29b4280b95eaf69e5c258deb8860e10c31ba24960a9a58"
       },
-      "enriched_at": "2026-12-24T18:46:59.338464+00:00",
+      "enriched_at": "2026-12-24T23:28:58.681703+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -119845,10 +120472,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:47:00.266469+00:00",
+        "enriched_at": "2026-12-24T23:28:59.559994+00:00",
         "evidence_fingerprint": "8201eb45f05acb624c2aca00833142749d0484f4090bf598246817d1262fd9b0"
       },
-      "enriched_at": "2026-12-24T18:47:00.266469+00:00",
+      "enriched_at": "2026-12-24T23:28:59.559994+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -120156,10 +120783,10 @@
         "file_names": [],
         "related_categories": [],
         "challenge_tags": [],
-        "enriched_at": "2026-12-24T18:47:01.190653+00:00",
+        "enriched_at": "2026-12-24T23:29:00.471601+00:00",
         "evidence_fingerprint": "a75ee953f6ea5b6305a825e57531372cc9e8aa727f92434c06b68b4090a528d0"
       },
-      "enriched_at": "2026-12-24T18:47:01.190653+00:00",
+      "enriched_at": "2026-12-24T23:29:00.471601+00:00",
       "related_categories": [],
       "challenge_tags": [],
       "collection": false,
@@ -127064,7 +127691,7 @@
     "rss_entries": 201,
     "github_repositories": 656,
     "social_links": 0,
-    "new_entries": 30,
+    "new_entries": 14,
     "failures": [
       {
         "source": "X/Twitter",
@@ -127075,10 +127702,10 @@
         "error": "Optional: configure DISCORD_BOT_TOKEN and DISCORD_CHANNEL_IDS; bot needs channel read permissions"
       }
     ],
-    "enriched": 27,
-    "enrich_failed": 44,
-    "rule_assigned": 4,
+    "enriched": 25,
+    "enrich_failed": 45,
+    "rule_assigned": 2,
     "gemini_assigned": 0,
-    "uncategorized_remaining": 889
+    "uncategorized_remaining": 895
   }
 }
