@@ -44,7 +44,7 @@ Explore writeups by security topic. Counts and category indexes refresh automati
 </tbody>
 </table>
 
-**📂 [Needs classification](docs/UNCATEGORIZED.md):** 895 writeups awaiting review. The classifier retries records with sufficient available evidence.
+**📂 [Needs classification](docs/UNCATEGORIZED.md):** 902 writeups awaiting review. The classifier retries records with sufficient available evidence.
 
 📚 **354 multi-category collections** also cover: Digital Forensics (179), Web Exploitation (158), Cryptography (150), OSINT (133), Reverse Engineering (128), Miscellaneous (122), Binary Exploitation / Pwn (93), Network (72), Cloud (36), AI Security (28), Mobile (26), Hardware / IoT (16). They stay UNCATEGORIZED as a primary category (no single category fits) but are listed on each related category page with their tags, so they are discoverable.
 
