@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 640 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 78 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 642 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 80 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 41 entries
-- [DEV.to](platforms/dev.to.md) — 84 entries
+- [DEV.to](platforms/dev.to.md) — 85 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 55 entries
 - [Hack The Box](platforms/hack-the-box.md) — 163 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 310 entries
+- [Medium](platforms/medium.md) — 313 entries
 - [OSINT](platforms/osint.md) — 32 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 54 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
-- [TryHackMe](platforms/tryhackme.md) — 320 entries
+- [TryHackMe](platforms/tryhackme.md) — 321 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 60 entries
-- [picoCTF](platforms/picoctf.md) — 96 entries
+- [picoCTF](platforms/picoctf.md) — 97 entries
 
 ## Latest CTF writeups
 
@@ -324,5 +324,5 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 05 Oct 2026 | [Hack The Box — Hercules Write-up \| Advanced Active Directory & AD CS<br><sub>Around three months ago, I successfully compromised Hercules, an Insane-rated Windows Active Directory machine on Hack The Box. Hercules was an interesting challenge because it required chaining multiple Active Directory weaknesses rather t</sub>](https://dev.to/rafidths/hack-the-box-hercules-write-up-advanced-active-directory-ad-cs-45l9) | Hack The Box | WEB-EXPLOITATION | Rafid Ahmed | DEV.to · Hack The Box |
 | Fri, 27 Nov 2026 | [picoCTF: triple-secure — Write-up<br><sub>Challenge Description Continue reading on Medium »</sub>](https://medium.com/@ryukisuou/picoctf-triple-secure-write-up-f4cec796c861?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | David | Medium · picoCTF |
 | Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
+| Fri, 25 Dec 2026 | [CyLab Writeup: Ph4nt0m 1ntrud3r<br><sub>Welcome back, hackers! This one is a network forensics puzzle. Someone has broken in and smuggled data out, and all we have to catch them&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ph4nt0m-1ntrud3r-d589e347c2be?source=rss------picoctf-5) | picoCTF | NETWORK | SoBatista | Medium · picoCTF |
 | Fri, 25 Dec 2026 | [Hiding a Page Is Not The Same As Locking It<br><sub>I just started learning more about Cybersecurity, and signed up for a website called “TryHackMe” based on a recommendation from a Reddit forum. The first task I was given was to break into a fictional bank account in a practice lab. This ex</sub>](https://dev.to/brendan_addy/hiding-a-page-is-not-the-same-as-locking-it-47jl) | TryHackMe | UNCATEGORIZED | Brendan Addy | DEV.to · TryHackMe |
-| Fri, 20 Nov 2026 | [CyLab Writeup: n0s4n1ty 1<br><sub>Welcome back, hackers! In this challenge we are getting into some web exploitation, and it starts with something that looks completely&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-n0s4n1ty-1-dabda810ea26?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
