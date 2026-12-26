@@ -6,15 +6,15 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 645 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 80 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 647 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 79 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 41 entries
 - [DEV.to](platforms/dev.to.md) — 85 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 58 entries
-- [Hack The Box](platforms/hack-the-box.md) — 165 entries
+- [Hack The Box](platforms/hack-the-box.md) — 167 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 318 entries
+- [Medium](platforms/medium.md) — 319 entries
 - [OSINT](platforms/osint.md) — 34 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 54 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
@@ -240,6 +240,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Tue, 24 Nov 2026 | [Security Assessment: SwagShop (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: SwagShop Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment SwagShop hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetra</sub>](https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-3ji6) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Tue, 24 Nov 2026 | [Security Assessment: Static (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Static Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Static hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-static-hack-the-box-penetration-testing-report-42b9) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Tue, 22 Dec 2026 | [WPA-ing Out Write up \| CyLab Security Academy<br><sub>This CTF challenge was really interesting, so I would like to share my walkthrough :D Continue reading on Medium »</sub>](https://medium.com/@saranyu.arp/wpa-ing-out-write-up-cylab-security-academy-eaecd4ae70f8?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | DNEIRF | Medium · picoCTF |
+| Tue, 22 Dec 2026 | [SQ6: The Matryoshka — Walkthrough & Dev Takeaways<br><sub>TryHackMe Advent of Cyber side quest — a hard, six-flag boot2root. Flag strings below are redacted; they're challenge tokens from an authorized lab, not real secrets, but there's no reason to hand out the answer. SQ6 is a hard, six-flag boo</sub>](https://dev.to/cybersec101/sq6-the-matryoshka-walkthrough-dev-takeaways-8j8) | TryHackMe | WEB-EXPLOITATION | Cybersec 101 | DEV.to · TryHackMe |
 | Tue, 22 Dec 2026 | [TryHackMe AoC 2026 Side Quest 7 Walkthrough: Peak 404<br><sub>Originally published on tejapunna.in . The Aurora Beacon on the summit of Peak 404 has gone dark, and the outpost that keeps it lit is split into two climbing paths that cannot finish alone. This is my writeup of Peak 404 (SQ7), Side Quest </sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-7-walkthrough-peak-404-4mfm) | TryHackMe | WEB-EXPLOITATION | Teja | DEV.to · TryHackMe |
 | Tue, 17 Nov 2026 | [The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made<br><sub>The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Paths Ever Made For years, the cybersecurity community debated what a "true" penetration testing curriculum should look like. Should it be arbitrary capture-the-f</sub>](https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-paths-ever-made-25bf) | Hack The Box | WEB-EXPLOITATION | SecLabs | DEV.to · Hack The Box |
 | Tue, 17 Nov 2026 | [The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Courses Ever Made<br><sub>The Real Deal: Why Hack The Box CPTS is One of the Best Commercial Pentesting Courses Ever Made For years, the cybersecurity community debated what a "true" penetration testing certification should look like. Should it be 24 hours of captur</sub>](https://dev.to/seclabs/the-real-deal-why-hack-the-box-cpts-is-one-of-the-best-commercial-pentesting-courses-ever-made-139f) | Hack The Box | WEB-EXPLOITATION | SecLabs | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Fri, 27 Nov 2026 | [picoCTF: triple-secure — Write-up<br><sub>Challenge Description Continue reading on Medium »</sub>](https://medium.com/@ryukisuou/picoctf-triple-secure-write-up-f4cec796c861?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | David | Medium · picoCTF |
 | Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Fri, 25 Dec 2026 | [No FA Pico CTF Challange<br><sub>Introduction Continue reading on Medium »</sub>](https://pwnxotus.medium.com/no-fa-pico-ctf-challange-e3e486f2aff7?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | PWNXOTUS | Medium · picoCTF |
-| Fri, 25 Dec 2026 | [CyLab Writeup: Ph4nt0m 1ntrud3r<br><sub>Welcome back, hackers! This one is a network forensics puzzle. Someone has broken in and smuggled data out, and all we have to catch them&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ph4nt0m-1ntrud3r-d589e347c2be?source=rss------picoctf-5) | picoCTF | NETWORK | SoBatista | Medium · picoCTF |
