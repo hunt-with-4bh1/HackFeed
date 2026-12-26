@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 39 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 647 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 79 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 651 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 78 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
-- [Cryptography](platforms/cryptography.md) — 41 entries
+- [Cryptography](platforms/cryptography.md) — 42 entries
 - [DEV.to](platforms/dev.to.md) — 85 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 58 entries
-- [Hack The Box](platforms/hack-the-box.md) — 167 entries
+- [Hack The Box](platforms/hack-the-box.md) — 168 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
 - [Medium](platforms/medium.md) — 319 entries
 - [OSINT](platforms/osint.md) — 34 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 54 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
-- [TryHackMe](platforms/tryhackme.md) — 324 entries
+- [TryHackMe](platforms/tryhackme.md) — 325 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 60 entries
 - [picoCTF](platforms/picoctf.md) — 98 entries
 
@@ -224,6 +224,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 25 Nov 2026 | [Security Assessment: Hawk (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Hawk Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Hawk hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Tes</sub>](https://dev.to/araizcorp/security-assessment-hawk-hack-the-box-penetration-testing-report-108l) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Wed, 25 Nov 2026 | [Security Assessment: Cronos (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Cronos Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Cronos hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-cronos-hack-the-box-penetration-testing-report-2851) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Wed, 25 Nov 2026 | [picoCTF ‘runme.py’ Writeup: A Beginner’s Guide to General Skills<br><sub>So for this challenge, I decided to use the CyLab webshell, but honestly, you can totally just do this on your own computer if you prefer. Continue reading on Medium »</sub>](https://medium.com/@mico01/picoctf-runme-py-writeup-a-beginner-s-guide-to-general-skills-3f45d1a217db?source=rss------picoctf-5) | picoCTF | MISC | Rakshika | Medium · picoCTF |
+| Wed, 23 Dec 2026 | [TryHackMe Should Change Its Approach: Hints Over Answers<br><sub>I love TryHackMe. I've learned a lot there, and I still recommend it to anyone who wants to start in cybersecurity. That's why I'm writing this. What happened during this year's Advent of Cyber Side Quests left me disappointed, and I think </sub>](https://dev.to/cybersec101/tryhackme-should-change-its-approach-hints-over-answers-538m) | TryHackMe | UNCATEGORIZED | Cybersec 101 | DEV.to · TryHackMe |
 | Wed, 09 Dec 2026 | [TryHackMe AoC 2026 Side Quest 4 Walkthrough: Hand-Me-Down<br><sub>Originally published on tejapunna.in . The Timberline District left a contractor's "Device Health" monitoring agent running on a Windows jump box. Something that wasn't District staff changed the local Administrator password, and only a pla</sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-4-walkthrough-hand-me-down-46b8) | TryHackMe | REVERSE-ENGINEERING | Teja | DEV.to · TryHackMe |
 | Wed, 09 Dec 2026 | [SQ3: Doctors Orders<br><sub>Summary This engagement started from pure OSINT against a small community web portal ("CypherCreek Cyberspace") and ended in root on a medical imaging server (Orthanc PACS) belonging to the Hayward Family Clinic. The path was: Public forum </sub>](https://dev.to/exploitnotes/sq3-doctors-orders-23go) | TryHackMe | OSINT | Yogeshwar Peela | DEV.to · TryHackMe |
 | Wed, 02 Dec 2026 | [Hack The Box — Archetype Walkthrough<br><sub>Archetype Firstly I take the IP for me, and for the target: My IP: 10.10.15.84 Target IP: 10.129.125.68 Tab 1: Open VPN to connect with HTB Server: sudo openvpn &lt; vpn file &gt; .ovpn Tab 2: Scan the TIP (Target IP) with Nmap Tool: nmap -</sub>](https://dev.to/cyb_m7md/hack-the-box-archetype-walkthrough-5c88) | Hack The Box | UNCATEGORIZED | MOHAMMED ALISMAIL | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 05 Oct 2026 | [Hack The Box — Hercules Write-up \| Advanced Active Directory & AD CS<br><sub>Around three months ago, I successfully compromised Hercules, an Insane-rated Windows Active Directory machine on Hack The Box. Hercules was an interesting challenge because it required chaining multiple Active Directory weaknesses rather t</sub>](https://dev.to/rafidths/hack-the-box-hercules-write-up-advanced-active-directory-ad-cs-45l9) | Hack The Box | WEB-EXPLOITATION | Rafid Ahmed | DEV.to · Hack The Box |
 | Fri, 27 Nov 2026 | [picoCTF: triple-secure — Write-up<br><sub>Challenge Description Continue reading on Medium »</sub>](https://medium.com/@ryukisuou/picoctf-triple-secure-write-up-f4cec796c861?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | David | Medium · picoCTF |
 | Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
-| Fri, 25 Dec 2026 | [No FA Pico CTF Challange<br><sub>Introduction Continue reading on Medium »</sub>](https://pwnxotus.medium.com/no-fa-pico-ctf-challange-e3e486f2aff7?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | PWNXOTUS | Medium · picoCTF |
