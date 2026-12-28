@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 40 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 672 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 86 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 676 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 87 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 42 entries
-- [DEV.to](platforms/dev.to.md) — 85 entries
+- [DEV.to](platforms/dev.to.md) — 86 entries
 - [Digital Forensics](platforms/digital-forensics.md) — 59 entries
 - [Hack The Box](platforms/hack-the-box.md) — 168 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 335 entries
+- [Medium](platforms/medium.md) — 340 entries
 - [OSINT](platforms/osint.md) — 34 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 55 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
 - [TryHackMe](platforms/tryhackme.md) — 340 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 63 entries
-- [picoCTF](platforms/picoctf.md) — 96 entries
+- [picoCTF](platforms/picoctf.md) — 98 entries
 
 ## Latest CTF writeups
 
@@ -285,6 +285,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 30 Nov 2026 | [CylabAcademy/picoCTF “Disko 1–4” Write-Up<br><sub>Category: Forensics Continue reading on Medium »</sub>](https://medium.com/@rhafafarell5/cylabacademy-picoctf-disko-1-4-write-up-69670f8a3eee?source=rss------picoctf-5) | picoCTF | DIGITAL-FORENSICS | Rhafafarell | Medium · picoCTF |
 | Mon, 30 Nov 2026 | [CyLab Writeup: ASCII FTW<br><sub>Welcome back, hackers! This is another gentle reverse engineering challenge. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-ascii-ftw-256ab364cb6e?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 28 Sep 2026 | [Layover Machine \| HackTheBox<br><sub>1. Environment &amp; Tooling This box is unusual: the entry point is a remote Linux desktop (accessed via RDP), not a direct shell. That means every command in Phases 3–13 below is typed inside the RDP session , not on your local attacking </sub>](https://dev.to/andres__/layover-machine-hackthebox-fpk) | Hack The Box | WEB-EXPLOITATION | Andrés | DEV.to · Hack The Box |
+| Mon, 28 Dec 2026 | [CyLab Writeup: Bit-O-Asm-2<br><sub>Welcome back, hackers! The question here is the same simple one as before: Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-bit-o-asm-2-6f8860ab7d5e?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
 | Mon, 23 Nov 2026 | [Security Assessment: BlackField (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: BlackField Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BlackField hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Pen</sub>](https://dev.to/araizcorp/security-assessment-blackfield-hack-the-box-penetration-testing-report-4o89) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Mon, 23 Nov 2026 | [Security Assessment: BitLab (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: BitLab Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment BitLab hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-bitlab-hack-the-box-penetration-testing-report-5aja) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Mon, 23 Nov 2026 | [Security Assessment: Beep (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Beep Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Beep hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration Tes</sub>](https://dev.to/araizcorp/security-assessment-beep-hack-the-box-penetration-testing-report-fgd) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 07 Dec 2026 | [The top cybersecurity training platforms for 2026<br><sub>A comprehensive evaluation of the top 10 cyber range and hands-on training platforms for 2026. Discover how leading environments like Hack The Box, RangeForce, Immersive Labs, and TryHackMe score across scenario realism, capability measurem</sub>](https://dev.to/hacksgr/the-top-cybersecurity-training-platforms-for-2026-1n2p) | Hack The Box | UNCATEGORIZED | Hacks.gr | DEV.to · Hack The Box |
 | Mon, 05 Oct 2026 | [Hack The Box — Hercules Write-up \| Advanced Active Directory & AD CS<br><sub>Around three months ago, I successfully compromised Hercules, an Insane-rated Windows Active Directory machine on Hack The Box. Hercules was an interesting challenge because it required chaining multiple Active Directory weaknesses rather t</sub>](https://dev.to/rafidths/hack-the-box-hercules-write-up-advanced-active-directory-ad-cs-45l9) | Hack The Box | WEB-EXPLOITATION | Rafid Ahmed | DEV.to · Hack The Box |
 | Fri, 27 Nov 2026 | [picoCTF: triple-secure — Write-up<br><sub>Challenge Description Continue reading on Medium »</sub>](https://medium.com/@ryukisuou/picoctf-triple-secure-write-up-f4cec796c861?source=rss------picoctf-5) | picoCTF | CRYPTOGRAPHY | David | Medium · picoCTF |
-| Fri, 27 Nov 2026 | [CyLab Writeup: GDB baby step 4<br><sub>Welcome back, hackers! This program is hiding a single number. It uses that number every time it runs, but it never shows it to you and&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-gdb-baby-step-4-fc99a355ddae?source=rss------picoctf-5) | picoCTF | REVERSE-ENGINEERING | SoBatista | Medium · picoCTF |
