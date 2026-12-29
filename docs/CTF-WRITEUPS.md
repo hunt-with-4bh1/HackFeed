@@ -6,19 +6,19 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 41 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 695 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 87 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 696 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 88 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
-- [Cryptography](platforms/cryptography.md) — 42 entries
-- [DEV.to](platforms/dev.to.md) — 90 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 59 entries
-- [Hack The Box](platforms/hack-the-box.md) — 169 entries
+- [Cryptography](platforms/cryptography.md) — 41 entries
+- [DEV.to](platforms/dev.to.md) — 93 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 60 entries
+- [Hack The Box](platforms/hack-the-box.md) — 170 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 351 entries
+- [Medium](platforms/medium.md) — 356 entries
 - [OSINT](platforms/osint.md) — 34 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 55 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
-- [TryHackMe](platforms/tryhackme.md) — 352 entries
+- [TryHackMe](platforms/tryhackme.md) — 356 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 64 entries
 - [picoCTF](platforms/picoctf.md) — 98 entries
 
@@ -228,6 +228,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Wed, 09 Dec 2026 | [TryHackMe AoC 2026 Side Quest 4 Walkthrough: Hand-Me-Down<br><sub>Originally published on tejapunna.in . The Timberline District left a contractor's "Device Health" monitoring agent running on a Windows jump box. Something that wasn't District staff changed the local Administrator password, and only a pla</sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-4-walkthrough-hand-me-down-46b8) | TryHackMe | REVERSE-ENGINEERING | Teja | DEV.to · TryHackMe |
 | Wed, 09 Dec 2026 | [SQ3: Doctors Orders<br><sub>Summary This engagement started from pure OSINT against a small community web portal ("CypherCreek Cyberspace") and ended in root on a medical imaging server (Orthanc PACS) belonging to the Hayward Family Clinic. The path was: Public forum </sub>](https://dev.to/exploitnotes/sq3-doctors-orders-23go) | TryHackMe | OSINT | Yogeshwar Peela | DEV.to · TryHackMe |
 | Wed, 02 Dec 2026 | [Hack The Box — Archetype Walkthrough<br><sub>Archetype Firstly I take the IP for me, and for the target: My IP: 10.10.15.84 Target IP: 10.129.125.68 Tab 1: Open VPN to connect with HTB Server: sudo openvpn &lt; vpn file &gt; .ovpn Tab 2: Scan the TIP (Target IP) with Nmap Tool: nmap -</sub>](https://dev.to/cyb_m7md/hack-the-box-archetype-walkthrough-5c88) | Hack The Box | UNCATEGORIZED | MOHAMMED ALISMAIL | DEV.to · Hack The Box |
+| Tue, 29 Dec 2026 | [What 24 Days of Advent of Cyber Taught a Beginner<br><sub>I'm Hemaksh Sharma, a 3rd-year BTech CSE student from Udaipur, India. Most students around me are learning AI/ML. I chose a different path: DevSecOps — learning how applications are deployed and protected in real systems. On 21 December 202</sub>](https://dev.to/hemaksh_sharma/what-24-days-of-advent-of-cyber-taught-a-beginner-1c08) | TryHackMe | WEB-EXPLOITATION | Hemaksh Sharma | DEV.to · TryHackMe |
 | Tue, 29 Dec 2026 | [Behind the Agentic AI Chat Box<br><sub>Lessons from TryHackMe's Agentic AI Security learning path—and how indirect prompt injection turns helpful workflow tools into confused deputies. I just finished TryHackMe's Agentic AI Security learning path (24 hands-on labs, 22 hours 25 m</sub>](https://dev.to/bhoomika_singh/behind-the-agentic-ai-chat-box-1hk9) | TryHackMe | AI-SECURITY | Bhoomika Singh | DEV.to · TryHackMe |
 | Tue, 24 Nov 2026 | [Security Assessment: Zetta (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Zetta Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Zetta hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration T</sub>](https://dev.to/araizcorp/security-assessment-zetta-hack-the-box-penetration-testing-report-2i80) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Tue, 24 Nov 2026 | [Security Assessment: Writer (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Writer Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Writer hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-writer-hack-the-box-penetration-testing-report-2h7e) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 21 Dec 2026 | [Small Trouble — picoCTF 2026 cryptography write-up<br><sub>Challenge created by: Yahaya Meddy Continue reading on Medium »</sub>](https://medium.com/@inthepondddd/small-trouble-picoctf-2026-cryptography-write-up-13635083611c?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | GhostPacket | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [picoCTF 2026 writeup (General Skill)<br><sub>walkthrough of some of the &#x2018;General Skill&#x2019; challs of picoCTF26. wrote these during the ctf but forgot to publish&#x1f611; Continue reading on Medium »</sub>](https://0xbasak.medium.com/picoctf-2026-writeup-general-skill-a95756975e3c?source=rss------picoctf-5) | picoCTF | MISC | Dipu Basak | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [CyLab Writeup: heap-dump<br><sub>Welcome back, hackers! In this challenge we are back to some web exploitation, but this time the weak spot is not a form or a login. It is&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-heap-dump-f06d33df0a0b?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
-| Mon, 14 Dec 2026 | [Assessment Field Notes: DoubleTake (Hack The Box)<br><sub>Assessment Field Notes: DoubleTake (Hack The Box) Independent field notes from AraizCorp Security Labs covering DoubleTake (Hack The Box). Associated Tooling: araizcorp/CVE-2026-123158-SALTPHANTOM-SSH · GitHub Writeup 1. Service Discovery n</sub>](https://dev.to/araizcorp/security-assessment-doubletake-hack-the-box-penetration-testing-report-2i18) | Hack The Box | CLOUD | AraizCorp | DEV.to · Hack The Box |
