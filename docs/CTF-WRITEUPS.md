@@ -6,21 +6,21 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [AI Security](platforms/ai-security.md) — 41 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 717 entries
-- [CTF writeups](platforms/ctf-writeups.md) — 94 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 728 entries
+- [CTF writeups](platforms/ctf-writeups.md) — 91 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 41 entries
-- [DEV.to](platforms/dev.to.md) — 96 entries
-- [Digital Forensics](platforms/digital-forensics.md) — 61 entries
-- [Hack The Box](platforms/hack-the-box.md) — 170 entries
+- [DEV.to](platforms/dev.to.md) — 98 entries
+- [Digital Forensics](platforms/digital-forensics.md) — 62 entries
+- [Hack The Box](platforms/hack-the-box.md) — 171 entries
 - [InfoSec Write-ups](platforms/infosec-write-ups.md) — 59 entries
-- [Medium](platforms/medium.md) — 366 entries
-- [OSINT](platforms/osint.md) — 36 entries
+- [Medium](platforms/medium.md) — 370 entries
+- [OSINT](platforms/osint.md) — 38 entries
 - [Reverse Engineering](platforms/reverse-engineering.md) — 55 entries
 - [Root-Me](platforms/root-me.md) — 61 entries
-- [TryHackMe](platforms/tryhackme.md) — 359 entries
+- [TryHackMe](platforms/tryhackme.md) — 360 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 64 entries
-- [picoCTF](platforms/picoctf.md) — 98 entries
+- [picoCTF](platforms/picoctf.md) — 100 entries
 
 ## Latest CTF writeups
 
@@ -215,6 +215,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 03 Feb 2025 | [Code Snippet Serie - 05 - Integer Overflow & Stack Overflow<br><sub>Challenge Description This challenge, authored by @baguette , involves exploiting an integer overflow vulnerability combined with a stack overflow, allowing arbitrary writes to the stack. Vulnerability Overview 🛑 Vulnerability : The vulnera</sub>](https://blog.root-me.org/posts/writeup_snippet_05) | Root-Me | BINARY-EXPLOITATION | baguette | Root-Me Blog · Writeups |
 | Fri, 04 Oct 2024 | [Code Snippet Serie - 01 - SQL Like injection<br><sub>Challenge Description This challenge, authored by @Elweth , involves exploiting a vulnerability in a SQL Query which lets you abuse the LIKE clause to first bypass authentication and then retrieve the entire API key. Vulnerability Overview </sub>](https://blog.root-me.org/posts/writeup_snippet_01) | Root-Me | WEB-EXPLOITATION | Elweth | Root-Me Blog · Writeups |
 | Fri, 03 Jan 2025 | [Code Snippet Serie - 04 - SSRF and HTTP Hop-by-Hop Header Injection<br><sub>Challenge Description This challenge, authored by @baguette , involves exploiting vulnerabilities in a Flask application that acts as a proxy. The application is behind a cache server managed by a varnish and a load balancer managed by a ng</sub>](https://blog.root-me.org/posts/writeup_snippet_04) | Root-Me | WEB-EXPLOITATION | baguette | Root-Me Blog · Writeups |
+| Wed, 30 Dec 2026 | [picoCTF 2021 — Cookies: Exploiting Cookie Manipulation<br><sub>Category: Web Exploitation Difficulty: Easy Platform: CyLab Academy (picoCTF-style challenge) Challenge: Cookies Author: Brian Kija Continue reading on Medium »</sub>](https://medium.com/@kijabryan/picoctf-2021-cookies-exploiting-cookie-manipulation-b3d7cc3f3c34?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | Ryan | Medium · picoCTF |
 | Wed, 25 Nov 2026 | [Security Assessment: SwagShop (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: SwagShop Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment SwagShop hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetra</sub>](https://dev.to/araizcorp/security-assessment-swagshop-hack-the-box-penetration-testing-report-4jld) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Wed, 25 Nov 2026 | [Security Assessment: SolidState (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: SolidState Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment SolidState hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Pen</sub>](https://dev.to/araizcorp/security-assessment-solidstate-hack-the-box-penetration-testing-report-353l) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
 | Wed, 25 Nov 2026 | [Security Assessment: Sniper (Hack The Box) — Penetration Testing Report<br><sub>Security Assessment Report: Sniper Technical Security Assessment &amp; Penetration Testing Report conducted on the target environment Sniper hosted on Hack The Box , executed in accordance with PTES and NIST SP 800-115 and PTES (Penetration</sub>](https://dev.to/araizcorp/security-assessment-sniper-hack-the-box-penetration-testing-report-m0p) | Hack The Box | WEB-EXPLOITATION | AraizCorp | DEV.to · Hack The Box |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 21 Dec 2026 | [CyLab Writeup: Cookie Monster Secret Recipe<br><sub>Welcome back, hackers! This one is a friendly introduction to how your browser and a website talk to each other behind the scenes. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-cookie-monster-secret-recipe-91efeb3fd8c6?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Mon, 21 Dec 2026 | [Small Trouble — picoCTF 2026 cryptography write-up<br><sub>Challenge created by: Yahaya Meddy Continue reading on Medium »</sub>](https://medium.com/@inthepondddd/small-trouble-picoctf-2026-cryptography-write-up-13635083611c?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | GhostPacket | Medium · picoCTF |
 | Mon, 16 Nov 2026 | [picoCTF 2026 writeup (General Skill)<br><sub>walkthrough of some of the &#x2018;General Skill&#x2019; challs of picoCTF26. wrote these during the ctf but forgot to publish&#x1f611; Continue reading on Medium »</sub>](https://0xbasak.medium.com/picoctf-2026-writeup-general-skill-a95756975e3c?source=rss------picoctf-5) | picoCTF | MISC | Dipu Basak | Medium · picoCTF |
-| Mon, 16 Nov 2026 | [CyLab Writeup: heap-dump<br><sub>Welcome back, hackers! In this challenge we are back to some web exploitation, but this time the weak spot is not a form or a login. It is&#x2026; Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-heap-dump-f06d33df0a0b?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
