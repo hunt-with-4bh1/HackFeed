@@ -2,11 +2,11 @@
 
 CTFtime is the primary source. Browse public writeup links by platform.
 
-- [0xdf](platforms/0xdf.md) — 54 entries
+- [0xdf](platforms/0xdf.md) — 55 entries
 - [AI Security](platforms/ai-security.md) — 41 entries
 - [Binary Exploitation](platforms/binary-exploitation.md) — 18 entries
 - [CTF Learn](platforms/ctf-learn.md) — 49 entries
-- [CTF writeup](platforms/ctf-writeup.md) — 739 entries
+- [CTF writeup](platforms/ctf-writeup.md) — 745 entries
 - [CTF writeups](platforms/ctf-writeups.md) — 91 entries
 - [CTFtime](platforms/ctftime.md) — 114 entries
 - [Cryptography](platforms/cryptography.md) — 41 entries
@@ -20,7 +20,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 - [Root-Me](platforms/root-me.md) — 61 entries
 - [TryHackMe](platforms/tryhackme.md) — 361 entries
 - [Web Exploitation](platforms/web-exploitation.md) — 66 entries
-- [picoCTF](platforms/picoctf.md) — 100 entries
+- [picoCTF](platforms/picoctf.md) — 102 entries
 
 ## Latest CTF writeups
 
@@ -140,6 +140,7 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Bayrisches Theater team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41156 Topics: bavarian,&nbsp;steganography,&nbsp;emoji&nbsp; Rating: not rated Original writeup</sub>](https://ctftime.org/writeup/41156) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 ඞ team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41157 Topics: steganography,&nbsp;sus&nbsp; Rating: 3.0 Original writeup</sub>](https://ctftime.org/writeup/41157) | CTFtime | DIGITAL-FORENSICS |  | CTFtime |
 | 2026-11-21T20:09 | [PINK+ CTF 2026 Journey team Hacking Help<br><sub>[click on title to read] URL: https://ctftime.org/writeup/41158 Topics: misc,&nbsp;miscellaneous&nbsp; Rating: 3.3 Original writeup</sub>](https://ctftime.org/writeup/41158) | CTFtime | MISC |  | CTFtime |
+| 2026-12-31T22:00 | [Flagvent 2026<br><sub>The second year of Flagvent came together at the last minute, but was still a lot of fun. In the easy section I’ll undo some XOR, untangle a message split between three elves, find data hidden in the squares of an empty chess board, read a </sub>](https://0xdf.gitlab.io/flagvent2026) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-19T14:45 | [HTB: Enigma<br><sub>Enigma starts with an open NFS share holding an onboarding document with webmail credentials for a new employee. That password is shared with another employee, whose mailbox has admin credentials for an instance of OpenSTAManager. I’ll show</sub>](https://0xdf.gitlab.io/2026/12/19/htb-enigma.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-12T14:45 | [HTB: Connected<br><sub>Connected is a Linux box running FreePBX. I’ll exploit an unauthenticated SQL injection that allows stacked queries to write a job into the FreePBX cron table, which drops a webshell and gets me a foothold. FreePBX uses incron to trigger ro</sub>](https://0xdf.gitlab.io/2026/12/12/htb-connected.html) | 0xdf | WEB-EXPLOITATION |  | 0xdf · CTF Writeups |
 | 2026-12-05T14:45 | [HTB: Bedside<br><sub>Bedside is a medical clinic bringing AI into healthcare, with a research portal that accepts image and PDF uploads. The uploaded PDFs are processed by pdfminer.six, and I’ll exploit a deserialization vulnerability in how it loads font mappi</sub><br><sub>Tags: deserialization, docker</sub>](https://0xdf.gitlab.io/2026/12/05/htb-bedside.html) | 0xdf | CLOUD |  | 0xdf · CTF Writeups |
@@ -325,4 +326,3 @@ CTFtime is the primary source. Browse public writeup links by platform.
 | Mon, 21 Dec 2026 | [TryHackMe AoC 2026 Side Quest 6 Walkthrough: The Matryoshka<br><sub>Originally published on tejapunna.in . The sixth Side Quest of TryHackMe's Advent of Cyber 2026 is called The Matryoshka , and the name is the whole idea. Every time you break into one service, it hands you the way into the next, like a Rus</sub>](https://dev.to/appletech143/tryhackme-aoc-2026-side-quest-6-walkthrough-the-matryoshka-571g) | TryHackMe | CLOUD | Teja | DEV.to · TryHackMe |
 | Mon, 21 Dec 2026 | [CyLab Writeup: Cookie Monster Secret Recipe<br><sub>Welcome back, hackers! This one is a friendly introduction to how your browser and a website talk to each other behind the scenes. Continue reading on Medium »</sub>](https://medium.com/@sobatistacyber/cylab-writeup-cookie-monster-secret-recipe-91efeb3fd8c6?source=rss------picoctf-5) | picoCTF | WEB-EXPLOITATION | SoBatista | Medium · picoCTF |
 | Mon, 21 Dec 2026 | [Small Trouble — picoCTF 2026 cryptography write-up<br><sub>Challenge created by: Yahaya Meddy Continue reading on Medium »</sub>](https://medium.com/@inthepondddd/small-trouble-picoctf-2026-cryptography-write-up-13635083611c?source=rss------picoctf-5) | picoCTF | UNCATEGORIZED | GhostPacket | Medium · picoCTF |
-| Mon, 16 Nov 2026 | [picoCTF 2026 writeup (General Skill)<br><sub>walkthrough of some of the &#x2018;General Skill&#x2019; challs of picoCTF26. wrote these during the ctf but forgot to publish&#x1f611; Continue reading on Medium »</sub>](https://0xbasak.medium.com/picoctf-2026-writeup-general-skill-a95756975e3c?source=rss------picoctf-5) | picoCTF | MISC | Dipu Basak | Medium · picoCTF |
